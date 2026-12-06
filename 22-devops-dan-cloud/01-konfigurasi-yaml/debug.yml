@@ -1,0 +1,7 @@
+service: toko
+health:
+  path: /status
+   retries: 2
+checks:
+  - format
+  - smoke

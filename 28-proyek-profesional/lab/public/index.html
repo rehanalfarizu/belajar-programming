@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventaris latihan</title>
+  <script type="module" src="/stok.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Inventaris latihan</h1>
+    <p>Gunakan token fixture. Untuk membuat barang awal, isi stok lewat API admin.</p>
+    <form id="movement">
+      <p><label>Token operator <input type="password" name="token" required autocomplete="off"></label></p>
+      <p><label>SKU <input name="sku" required maxlength="20" pattern="[A-Z0-9\-]+"></label></p>
+      <p><label>Perubahan unit <input name="delta" type="number" required min="-1000000" max="1000000"></label></p>
+      <button type="submit">Catat pergerakan</button>
+      <button type="button" id="refresh">Muat stok</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <h2>Daftar barang</h2>
+    <ul id="items"></ul>
+  </main>
+</body>
+</html>

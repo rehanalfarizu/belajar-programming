@@ -1,0 +1,11 @@
+syntax = "proto3";
+package agenda;
+
+service Status {
+  rpc Read (ReadRequest) returns (ReadReply);
+}
+
+message ReadRequest {}
+message ReadReply {
+  string state = 1;
+}

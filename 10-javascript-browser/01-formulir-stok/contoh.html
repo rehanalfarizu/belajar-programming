@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pemeriksa stok</title>
+  <link rel="stylesheet" href="contoh.css">
+  <script src="contoh.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <h1>Pemeriksa stok</h1>
+    <form id="stock-form">
+      <label for="stock">Stok barang</label>
+      <input id="stock" name="stock" type="number" min="0" step="1" required>
+      <button type="submit">Periksa</button>
+    </form>
+    <p id="stock-status" class="status" aria-live="polite">Menunggu</p>
+  </main>
+</body>
+</html>

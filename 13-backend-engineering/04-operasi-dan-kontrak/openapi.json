@@ -1,0 +1,43 @@
+{
+  "openapi": "3.1.0",
+  "info": { "title": "Operasi Agenda", "version": "0.1.0" },
+  "paths": {
+    "/summary": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Ringkasan tersedia",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": { "count": { "type": "integer", "minimum": 0 } },
+                  "required": ["count"]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs": {
+      "post": {
+        "responses": {
+          "202": { "description": "Pekerjaan masuk antrean" },
+          "503": { "description": "Antrean penuh" }
+        }
+      }
+    },
+    "/jobs/{id}": {
+      "get": {
+        "parameters": [
+          { "name": "id", "in": "path", "required": true, "schema": { "type": "integer", "minimum": 1 } }
+        ],
+        "responses": {
+          "200": { "description": "Status pekerjaan" },
+          "404": { "description": "Pekerjaan tidak ditemukan" }
+        }
+      }
+    }
+  }
+}

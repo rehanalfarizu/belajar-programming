@@ -1,0 +1,12 @@
+{
+  "name": "akademi-lab-typescript",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc",
+    "typecheck:debug": "tsc --ignoreConfig --strict --noEmit --target es2022 --module nodenext debug.mts",
+    "test": "npm run typecheck && node --test uji.test.mjs"
+  },
+  "engines": { "node": ">=24.2.0" },
+  "devDependencies": { "typescript": "7.0.2" }
+}

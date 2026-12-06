@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "erasableSyntaxOnly": true
+  },
+  "include": [
+    "contoh.mts",
+    "latihan.mts",
+    "../02-kontrak-struktural/contoh.mts",
+    "../03-generic-dan-utility/contoh.mts",
+    "../04-modul-dan-deklarasi/contoh.mts"
+  ]
+}

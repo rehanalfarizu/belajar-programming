@@ -1,0 +1,23 @@
+# Sesi [ID] — [Tujuan tunggal]
+
+**Tujuan** · Satu hal yang pelajar dapat buktikan pada akhir sesi.
+
+**Prasyarat** · Tautan ke materi dan keterampilan yang harus dapat dilakukan. Nyatakan peran setiap berkas.
+
+## Teori dan masalah
+
+Mulai dari masalah yang ditangani, alasan konsep ini diperlukan, dan prasyarat yang sudah dikenal pelajar. Petakan komponen yang berinteraksi dan jelaskan urutan kerja dengan satu kasus dari masukan sampai keluaran.
+
+Untuk bahasa pemrograman, jelaskan aturan penulisan, tipe, perubahan nilai, alur eksekusi, cara menangani kegagalan, serta peran compiler atau interpreter, runtime, pustaka, pengelola dependensi, dan alat tes yang relevan. Untuk framework, jelaskan peran bahasa dan runtime, susunan proyek, aliran satu permintaan, komponen utama, konfigurasi, serta batas penggunaan. Pilih contoh yang menunjukkan akibat sebuah keputusan atau kesalahan.
+
+Akhiri teori dengan pertanyaan yang meminta pelajar menjelaskan mengapa hasil terjadi. Hubungkan ke praktikum bertahap setelah konsepnya diperkenalkan.
+
+## Ketik, baca, telusuri, dan prediksi
+
+Sebutkan folder dan nama berkas. Ajarkan membuat dan menyimpannya di editor. Minta pelajar mengetik satu bagian, jelaskan setiap simbol baru, dan tunjukkan urutan eksekusi serta nilai sebelum dan sesudah. Sebelum menjalankan, minta prediksi beserta alasannya. Nyatakan perintah dan folder kerja, keluaran harapan, penjelasan hasil, serta percobaan perubahan satu bagian. Sediakan contoh yang dapat dijalankan jika relevan.
+
+## Praktik, debugging, dan evaluasi
+
+Tunjukkan satu langkah terbimbing, lalu berikan masalah berbeda dengan bantuan lebih sedikit sesuai [template praktikum](PRAKTIKUM.md). Catat gejala yang bisa direproduksi, hipotesis, perbaikan, dan tes ulang. Mulai dari pemeriksaan manual. Gunakan pengujian otomatis setelah alatnya diajarkan. Nyatakan bukti penguasaan, remedial, rujukan primer, dan satu tautan lanjut. Hubungkan hasil ke [proyek bertahap](PROYEK.md).
+
+Untuk alat yang menyembunyikan mekanisme, gunakan [template framework](FRAMEWORK.md).

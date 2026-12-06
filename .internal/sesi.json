@@ -1,0 +1,2617 @@
+[
+  {
+    "id": "01.01",
+    "title": "Kenali ruang belajarmu",
+    "material": "01-orientasi/01-ruang-belajar/TEORI.md",
+    "example": "01-orientasi/01-ruang-belajar/contoh.mjs",
+    "exercise": "01-orientasi/01-ruang-belajar/latihan.txt",
+    "test": "01-orientasi/01-ruang-belajar/uji.test.mjs",
+    "debug": null,
+    "syntaxError": false,
+    "prerequisites": [],
+    "expectedOutput": [
+      "Ruang belajar siap."
+    ],
+    "source": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R06"
+    ]
+  },
+  {
+    "id": "02.01",
+    "title": "Temukan dan jalankan berkas",
+    "material": "02-komputer-dan-terminal/01-file-dan-terminal/TEORI.md",
+    "example": "02-komputer-dan-terminal/01-file-dan-terminal/contoh.mjs",
+    "exercise": "02-komputer-dan-terminal/01-file-dan-terminal/latihan.txt",
+    "test": "02-komputer-dan-terminal/01-file-dan-terminal/uji.test.mjs",
+    "debug": null,
+    "syntaxError": false,
+    "prerequisites": [
+      "01.01"
+    ],
+    "expectedOutput": [
+      "Berkas ditemukan."
+    ],
+    "source": [
+      "R02",
+      "R04",
+      "R05",
+      "R07"
+    ]
+  },
+  {
+    "id": "02.02",
+    "title": "Amati proses, thread, dan memori",
+    "material": "02-komputer-dan-terminal/02-proses-dan-memori/TEORI.md",
+    "example": "02-komputer-dan-terminal/02-proses-dan-memori/contoh.mjs",
+    "exercise": "02-komputer-dan-terminal/02-proses-dan-memori/latihan.txt",
+    "test": "02-komputer-dan-terminal/02-proses-dan-memori/uji.test.mjs",
+    "debug": "02-komputer-dan-terminal/02-proses-dan-memori/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "02.01"
+    ],
+    "expectedOutput": [
+      "Proses memakai RAM: true",
+      "Heap V8 berisi data: true"
+    ],
+    "source": [
+      "R03",
+      "R22",
+      "R45",
+      "R95"
+    ]
+  },
+  {
+    "id": "02.03",
+    "title": "Telusuri bilangan biner dan teks",
+    "material": "02-komputer-dan-terminal/03-bit-byte-dan-teks/TEORI.md",
+    "example": "02-komputer-dan-terminal/03-bit-byte-dan-teks/contoh.mjs",
+    "exercise": "02-komputer-dan-terminal/03-bit-byte-dan-teks/latihan.txt",
+    "test": "02-komputer-dan-terminal/03-bit-byte-dan-teks/uji.test.mjs",
+    "debug": "02-komputer-dan-terminal/03-bit-byte-dan-teks/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "02.02"
+    ],
+    "expectedOutput": [
+      "1101",
+      "1",
+      "2"
+    ],
+    "source": [
+      "R84",
+      "R85",
+      "R47",
+      "R09"
+    ]
+  },
+  {
+    "id": "03.01",
+    "title": "Gabungkan dua instruksi tampilan",
+    "material": "03-javascript-dasar/01-halo-dunia/TEORI.md",
+    "example": "03-javascript-dasar/01-halo-dunia/01-contoh-pesan.js",
+    "exercise": "03-javascript-dasar/01-halo-dunia/latihan.mjs",
+    "test": "03-javascript-dasar/01-halo-dunia/uji.test.mjs",
+    "debug": "03-javascript-dasar/01-halo-dunia/02-debug-pesan.js",
+    "syntaxError": true,
+    "prerequisites": [
+      "02.03"
+    ],
+    "expectedOutput": [
+      "Halo, dunia!",
+      "Saya sedang belajar."
+    ],
+    "source": [
+      "R05",
+      "R06",
+      "R08"
+    ]
+  },
+  {
+    "id": "03.02",
+    "title": "Kenali teks, angka, dan kondisi",
+    "material": "03-javascript-dasar/02-nilai-dan-tipe/TEORI.md",
+    "example": "03-javascript-dasar/02-nilai-dan-tipe/01-contoh-nilai.js",
+    "exercise": "03-javascript-dasar/02-nilai-dan-tipe/latihan.mjs",
+    "test": "03-javascript-dasar/02-nilai-dan-tipe/uji.test.mjs",
+    "debug": "03-javascript-dasar/02-nilai-dan-tipe/02-debug-nilai.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.01"
+    ],
+    "expectedOutput": [
+      "7",
+      "7",
+      "string",
+      "boolean",
+      "null",
+      "undefined"
+    ],
+    "source": [
+      "R08",
+      "R09"
+    ]
+  },
+  {
+    "id": "03.03",
+    "title": "Simpan nilai dengan let dan const",
+    "material": "03-javascript-dasar/03-variabel/TEORI.md",
+    "example": "03-javascript-dasar/03-variabel/01-contoh-stok.js",
+    "exercise": "03-javascript-dasar/03-variabel/latihan.mjs",
+    "test": "03-javascript-dasar/03-variabel/uji.test.mjs",
+    "debug": "03-javascript-dasar/03-variabel/02-debug-stok.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.02"
+    ],
+    "expectedOutput": [
+      "4",
+      "Buku",
+      "5"
+    ],
+    "source": [
+      "R08",
+      "R09"
+    ]
+  },
+  {
+    "id": "03.04",
+    "title": "Ubah teks menjadi angka dengan sengaja",
+    "material": "03-javascript-dasar/04-konversi-tipe/TEORI.md",
+    "example": "03-javascript-dasar/04-konversi-tipe/01-contoh-konversi.js",
+    "exercise": "03-javascript-dasar/04-konversi-tipe/latihan.mjs",
+    "test": "03-javascript-dasar/04-konversi-tipe/uji.test.mjs",
+    "debug": "03-javascript-dasar/04-konversi-tipe/02-debug-konversi.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.03"
+    ],
+    "expectedOutput": [
+      "123",
+      "15",
+      "true"
+    ],
+    "source": [
+      "R08",
+      "R11"
+    ]
+  },
+  {
+    "id": "03.05",
+    "title": "Hitung dan bandingkan nilai",
+    "material": "03-javascript-dasar/05-operator/TEORI.md",
+    "example": "03-javascript-dasar/05-operator/01-contoh-operator.js",
+    "exercise": "03-javascript-dasar/05-operator/latihan.mjs",
+    "test": "03-javascript-dasar/05-operator/uji.test.mjs",
+    "debug": "03-javascript-dasar/05-operator/02-debug-operator.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.04"
+    ],
+    "expectedOutput": [
+      "6000",
+      "false"
+    ],
+    "source": [
+      "R11",
+      "R12"
+    ]
+  },
+  {
+    "id": "03.06",
+    "title": "Pilih cabang berdasarkan kondisi",
+    "material": "03-javascript-dasar/06-kondisi/TEORI.md",
+    "example": "03-javascript-dasar/06-kondisi/01-contoh-percabangan.js",
+    "exercise": "03-javascript-dasar/06-kondisi/latihan.mjs",
+    "test": "03-javascript-dasar/06-kondisi/uji.test.mjs",
+    "debug": "03-javascript-dasar/06-kondisi/02-debug-percabangan.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.05"
+    ],
+    "expectedOutput": [
+      "Lulus"
+    ],
+    "source": [
+      "R11",
+      "R13"
+    ]
+  },
+  {
+    "id": "03.07",
+    "title": "Ulangi pekerjaan dengan for",
+    "material": "03-javascript-dasar/07-perulangan-for/TEORI.md",
+    "example": "03-javascript-dasar/07-perulangan-for/01-contoh-akumulator.js",
+    "exercise": "03-javascript-dasar/07-perulangan-for/latihan.mjs",
+    "test": "03-javascript-dasar/07-perulangan-for/uji.test.mjs",
+    "debug": "03-javascript-dasar/07-perulangan-for/02-debug-akumulator.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.06"
+    ],
+    "expectedOutput": [
+      "6"
+    ],
+    "source": [
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "03.08",
+    "title": "Hentikan loop pada kondisi yang tepat",
+    "material": "03-javascript-dasar/08-perulangan-while/TEORI.md",
+    "example": "03-javascript-dasar/08-perulangan-while/01-contoh-while.js",
+    "exercise": "03-javascript-dasar/08-perulangan-while/latihan.mjs",
+    "test": "03-javascript-dasar/08-perulangan-while/uji.test.mjs",
+    "debug": "03-javascript-dasar/08-perulangan-while/02-debug-while.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.07"
+    ],
+    "expectedOutput": [
+      "3",
+      "1"
+    ],
+    "source": [
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "03.09",
+    "title": "Pisahkan hitungan ke dalam fungsi",
+    "material": "03-javascript-dasar/09-fungsi/TEORI.md",
+    "example": "03-javascript-dasar/09-fungsi/01-contoh-fungsi.js",
+    "exercise": "03-javascript-dasar/09-fungsi/latihan.mjs",
+    "test": "03-javascript-dasar/09-fungsi/uji.test.mjs",
+    "debug": "03-javascript-dasar/09-fungsi/02-debug-fungsi.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.08"
+    ],
+    "expectedOutput": [
+      "3000",
+      "0"
+    ],
+    "source": [
+      "R16",
+      "R07",
+      "R15",
+      "R06"
+    ]
+  },
+  {
+    "id": "03.10",
+    "title": "Proses daftar dengan array",
+    "material": "03-javascript-dasar/10-array/TEORI.md",
+    "example": "03-javascript-dasar/10-array/01-contoh-array.js",
+    "exercise": "03-javascript-dasar/10-array/latihan.mjs",
+    "test": "03-javascript-dasar/10-array/uji.test.mjs",
+    "debug": "03-javascript-dasar/10-array/02-debug-array.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.09"
+    ],
+    "expectedOutput": [
+      "6500"
+    ],
+    "source": [
+      "R17",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "03.11",
+    "title": "Kelompokkan properti dalam object",
+    "material": "03-javascript-dasar/11-object/TEORI.md",
+    "example": "03-javascript-dasar/11-object/01-contoh-objek.js",
+    "exercise": "03-javascript-dasar/11-object/latihan.mjs",
+    "test": "03-javascript-dasar/11-object/uji.test.mjs",
+    "debug": "03-javascript-dasar/11-object/02-debug-objek.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.10"
+    ],
+    "expectedOutput": [
+      "Buku",
+      "3",
+      "6000"
+    ],
+    "source": [
+      "R18",
+      "R17"
+    ]
+  },
+  {
+    "id": "03.12",
+    "title": "Baca tata bahasa dan makna ekspresi",
+    "material": "03-javascript-dasar/12-tata-bahasa/TEORI.md",
+    "example": "03-javascript-dasar/12-tata-bahasa/01-contoh-prioritas.js",
+    "exercise": "03-javascript-dasar/12-tata-bahasa/latihan.mjs",
+    "test": "03-javascript-dasar/12-tata-bahasa/uji.test.mjs",
+    "debug": "03-javascript-dasar/12-tata-bahasa/02-debug-prioritas.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.11"
+    ],
+    "expectedOutput": [
+      "4500"
+    ],
+    "source": [
+      "R44",
+      "R12"
+    ]
+  },
+  {
+    "id": "03.13",
+    "title": "Pilih aksi dari beberapa kode tetap",
+    "material": "03-javascript-dasar/13-pilihan-switch/TEORI.md",
+    "example": "03-javascript-dasar/13-pilihan-switch/01-contoh-switch.js",
+    "exercise": "03-javascript-dasar/13-pilihan-switch/latihan.mjs",
+    "test": "03-javascript-dasar/13-pilihan-switch/uji.test.mjs",
+    "debug": "03-javascript-dasar/13-pilihan-switch/02-debug-switch.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.12"
+    ],
+    "expectedOutput": [
+      "Ambil"
+    ],
+    "source": [
+      "R13",
+      "R19"
+    ]
+  },
+  {
+    "id": "04.01",
+    "title": "Ubah masalah menjadi urutan langkah",
+    "material": "04-logika-dan-problem-solving/01-alur-langkah/TEORI.md",
+    "example": "04-logika-dan-problem-solving/01-alur-langkah/01-contoh-alur.js",
+    "exercise": "04-logika-dan-problem-solving/01-alur-langkah/latihan.mjs",
+    "test": "04-logika-dan-problem-solving/01-alur-langkah/uji.test.mjs",
+    "debug": "04-logika-dan-problem-solving/01-alur-langkah/02-debug-alur.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "03.13"
+    ],
+    "expectedOutput": [
+      "5000"
+    ],
+    "source": [
+      "R08",
+      "R10"
+    ]
+  },
+  {
+    "id": "04.02",
+    "title": "Gabungkan algoritma, array, dan object",
+    "material": "04-logika-dan-problem-solving/02-algoritma-keranjang/TEORI.md",
+    "example": "04-logika-dan-problem-solving/02-algoritma-keranjang/01-contoh-kategori.js",
+    "exercise": "04-logika-dan-problem-solving/02-algoritma-keranjang/latihan.mjs",
+    "test": "04-logika-dan-problem-solving/02-algoritma-keranjang/uji.test.mjs",
+    "debug": "04-logika-dan-problem-solving/02-algoritma-keranjang/02-debug-kategori.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "04.01",
+      "03.11"
+    ],
+    "expectedOutput": [
+      "7000"
+    ],
+    "source": [
+      "R13",
+      "R16",
+      "R17",
+      "R18"
+    ]
+  },
+  {
+    "id": "04.03",
+    "title": "Uji asumsi dengan contoh penyangkal",
+    "material": "04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian/TEORI.md",
+    "example": "04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian/01-contoh-invarian.js",
+    "exercise": "04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian/latihan.mjs",
+    "test": "04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian/uji.test.mjs",
+    "debug": "04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian/02-debug-invarian.js",
+    "syntaxError": false,
+    "prerequisites": [
+      "04.02"
+    ],
+    "expectedOutput": [
+      "2"
+    ],
+    "source": [
+      "R10",
+      "R13",
+      "R17",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.01",
+    "title": "Pisahkan tanggung jawab saat dibutuhkan",
+    "material": "05-javascript-lanjutan/01-batas-modul/TEORI.md",
+    "example": "05-javascript-lanjutan/01-batas-modul/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/01-batas-modul/latihan.mjs",
+    "test": "05-javascript-lanjutan/01-batas-modul/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/01-batas-modul/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "04.03"
+    ],
+    "expectedOutput": [
+      "true",
+      "false"
+    ],
+    "source": [
+      "R07",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.02",
+    "title": "Baca JSON sebagai data",
+    "material": "05-javascript-lanjutan/02-json/TEORI.md",
+    "example": "05-javascript-lanjutan/02-json/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/02-json/latihan.json",
+    "test": "05-javascript-lanjutan/02-json/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/02-json/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.01",
+      "03.11"
+    ],
+    "expectedOutput": [
+      "6",
+      "\"Buku\""
+    ],
+    "source": [
+      "R07",
+      "R47",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.03",
+    "title": "Bedakan error parsing dan validasi",
+    "material": "05-javascript-lanjutan/03-penanganan-error/TEORI.md",
+    "example": "05-javascript-lanjutan/03-penanganan-error/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/03-penanganan-error/latihan.mjs",
+    "test": "05-javascript-lanjutan/03-penanganan-error/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/03-penanganan-error/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.02"
+    ],
+    "expectedOutput": [
+      "0",
+      "RangeError",
+      "SyntaxError"
+    ],
+    "source": [
+      "R13",
+      "R47",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.04",
+    "title": "Lacak scope dan state dalam closure",
+    "material": "05-javascript-lanjutan/04-scope-dan-closure/TEORI.md",
+    "example": "05-javascript-lanjutan/04-scope-dan-closure/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/04-scope-dan-closure/latihan.mjs",
+    "test": "05-javascript-lanjutan/04-scope-dan-closure/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/04-scope-dan-closure/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.03"
+    ],
+    "expectedOutput": [
+      "1",
+      "11",
+      "2"
+    ],
+    "source": [
+      "R08",
+      "R45",
+      "R46"
+    ]
+  },
+  {
+    "id": "05.05",
+    "title": "Tunggu hasil dengan Promise dan await",
+    "material": "05-javascript-lanjutan/05-promise-dan-await/TEORI.md",
+    "example": "05-javascript-lanjutan/05-promise-dan-await/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/05-promise-dan-await/latihan.mjs",
+    "test": "05-javascript-lanjutan/05-promise-dan-await/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/05-promise-dan-await/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.04"
+    ],
+    "expectedOutput": [
+      "true"
+    ],
+    "source": [
+      "R45",
+      "R43",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.06",
+    "title": "Lacak call stack, microtask, dan timer",
+    "material": "05-javascript-lanjutan/06-antrean-eksekusi/TEORI.md",
+    "example": "05-javascript-lanjutan/06-antrean-eksekusi/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/06-antrean-eksekusi/latihan.mjs",
+    "test": "05-javascript-lanjutan/06-antrean-eksekusi/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/06-antrean-eksekusi/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.05"
+    ],
+    "expectedOutput": [
+      "awal",
+      "akhir",
+      "promise",
+      "microtask",
+      "timer"
+    ],
+    "source": [
+      "R43",
+      "R45",
+      "R48"
+    ]
+  },
+  {
+    "id": "05.07",
+    "title": "Bandingkan loop dengan filter dan map",
+    "material": "05-javascript-lanjutan/07-pilih-dan-petakan/TEORI.md",
+    "example": "05-javascript-lanjutan/07-pilih-dan-petakan/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/07-pilih-dan-petakan/latihan.mjs",
+    "test": "05-javascript-lanjutan/07-pilih-dan-petakan/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/07-pilih-dan-petakan/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.06"
+    ],
+    "expectedOutput": [
+      "[\"Buku\",\"Map\"]"
+    ],
+    "source": [
+      "R17",
+      "R16",
+      "R10"
+    ]
+  },
+  {
+    "id": "05.08",
+    "title": "Uraikan properti dan buat salinan dangkal",
+    "material": "05-javascript-lanjutan/08-salin-dan-uraikan-data/TEORI.md",
+    "example": "05-javascript-lanjutan/08-salin-dan-uraikan-data/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/08-salin-dan-uraikan-data/latihan.mjs",
+    "test": "05-javascript-lanjutan/08-salin-dan-uraikan-data/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/08-salin-dan-uraikan-data/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.07"
+    ],
+    "expectedOutput": [
+      "5",
+      "4 Buku"
+    ],
+    "source": [
+      "R08",
+      "R12",
+      "R18",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.09",
+    "title": "Lacak properti instance dan metode class",
+    "material": "05-javascript-lanjutan/09-class-dan-prototipe/TEORI.md",
+    "example": "05-javascript-lanjutan/09-class-dan-prototipe/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/09-class-dan-prototipe/latihan.mjs",
+    "test": "05-javascript-lanjutan/09-class-dan-prototipe/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/09-class-dan-prototipe/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.08",
+      "05.04"
+    ],
+    "expectedOutput": [
+      "true 1 1",
+      "true"
+    ],
+    "source": [
+      "R18",
+      "R46",
+      "R86",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.10",
+    "title": "Minta hasil bertahap dari generator",
+    "material": "05-javascript-lanjutan/10-iterator-dan-generator/TEORI.md",
+    "example": "05-javascript-lanjutan/10-iterator-dan-generator/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/10-iterator-dan-generator/latihan.mjs",
+    "test": "05-javascript-lanjutan/10-iterator-dan-generator/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/10-iterator-dan-generator/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.09",
+      "05.07"
+    ],
+    "expectedOutput": [
+      "2",
+      "4",
+      "true"
+    ],
+    "source": [
+      "R17",
+      "R87",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.11",
+    "title": "Hitung waktu dengan satuan dan zona yang jelas",
+    "material": "05-javascript-lanjutan/11-tanggal-dan-presisi/TEORI.md",
+    "example": "05-javascript-lanjutan/11-tanggal-dan-presisi/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/11-tanggal-dan-presisi/latihan.mjs",
+    "test": "05-javascript-lanjutan/11-tanggal-dan-presisi/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/11-tanggal-dan-presisi/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.10"
+    ],
+    "expectedOutput": [
+      "2026-12-04T00:00:00.000Z"
+    ],
+    "source": [
+      "R11",
+      "R88",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.12",
+    "title": "Periksa respons Fetch sebelum menggunakan data",
+    "material": "05-javascript-lanjutan/12-fetch-dan-validasi/TEORI.md",
+    "example": "05-javascript-lanjutan/12-fetch-dan-validasi/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/12-fetch-dan-validasi/latihan.mjs",
+    "test": "05-javascript-lanjutan/12-fetch-dan-validasi/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/12-fetch-dan-validasi/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.11",
+      "05.05",
+      "05.03"
+    ],
+    "expectedOutput": [
+      "5"
+    ],
+    "source": [
+      "R48",
+      "R89",
+      "R47",
+      "R19"
+    ]
+  },
+  {
+    "id": "05.13",
+    "title": "Rapikan teks dan format angka di batas tampilan",
+    "material": "05-javascript-lanjutan/13-teks-dan-angka/TEORI.md",
+    "example": "05-javascript-lanjutan/13-teks-dan-angka/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/13-teks-dan-angka/latihan.mjs",
+    "test": "05-javascript-lanjutan/13-teks-dan-angka/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/13-teks-dan-angka/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.12",
+      "03.04"
+    ],
+    "expectedOutput": [
+      "kg",
+      "2.50",
+      "number string"
+    ],
+    "source": [
+      "R11",
+      "R93"
+    ]
+  },
+  {
+    "id": "05.14",
+    "title": "Amati retensi data di JavaScript",
+    "material": "05-javascript-lanjutan/14-retensi-dan-memori/TEORI.md",
+    "example": "05-javascript-lanjutan/14-retensi-dan-memori/contoh.mjs",
+    "exercise": "05-javascript-lanjutan/14-retensi-dan-memori/latihan.mjs",
+    "test": "05-javascript-lanjutan/14-retensi-dan-memori/uji.test.mjs",
+    "debug": "05-javascript-lanjutan/14-retensi-dan-memori/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.13",
+      "05.04",
+      "02.02"
+    ],
+    "expectedOutput": [
+      "Entri tersimpan: 3",
+      "Heap terukur: true"
+    ],
+    "source": [
+      "R22",
+      "R94"
+    ]
+  },
+  {
+    "id": "06.01",
+    "title": "Bandingkan cara mencari data",
+    "material": "06-struktur-data-dan-big-o/01-pencarian/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/01-pencarian/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/01-pencarian/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/01-pencarian/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/01-pencarian/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "05.14"
+    ],
+    "expectedOutput": [
+      "5 6",
+      "5 2"
+    ],
+    "source": [
+      "R10",
+      "R17"
+    ]
+  },
+  {
+    "id": "06.02",
+    "title": "Pilih struktur data menurut operasinya",
+    "material": "06-struktur-data-dan-big-o/02-map-dan-set/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/02-map-dan-set/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/02-map-dan-set/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/02-map-dan-set/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/02-map-dan-set/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.01"
+    ],
+    "expectedOutput": [
+      "2",
+      "2"
+    ],
+    "source": [
+      "R20",
+      "R09"
+    ]
+  },
+  {
+    "id": "06.03",
+    "title": "Jelaskan pertumbuhan waktu dan memori",
+    "material": "06-struktur-data-dan-big-o/03-big-o/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/03-big-o/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/03-big-o/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/03-big-o/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/03-big-o/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.02"
+    ],
+    "expectedOutput": [
+      "3"
+    ],
+    "source": [
+      "R10",
+      "R21",
+      "R22",
+      "R23"
+    ]
+  },
+  {
+    "id": "06.04",
+    "title": "Telusuri rekursi dan kasus dasar",
+    "material": "06-struktur-data-dan-big-o/04-rekursi/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/04-rekursi/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/04-rekursi/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/04-rekursi/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/04-rekursi/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.03"
+    ],
+    "expectedOutput": [
+      "6"
+    ],
+    "source": [
+      "R45",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.05",
+    "title": "Telusuri pengurutan dengan penyisipan",
+    "material": "06-struktur-data-dan-big-o/05-pengurutan/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/05-pengurutan/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/05-pengurutan/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/05-pengurutan/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/05-pengurutan/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.04"
+    ],
+    "expectedOutput": [
+      "[2,3,4]",
+      "[4,2,3]"
+    ],
+    "source": [
+      "R09",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.06",
+    "title": "Gunakan stack dan queue",
+    "material": "06-struktur-data-dan-big-o/06-stack-dan-queue/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/06-stack-dan-queue/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/06-stack-dan-queue/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/06-stack-dan-queue/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/06-stack-dan-queue/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.05"
+    ],
+    "expectedOutput": [
+      "Undo: B",
+      "Dilayani: A"
+    ],
+    "source": [
+      "R09",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.07",
+    "title": "Ikuti referensi pada linked list",
+    "material": "06-struktur-data-dan-big-o/07-linked-list/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/07-linked-list/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/07-linked-list/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/07-linked-list/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/07-linked-list/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.06"
+    ],
+    "expectedOutput": [
+      "4",
+      "7"
+    ],
+    "source": [
+      "R10",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.08",
+    "title": "Tangani tabrakan pada hash table",
+    "material": "06-struktur-data-dan-big-o/08-hash-table/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/08-hash-table/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/08-hash-table/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/08-hash-table/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/08-hash-table/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.07"
+    ],
+    "expectedOutput": [
+      "A B C"
+    ],
+    "source": [
+      "R09",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.09",
+    "title": "Telusuri tree dan binary search tree",
+    "material": "06-struktur-data-dan-big-o/09-tree/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/09-tree/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/09-tree/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/09-tree/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/09-tree/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.08"
+    ],
+    "expectedOutput": [
+      "2",
+      "5",
+      "8"
+    ],
+    "source": [
+      "R10",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.10",
+    "title": "Jaga prioritas dengan binary heap",
+    "material": "06-struktur-data-dan-big-o/10-heap/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/10-heap/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/10-heap/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/10-heap/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/10-heap/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.09"
+    ],
+    "expectedOutput": [
+      "[2,3,4,5]"
+    ],
+    "source": [
+      "R92"
+    ]
+  },
+  {
+    "id": "06.11",
+    "title": "Telusuri graph dengan BFS dan DFS",
+    "material": "06-struktur-data-dan-big-o/11-graph/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/11-graph/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/11-graph/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/11-graph/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/11-graph/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.10"
+    ],
+    "expectedOutput": [
+      "BFS: A B C D",
+      "DFS: A B D C"
+    ],
+    "source": [
+      "R10",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.12",
+    "title": "Batasi pekerjaan dengan two pointers dan sliding window",
+    "material": "06-struktur-data-dan-big-o/12-pointer-dan-jendela/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/12-pointer-dan-jendela/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/12-pointer-dan-jendela/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/12-pointer-dan-jendela/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/12-pointer-dan-jendela/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.11"
+    ],
+    "expectedOutput": [
+      "Pasangan: 1 2",
+      "Jumlah jendela: 3",
+      "Jumlah jendela: 6",
+      "Jumlah jendela: 11"
+    ],
+    "source": [
+      "R10",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.13",
+    "title": "Buktikan pilihan greedy",
+    "material": "06-struktur-data-dan-big-o/13-greedy/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/13-greedy/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/13-greedy/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/13-greedy/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/13-greedy/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.12"
+    ],
+    "expectedOutput": [
+      "A C"
+    ],
+    "source": [
+      "R10",
+      "R92"
+    ]
+  },
+  {
+    "id": "06.14",
+    "title": "Gunakan dynamic programming saat submasalah berulang",
+    "material": "06-struktur-data-dan-big-o/14-dynamic-programming/TEORI.md",
+    "example": "06-struktur-data-dan-big-o/14-dynamic-programming/contoh.mjs",
+    "exercise": "06-struktur-data-dan-big-o/14-dynamic-programming/latihan.mjs",
+    "test": "06-struktur-data-dan-big-o/14-dynamic-programming/uji.test.mjs",
+    "debug": "06-struktur-data-dan-big-o/14-dynamic-programming/debug.mjs",
+    "syntaxError": false,
+    "prerequisites": [
+      "06.13"
+    ],
+    "expectedOutput": [
+      "2"
+    ],
+    "source": [
+      "R10",
+      "R92"
+    ]
+  },
+  {
+    "id": "07.01",
+    "title": "Bedakan snapshot dan perubahan lokal",
+    "material": "07-git-dan-github/01-snapshot/TEORI.md",
+    "example": "07-git-dan-github/01-snapshot/contoh.sh",
+    "test": "07-git-dan-github/01-snapshot/uji.test.mjs",
+    "prerequisites": [
+      "06.14"
+    ],
+    "expectedOutput": [
+      "MM catatan.txt",
+      "1\t0\tcatatan.txt",
+      "1\t0\tcatatan.txt"
+    ],
+    "source": [
+      "R90"
+    ],
+    "runner": "bash"
+  },
+  {
+    "id": "07.02",
+    "title": "Selesaikan konflik cabang",
+    "material": "07-git-dan-github/02-branch-dan-konflik/TEORI.md",
+    "example": "07-git-dan-github/02-branch-dan-konflik/contoh.sh",
+    "test": "07-git-dan-github/02-branch-dan-konflik/uji.test.mjs",
+    "prerequisites": [
+      "07.01"
+    ],
+    "expectedOutput": [
+      "UU catatan.txt",
+      "Waktu: 08.30",
+      "2 induk"
+    ],
+    "source": [
+      "R90"
+    ],
+    "runner": "bash"
+  },
+  {
+    "id": "07.03",
+    "title": "Gunakan remote dan tag lokal",
+    "material": "07-git-dan-github/03-remote-dan-rilis/TEORI.md",
+    "example": "07-git-dan-github/03-remote-dan-rilis/contoh.sh",
+    "test": "07-git-dan-github/03-remote-dan-rilis/uji.test.mjs",
+    "prerequisites": [
+      "07.02"
+    ],
+    "expectedOutput": [
+      "Versi awal",
+      "Versi awal",
+      "Versi rilis"
+    ],
+    "source": [
+      "R90",
+      "R91"
+    ],
+    "runner": "bash"
+  },
+  {
+    "id": "07.04",
+    "title": "Siapkan review kontribusi",
+    "material": "07-git-dan-github/04-review/TEORI.md",
+    "example": "07-git-dan-github/04-review/contoh.sh",
+    "test": "07-git-dan-github/04-review/uji.test.mjs",
+    "prerequisites": [
+      "07.03"
+    ],
+    "expectedOutput": [
+      "catatan.txt",
+      "Commit usulan: 1"
+    ],
+    "source": [
+      "R90",
+      "R91"
+    ],
+    "runner": "bash"
+  },
+  {
+    "id": "08.01",
+    "title": "Bangun dokumen HTML dengan struktur dan metadata",
+    "material": "08-html/01-dokumen/TEORI.md",
+    "example": "08-html/01-dokumen/contoh.html",
+    "test": "08-html/01-dokumen/uji.test.mjs",
+    "prerequisites": [
+      "07.04"
+    ],
+    "testCommand": "node --test 08-html/01-dokumen/uji.test.mjs",
+    "source": [
+      "R26",
+      "R49"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "08.02",
+    "title": "Buat navigasi, gambar, dan tabel data",
+    "material": "08-html/02-navigasi-dan-data/TEORI.md",
+    "example": "08-html/02-navigasi-dan-data/contoh.html",
+    "test": "08-html/02-navigasi-dan-data/uji.test.mjs",
+    "prerequisites": [
+      "08.01"
+    ],
+    "testCommand": "node --test 08-html/02-navigasi-dan-data/uji.test.mjs",
+    "source": [
+      "R26",
+      "R27"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "08.03",
+    "title": "Hubungkan label dan masukan pengguna",
+    "material": "08-html/03-formulir/TEORI.md",
+    "example": "08-html/03-formulir/contoh.html",
+    "test": "08-html/03-formulir/uji.test.mjs",
+    "prerequisites": [
+      "08.02"
+    ],
+    "testCommand": "node --test 08-html/03-formulir/uji.test.mjs",
+    "source": [
+      "R26",
+      "R27"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "09.01",
+    "title": "Buktikan aturan CSS yang menang",
+    "material": "09-css/01-cascade/TEORI.md",
+    "example": "09-css/01-cascade/contoh.html",
+    "test": "09-css/01-cascade/uji.test.mjs",
+    "extraFiles": [
+      "09-css/01-cascade/contoh.css"
+    ],
+    "prerequisites": [
+      "08.03"
+    ],
+    "testCommand": "node --test 09-css/01-cascade/uji.test.mjs",
+    "source": [
+      "R50",
+      "R54"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "09.02",
+    "title": "Ubah ukuran dan posisi kotak",
+    "material": "09-css/02-layout/TEORI.md",
+    "example": "09-css/02-layout/contoh.html",
+    "test": "09-css/02-layout/uji.test.mjs",
+    "extraFiles": [
+      "09-css/02-layout/contoh.css"
+    ],
+    "prerequisites": [
+      "09.01"
+    ],
+    "testCommand": "node --test 09-css/02-layout/uji.test.mjs",
+    "source": [
+      "R50"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "09.03",
+    "title": "Sesuaikan layout dengan ruang",
+    "material": "09-css/03-responsif/TEORI.md",
+    "example": "09-css/03-responsif/contoh.html",
+    "test": "09-css/03-responsif/uji.test.mjs",
+    "extraFiles": [
+      "09-css/03-responsif/contoh.css"
+    ],
+    "prerequisites": [
+      "09.02"
+    ],
+    "testCommand": "node --test 09-css/03-responsif/uji.test.mjs",
+    "source": [
+      "R50",
+      "R27"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "09.04",
+    "title": "Buat fokus dan gerak yang dapat dikendalikan",
+    "material": "09-css/04-gerak-dan-fokus/TEORI.md",
+    "example": "09-css/04-gerak-dan-fokus/contoh.html",
+    "test": "09-css/04-gerak-dan-fokus/uji.test.mjs",
+    "extraFiles": [
+      "09-css/04-gerak-dan-fokus/contoh.css"
+    ],
+    "prerequisites": [
+      "09.03"
+    ],
+    "testCommand": "node --test 09-css/04-gerak-dan-fokus/uji.test.mjs",
+    "source": [
+      "R27",
+      "R54"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "10.01",
+    "title": "Susun formulir dengan HTML, CSS, dan DOM",
+    "material": "10-javascript-browser/01-formulir-stok/TEORI.md",
+    "example": "10-javascript-browser/01-formulir-stok/contoh.html",
+    "exercise": "10-javascript-browser/01-formulir-stok/latihan.html",
+    "test": "10-javascript-browser/01-formulir-stok/uji.html",
+    "debug": "10-javascript-browser/01-formulir-stok/debug.js",
+    "runner": "lab",
+    "prerequisites": [
+      "03.02",
+      "03.06",
+      "03.09",
+      "09.04"
+    ],
+    "source": [
+      "R26",
+      "R27",
+      "R49",
+      "R50",
+      "R54",
+      "R75",
+      "R80",
+      "R81"
+    ],
+    "testCommand": "http://127.0.0.1:8000/uji.html",
+    "extraFiles": [
+      "10-javascript-browser/01-formulir-stok/contoh.css",
+      "10-javascript-browser/01-formulir-stok/contoh.js",
+      "10-javascript-browser/01-formulir-stok/latihan.css",
+      "10-javascript-browser/01-formulir-stok/latihan.js",
+      "10-javascript-browser/01-formulir-stok/uji.js"
+    ]
+  },
+  {
+    "id": "10.02",
+    "title": "Gunakan delegasi event pada daftar dinamis",
+    "material": "10-javascript-browser/02-event-dan-dom/TEORI.md",
+    "example": "10-javascript-browser/02-event-dan-dom/contoh.mjs",
+    "test": "10-javascript-browser/02-event-dan-dom/uji.test.mjs",
+    "prerequisites": [
+      "10.01"
+    ],
+    "expectedOutput": [
+      "[{\"id\":\"a\",\"active\":false},{\"id\":\"b\",\"active\":true}]"
+    ],
+    "source": [
+      "R75",
+      "R81"
+    ],
+    "extraFiles": [
+      "10-javascript-browser/02-event-dan-dom/contoh.html"
+    ]
+  },
+  {
+    "id": "10.03",
+    "title": "Pertahankan state dengan storage",
+    "material": "10-javascript-browser/03-penyimpanan/TEORI.md",
+    "example": "10-javascript-browser/03-penyimpanan/contoh.mjs",
+    "test": "10-javascript-browser/03-penyimpanan/uji.test.mjs",
+    "prerequisites": [
+      "10.02"
+    ],
+    "expectedOutput": [
+      "Awal: kosong",
+      "Simpan: A",
+      "Rusak: kosong"
+    ],
+    "source": [
+      "R26",
+      "R47"
+    ],
+    "extraFiles": []
+  },
+  {
+    "id": "10.04",
+    "title": "Lacak permintaan data dan perubahan tampilan",
+    "material": "10-javascript-browser/04-api-dan-rendering/TEORI.md",
+    "example": "10-javascript-browser/04-api-dan-rendering/contoh.mjs",
+    "test": "10-javascript-browser/04-api-dan-rendering/uji.test.mjs",
+    "prerequisites": [
+      "10.03"
+    ],
+    "expectedOutput": [
+      "hari=Senin+Siang",
+      "1 kegiatan",
+      "Jadwal tidak tersedia"
+    ],
+    "source": [
+      "R79",
+      "R80",
+      "R81"
+    ],
+    "extraFiles": [
+      "10-javascript-browser/04-api-dan-rendering/data.json"
+    ]
+  },
+  {
+    "id": "11.01",
+    "title": "Bedakan tipe TypeScript dan validasi saat program berjalan",
+    "material": "11-typescript/01-tipe-dan-validasi/TEORI.md",
+    "example": "11-typescript/01-tipe-dan-validasi/contoh.mts",
+    "exercise": "11-typescript/01-tipe-dan-validasi/latihan.mts",
+    "test": "11-typescript/01-tipe-dan-validasi/uji.test.mjs",
+    "debug": "11-typescript/01-tipe-dan-validasi/debug.mts",
+    "runner": "lab",
+    "prerequisites": [
+      "03.02",
+      "03.09",
+      "05.03",
+      "10.04"
+    ],
+    "source": [
+      "R28",
+      "R74",
+      "R76",
+      "R77",
+      "R78"
+    ],
+    "testCommand": "npm test --prefix 11-typescript/01-tipe-dan-validasi",
+    "extraFiles": [
+      "11-typescript/01-tipe-dan-validasi/tsconfig.json",
+      "11-typescript/01-tipe-dan-validasi/package.json",
+      "11-typescript/01-tipe-dan-validasi/package-lock.json"
+    ]
+  },
+  {
+    "id": "11.02",
+    "title": "Bentuk kontrak object yang dapat dipersempit",
+    "material": "11-typescript/02-kontrak-struktural/TEORI.md",
+    "example": "11-typescript/02-kontrak-struktural/contoh.mts",
+    "test": "11-typescript/02-kontrak-struktural/uji.test.mjs",
+    "prerequisites": [
+      "11.01"
+    ],
+    "testCommand": "node --test 11-typescript/02-kontrak-struktural/uji.test.mjs",
+    "source": [
+      "R28"
+    ],
+    "extraFiles": [],
+    "runner": "lab"
+  },
+  {
+    "id": "11.03",
+    "title": "Pertahankan tipe dengan generic",
+    "material": "11-typescript/03-generic-dan-utility/TEORI.md",
+    "example": "11-typescript/03-generic-dan-utility/contoh.mts",
+    "test": "11-typescript/03-generic-dan-utility/uji.test.mjs",
+    "prerequisites": [
+      "11.02"
+    ],
+    "testCommand": "node --test 11-typescript/03-generic-dan-utility/uji.test.mjs",
+    "source": [
+      "R28"
+    ],
+    "extraFiles": [],
+    "runner": "lab"
+  },
+  {
+    "id": "11.04",
+    "title": "Publikasikan kontrak modul lokal",
+    "material": "11-typescript/04-modul-dan-deklarasi/TEORI.md",
+    "example": "11-typescript/04-modul-dan-deklarasi/contoh.mts",
+    "test": "11-typescript/04-modul-dan-deklarasi/uji.test.mjs",
+    "prerequisites": [
+      "11.03"
+    ],
+    "testCommand": "node --test 11-typescript/04-modul-dan-deklarasi/uji.test.mjs",
+    "source": [
+      "R28",
+      "R76",
+      "R78"
+    ],
+    "extraFiles": [
+      "11-typescript/04-modul-dan-deklarasi/format.mjs",
+      "11-typescript/04-modul-dan-deklarasi/format.d.mts"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "12.01",
+    "title": "Bangun komponen yang diperbarui oleh state",
+    "material": "12-frontend-engineering/01-reaktivitas/TEORI.md",
+    "example": "12-frontend-engineering/01-reaktivitas/main.tsx",
+    "test": "12-frontend-engineering/01-reaktivitas/katalog.test.tsx",
+    "prerequisites": [
+      "11.04"
+    ],
+    "testCommand": "npm test --prefix 12-frontend-engineering/01-reaktivitas",
+    "source": [
+      "R29",
+      "R28"
+    ],
+    "extraFiles": [
+      "12-frontend-engineering/01-reaktivitas/katalog.tsx",
+      "12-frontend-engineering/01-reaktivitas/aplikasi.tsx",
+      "12-frontend-engineering/01-reaktivitas/aplikasi.test.tsx",
+      "12-frontend-engineering/01-reaktivitas/package.json",
+      "12-frontend-engineering/01-reaktivitas/package-lock.json"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "12.02",
+    "title": "Pisahkan state, rute, dan respons data",
+    "material": "12-frontend-engineering/02-data-dan-routing/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "12.01"
+    ],
+    "testCommand": "npm test --prefix 12-frontend-engineering/01-reaktivitas",
+    "source": [
+      "R29",
+      "R80"
+    ],
+    "extraFiles": [],
+    "runner": "lab"
+  },
+  {
+    "id": "12.03",
+    "title": "Uji tampilan dan batas optimasi",
+    "material": "12-frontend-engineering/03-kualitas-frontend/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "12.02"
+    ],
+    "testCommand": "npm test --prefix 12-frontend-engineering/01-reaktivitas",
+    "source": [
+      "R29",
+      "R27",
+      "R58"
+    ],
+    "extraFiles": [],
+    "runner": "lab"
+  },
+  {
+    "id": "12.04",
+    "title": "Pisahkan render server dan klien dengan Next.js",
+    "material": "12-frontend-engineering/04-next/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "12.03"
+    ],
+    "testCommand": "npm run build --prefix 12-frontend-engineering/04-next",
+    "source": [
+      "R40",
+      "R29"
+    ],
+    "extraFiles": [
+      "12-frontend-engineering/04-next/next.config.mjs",
+      "12-frontend-engineering/04-next/package.json",
+      "12-frontend-engineering/04-next/package-lock.json"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "13.01",
+    "title": "Layani permintaan HTTP, lalu bandingkan Express",
+    "material": "13-backend-engineering/01-http-dan-express/TEORI.md",
+    "example": "13-backend-engineering/01-http-dan-express/native.mjs",
+    "exercise": "13-backend-engineering/01-http-dan-express/latihan.mjs",
+    "test": "13-backend-engineering/01-http-dan-express/uji.test.mjs",
+    "debug": "13-backend-engineering/01-http-dan-express/debug.mjs",
+    "runner": "lab",
+    "prerequisites": [
+      "05.01",
+      "05.03",
+      "05.05",
+      "12.04"
+    ],
+    "source": [
+      "R30",
+      "R79",
+      "R83"
+    ],
+    "testCommand": "npm test --prefix 13-backend-engineering/01-http-dan-express",
+    "extraFiles": [
+      "13-backend-engineering/01-http-dan-express/express.mjs",
+      "13-backend-engineering/01-http-dan-express/kontrak.mjs",
+      "13-backend-engineering/01-http-dan-express/baseline.test.mjs",
+      "13-backend-engineering/01-http-dan-express/package.json",
+      "13-backend-engineering/01-http-dan-express/package-lock.json",
+      "13-backend-engineering/01-http-dan-express/sapa.mjs"
+    ]
+  },
+  {
+    "id": "13.02",
+    "title": "Bangun REST dengan batas masukan yang jelas",
+    "material": "13-backend-engineering/02-rest-dan-validasi/TEORI.md",
+    "example": "13-backend-engineering/02-rest-dan-validasi/katalog.mjs",
+    "test": "13-backend-engineering/02-rest-dan-validasi/uji.test.mjs",
+    "extraFiles": [],
+    "testCommand": "node --test 13-backend-engineering/02-rest-dan-validasi/uji.test.mjs",
+    "runner": "lab",
+    "source": [
+      "R25",
+      "R30"
+    ],
+    "prerequisites": [
+      "13.01"
+    ]
+  },
+  {
+    "id": "13.03",
+    "title": "Pisahkan autentikasi dari izin",
+    "material": "13-backend-engineering/03-sesi-dan-izin/TEORI.md",
+    "example": "13-backend-engineering/03-sesi-dan-izin/sesi.mjs",
+    "test": "13-backend-engineering/03-sesi-dan-izin/uji.test.mjs",
+    "extraFiles": [],
+    "testCommand": "node --test 13-backend-engineering/03-sesi-dan-izin/uji.test.mjs",
+    "runner": "lab",
+    "source": [
+      "R30",
+      "R42"
+    ],
+    "prerequisites": [
+      "13.02"
+    ]
+  },
+  {
+    "id": "13.04",
+    "title": "Buktikan cache, antrean, upload dan webhook",
+    "material": "13-backend-engineering/04-operasi-dan-kontrak/TEORI.md",
+    "example": "13-backend-engineering/04-operasi-dan-kontrak/operasi.mjs",
+    "test": "13-backend-engineering/04-operasi-dan-kontrak/uji.test.mjs",
+    "extraFiles": [
+      "13-backend-engineering/04-operasi-dan-kontrak/openapi.json"
+    ],
+    "testCommand": "node --test 13-backend-engineering/04-operasi-dan-kontrak/uji.test.mjs",
+    "runner": "lab",
+    "source": [
+      "R30",
+      "R41",
+      "R43"
+    ],
+    "prerequisites": [
+      "13.03"
+    ]
+  },
+  {
+    "id": "13.05",
+    "title": "Bandingkan kontrak protokol dan NestJS",
+    "material": "13-backend-engineering/05-protokol-dan-nest/TEORI.md",
+    "example": "13-backend-engineering/05-protokol-dan-nest/protokol.mjs",
+    "test": "13-backend-engineering/05-protokol-dan-nest/uji.test.mjs",
+    "extraFiles": [
+      "13-backend-engineering/05-protokol-dan-nest/status.proto"
+    ],
+    "testCommand": "node --test 13-backend-engineering/05-protokol-dan-nest/uji.test.mjs",
+    "runner": "lab",
+    "source": [
+      "R41",
+      "R42"
+    ],
+    "prerequisites": [
+      "13.04"
+    ]
+  },
+  {
+    "id": "14.01",
+    "title": "Bentuk tabel dan uji integritas",
+    "material": "14-database-engineering/01-sql-dan-integritas/TEORI.md",
+    "example": "14-database-engineering/01-sql-dan-integritas/skema.sql",
+    "test": null,
+    "extraFiles": [
+      "14-database-engineering/01-sql-dan-integritas/crud.sql"
+    ],
+    "prerequisites": [
+      "13.05"
+    ],
+    "testCommand": "psql -X -v ON_ERROR_STOP=1 -f 14-database-engineering/01-sql-dan-integritas/crud.sql",
+    "source": [
+      "R55"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "14.02",
+    "title": "Gabungkan tabel dan ringkas data",
+    "material": "14-database-engineering/02-relasi-dan-query/TEORI.md",
+    "example": "14-database-engineering/02-relasi-dan-query/query.sql",
+    "test": null,
+    "extraFiles": [],
+    "prerequisites": [
+      "14.01"
+    ],
+    "testCommand": "psql -X -v ON_ERROR_STOP=1 -f 14-database-engineering/02-relasi-dan-query/query.sql",
+    "source": [
+      "R55"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "14.03",
+    "title": "Jaga perubahan dengan transaksi dan indeks",
+    "material": "14-database-engineering/03-transaksi-dan-indeks/TEORI.md",
+    "example": "14-database-engineering/03-transaksi-dan-indeks/transaksi.sql",
+    "test": null,
+    "extraFiles": [],
+    "prerequisites": [
+      "14.02"
+    ],
+    "testCommand": "psql -X -v ON_ERROR_STOP=1 -f 14-database-engineering/03-transaksi-dan-indeks/transaksi.sql",
+    "source": [
+      "R55"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "14.04",
+    "title": "Ukur pertumbuhan dan uji pemulihan",
+    "material": "14-database-engineering/04-pertumbuhan-dan-pemulihan/TEORI.md",
+    "example": "14-database-engineering/04-pertumbuhan-dan-pemulihan/retensi.sql",
+    "test": null,
+    "extraFiles": [
+      "14-database-engineering/04-pertumbuhan-dan-pemulihan/pemulihan.sh"
+    ],
+    "prerequisites": [
+      "14.03"
+    ],
+    "testCommand": "psql -X -v ON_ERROR_STOP=1 -f 14-database-engineering/04-pertumbuhan-dan-pemulihan/retensi.sql",
+    "source": [
+      "R55"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "14.05",
+    "title": "Bandingkan SQL dan ORM pada kontrak yang sama",
+    "material": "14-database-engineering/05-orm/TEORI.md",
+    "example": "14-database-engineering/05-orm/bandingkan.mts",
+    "test": "14-database-engineering/05-orm/uji.test.mts",
+    "extraFiles": [
+      "14-database-engineering/05-orm/schema.prisma",
+      "14-database-engineering/05-orm/prisma.config.mjs",
+      "14-database-engineering/05-orm/package.json",
+      "14-database-engineering/05-orm/package-lock.json"
+    ],
+    "prerequisites": [
+      "14.04"
+    ],
+    "testCommand": "npm test --prefix 14-database-engineering/05-orm",
+    "source": [
+      "R55",
+      "R59",
+      "R60"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "15.01",
+    "title": "Telusuri satu pemesanan lintas layer",
+    "material": "15-fullstack-engineering/01-irisan-vertikal/TEORI.md",
+    "example": "15-fullstack-engineering/01-irisan-vertikal/aplikasi.mjs",
+    "test": "15-fullstack-engineering/01-irisan-vertikal/uji.test.mjs",
+    "extraFiles": [
+      "15-fullstack-engineering/01-irisan-vertikal/repository.mjs",
+      "15-fullstack-engineering/01-irisan-vertikal/server.mjs",
+      "15-fullstack-engineering/01-irisan-vertikal/skema.sql",
+      "15-fullstack-engineering/01-irisan-vertikal/package.json",
+      "15-fullstack-engineering/01-irisan-vertikal/package-lock.json",
+      "15-fullstack-engineering/01-irisan-vertikal/main.jsx",
+      "15-fullstack-engineering/01-irisan-vertikal/index.html",
+      "15-fullstack-engineering/01-irisan-vertikal/style.css"
+    ],
+    "prerequisites": [
+      "14.05"
+    ],
+    "testCommand": "npm test --prefix 15-fullstack-engineering/01-irisan-vertikal",
+    "source": [
+      "R30",
+      "R55",
+      "R29"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "15.02",
+    "title": "Uji kontrak dan izin dari ujung ke ujung",
+    "material": "15-fullstack-engineering/02-kontrak-dan-integrasi/TEORI.md",
+    "example": null,
+    "test": null,
+    "extraFiles": [],
+    "prerequisites": [
+      "15.01"
+    ],
+    "testCommand": "npm test --prefix 15-fullstack-engineering/01-irisan-vertikal",
+    "source": [
+      "R30",
+      "R55",
+      "R42"
+    ],
+    "runner": "lab"
+  },
+  {
+    "id": "16.01",
+    "title": "Ubah kebutuhan menjadi bukti penerimaan",
+    "material": "16-software-engineering/01-kebutuhan/TEORI.md",
+    "prerequisites": [
+      "15.02"
+    ],
+    "source": [
+      "R19"
+    ],
+    "example": "16-software-engineering/01-kebutuhan/kontrak.mjs",
+    "test": "16-software-engineering/01-kebutuhan/uji.test.mjs",
+    "expectedOutput": [
+      "{\"accepted\":false,\"reason\":\"jumlah\"}",
+      "{\"accepted\":true,\"total\":6000}",
+      "{\"accepted\":false,\"reason\":\"kapasitas\"}"
+    ]
+  },
+  {
+    "id": "16.02",
+    "title": "Perbaiki struktur tanpa mengubah kontrak",
+    "material": "16-software-engineering/02-refactoring/TEORI.md",
+    "prerequisites": [
+      "16.01"
+    ],
+    "source": [
+      "R19"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 16-software-engineering/proyek-refactoring/laporan.test.mjs"
+  },
+  {
+    "id": "16.03",
+    "title": "Tinjau perubahan dan kompatibilitas",
+    "material": "16-software-engineering/03-review/TEORI.md",
+    "prerequisites": [
+      "16.02"
+    ],
+    "source": [
+      "R19",
+      "R91"
+    ],
+    "example": "16-software-engineering/03-review/contoh.mjs",
+    "test": "16-software-engineering/03-review/uji.test.mjs",
+    "expectedOutput": [
+      "{\"id\":\"a\",\"count\":0,\"label\":\"Belum diberi nama\"}",
+      "{\"id\":\"b\",\"count\":4,\"label\":\"Rak B\"}"
+    ]
+  },
+  {
+    "id": "17.01",
+    "title": "Ciptakan unit test yang membedakan hasil",
+    "material": "17-testing-dan-quality/01-unit-dan-kasus/TEORI.md",
+    "example": "17-testing-dan-quality/01-unit-dan-kasus/contoh.mjs",
+    "test": "17-testing-dan-quality/01-unit-dan-kasus/uji.test.mjs",
+    "prerequisites": [
+      "16.03"
+    ],
+    "source": [
+      "R24"
+    ],
+    "expectedOutput": [
+      "3",
+      "0",
+      "null"
+    ]
+  },
+  {
+    "id": "17.02",
+    "title": "Periksa kontrak antarlayer",
+    "material": "17-testing-dan-quality/02-integrasi-dan-kontrak/TEORI.md",
+    "example": "17-testing-dan-quality/02-integrasi-dan-kontrak/status.mjs",
+    "test": "17-testing-dan-quality/02-integrasi-dan-kontrak/uji.test.mjs",
+    "prerequisites": [
+      "17.01"
+    ],
+    "source": [
+      "R24",
+      "R25"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 17-testing-dan-quality/02-integrasi-dan-kontrak/uji.test.mjs"
+  },
+  {
+    "id": "17.03",
+    "title": "Cek kualitas yang tidak cukup dari unit test",
+    "material": "17-testing-dan-quality/03-kualitas-lintas-layer/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "17.02"
+    ],
+    "source": [
+      "R24",
+      "R27"
+    ],
+    "runner": "lab",
+    "testCommand": "npm test --prefix 12-frontend-engineering/01-reaktivitas"
+  },
+  {
+    "id": "18.01",
+    "title": "Atur arah dependensi",
+    "material": "18-software-architecture/01-batas-dan-adapter/TEORI.md",
+    "example": "18-software-architecture/01-batas-dan-adapter/alokasi.mjs",
+    "test": "18-software-architecture/01-batas-dan-adapter/uji.test.mjs",
+    "prerequisites": [
+      "17.03"
+    ],
+    "source": [
+      "R19"
+    ],
+    "expectedOutput": [
+      "{\"outcome\":\"accepted\",\"free\":1,\"at\":25}",
+      "{\"outcome\":\"full\"}"
+    ]
+  },
+  {
+    "id": "18.02",
+    "title": "Tangani publikasi dan data terlambat",
+    "material": "18-software-architecture/02-data-dan-kegagalan/TEORI.md",
+    "example": "18-software-architecture/02-data-dan-kegagalan/proyeksi.mjs",
+    "test": "18-software-architecture/02-data-dan-kegagalan/uji.test.mjs",
+    "prerequisites": [
+      "18.01"
+    ],
+    "source": [
+      "R19"
+    ],
+    "expectedOutput": [
+      "true",
+      "false",
+      "1"
+    ]
+  },
+  {
+    "id": "18.03",
+    "title": "Evaluasi pilihan arsitektur",
+    "material": "18-software-architecture/03-keputusan-desain/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "18.02"
+    ],
+    "source": [
+      "R19"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 18-software-architecture/02-data-dan-kegagalan/uji.test.mjs"
+  },
+  {
+    "id": "19.01",
+    "title": "Peta aset dan batas kepercayaan",
+    "material": "19-cybersecurity/01-model-ancaman/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "18.03"
+    ],
+    "source": [
+      "R42"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 19-cybersecurity/02-kontrol-aplikasi/uji.test.mjs"
+  },
+  {
+    "id": "19.02",
+    "title": "Uji kontrol akses dan perilaku gagal",
+    "material": "19-cybersecurity/02-kontrol-aplikasi/TEORI.md",
+    "example": "19-cybersecurity/02-kontrol-aplikasi/kontrol.mjs",
+    "test": "19-cybersecurity/02-kontrol-aplikasi/uji.test.mjs",
+    "prerequisites": [
+      "19.01"
+    ],
+    "source": [
+      "R42"
+    ],
+    "expectedOutput": [
+      "401",
+      "403"
+    ]
+  },
+  {
+    "id": "19.03",
+    "title": "Tangani sinyal dan risiko operasi",
+    "material": "19-cybersecurity/03-operasi-defensif/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "19.02"
+    ],
+    "source": [
+      "R42"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 19-cybersecurity/02-kontrol-aplikasi/uji.test.mjs"
+  },
+  {
+    "id": "20.01",
+    "title": "Baseline dan profil CPU",
+    "material": "20-performance-dan-scalability/01-baseline-dan-profil/TEORI.md",
+    "example": "20-performance-dan-scalability/01-baseline-dan-profil/baseline.mjs",
+    "test": "20-performance-dan-scalability/01-baseline-dan-profil/uji.test.mjs",
+    "prerequisites": [
+      "19.03"
+    ],
+    "source": [
+      "R21",
+      "R22",
+      "R23"
+    ],
+    "expectedOutput": [
+      "3",
+      "12"
+    ]
+  },
+  {
+    "id": "20.02",
+    "title": "Beban HTTP yang terukur",
+    "material": "20-performance-dan-scalability/02-beban-lokal/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "20.01"
+    ],
+    "source": [
+      "R25",
+      "R21"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 20-performance-dan-scalability/02-beban-lokal/uji.test.mjs"
+  },
+  {
+    "id": "20.03",
+    "title": "Kapasitas, observabilitas, dan biaya",
+    "material": "20-performance-dan-scalability/03-kapasitas-dan-observabilitas/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "20.02"
+    ],
+    "source": [
+      "R22",
+      "R23",
+      "R31"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 20-performance-dan-scalability/02-beban-lokal/uji.test.mjs"
+  },
+  {
+    "id": "21.01",
+    "title": "Baca argumen Bash dan status keluar",
+    "material": "21-infrastruktur-dan-networking/01-argumen-shell/TEORI.md",
+    "example": "21-infrastruktur-dan-networking/01-argumen-shell/contoh.sh",
+    "exercise": "21-infrastruktur-dan-networking/01-argumen-shell/latihan.sh",
+    "test": "21-infrastruktur-dan-networking/01-argumen-shell/uji.test.mjs",
+    "debug": "21-infrastruktur-dan-networking/01-argumen-shell/debug.sh",
+    "syntaxError": false,
+    "prerequisites": [
+      "02.01",
+      "05.03",
+      "05.07"
+    ],
+    "expectedOutput": [
+      "Jumlah: 2",
+      "Pertama: laporan toko.txt",
+      "<laporan toko.txt>",
+      "<stok.json>"
+    ],
+    "source": [
+      "R52",
+      "R02",
+      "R19"
+    ],
+    "runner": "bash"
+  },
+  {
+    "id": "21.02",
+    "title": "Proses, izin dan pipeline",
+    "material": "21-infrastruktur-dan-networking/02-proses-dan-izin/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "21.01"
+    ],
+    "source": [
+      "R52",
+      "R22"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 21-infrastruktur-dan-networking/02-proses-dan-izin/uji.test.mjs"
+  },
+  {
+    "id": "21.03",
+    "title": "Telusuri DNS sampai HTTP",
+    "material": "21-infrastruktur-dan-networking/03-jalur-koneksi/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "21.02"
+    ],
+    "source": [
+      "R25"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 21-infrastruktur-dan-networking/03-jalur-koneksi/uji.test.mjs"
+  },
+  {
+    "id": "21.04",
+    "title": "Proxy, health check, dan pengelolaan layanan",
+    "material": "21-infrastruktur-dan-networking/04-proxy-dan-pengelolaan/TEORI.md",
+    "example": null,
+    "test": null,
+    "prerequisites": [
+      "21.03"
+    ],
+    "source": [
+      "R25",
+      "R33",
+      "R42"
+    ],
+    "runner": "lab",
+    "testCommand": "node --test 21-infrastruktur-dan-networking/03-jalur-koneksi/uji.test.mjs"
+  },
+  {
+    "id": "22.01",
+    "title": "Baca konfigurasi YAML sebagai data",
+    "material": "22-devops-dan-cloud/01-konfigurasi-yaml/TEORI.md",
+    "example": "22-devops-dan-cloud/01-konfigurasi-yaml/contoh.yml",
+    "exercise": "22-devops-dan-cloud/01-konfigurasi-yaml/latihan.yml",
+    "test": "22-devops-dan-cloud/01-konfigurasi-yaml/uji.py",
+    "debug": "22-devops-dan-cloud/01-konfigurasi-yaml/debug.yml",
+    "runner": "lab",
+    "prerequisites": [
+      "05.02",
+      "05.03",
+      "21.01"
+    ],
+    "source": [
+      "R51",
+      "R82",
+      "R38"
+    ],
+    "testCommand": "python3 22-devops-dan-cloud/01-konfigurasi-yaml/uji.py",
+    "extraFiles": [
+      "22-devops-dan-cloud/01-konfigurasi-yaml/baca.py"
+    ]
+  },
+  {
+    "id": "22.02",
+    "title": "Kemas layanan dengan Docker dan Compose",
+    "material": "22-devops-dan-cloud/02-kontainer/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 22-devops-dan-cloud/02-kontainer/test/uji.test.mjs",
+    "prerequisites": [
+      "22.01"
+    ],
+    "source": [
+      "R33"
+    ]
+  },
+  {
+    "id": "22.03",
+    "title": "Susun CI dan rilis",
+    "material": "22-devops-dan-cloud/03-ci-dan-rilis/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 22-devops-dan-cloud/02-kontainer/test/uji.test.mjs",
+    "prerequisites": [
+      "22.02"
+    ],
+    "source": [
+      "R38"
+    ]
+  },
+  {
+    "id": "22.04",
+    "title": "Rencanakan cloud, IAM, dan Terraform",
+    "material": "22-devops-dan-cloud/04-cloud-dan-iac/TEORI.md",
+    "runner": "lab",
+    "testCommand": "terraform validate",
+    "prerequisites": [
+      "22.03"
+    ],
+    "source": [
+      "R39",
+      "R42"
+    ]
+  },
+  {
+    "id": "22.05",
+    "title": "Orkestrasi, observabilitas, dan pemulihan",
+    "material": "22-devops-dan-cloud/05-orkestrasi-dan-pemulihan/TEORI.md",
+    "runner": "lab",
+    "testCommand": "kubectl kustomize 22-devops-dan-cloud/05-orkestrasi-dan-pemulihan",
+    "prerequisites": [
+      "22.04"
+    ],
+    "source": [
+      "R32"
+    ]
+  },
+  {
+    "id": "23.01",
+    "title": "Cargo dan sintaks Rust",
+    "material": "23-rust-engineering/01-cargo-dan-sintaks/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo check --manifest-path 23-rust-engineering/lab/Cargo.toml",
+    "prerequisites": [
+      "22.05"
+    ],
+    "source": [
+      "R37",
+      "R56"
+    ]
+  },
+  {
+    "id": "23.02",
+    "title": "Ownership, borrow dan lifetime",
+    "material": "23-rust-engineering/02-ownership/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 23-rust-engineering/lab/Cargo.toml",
+    "prerequisites": [
+      "23.01"
+    ],
+    "source": [
+      "R37",
+      "R57"
+    ]
+  },
+  {
+    "id": "23.03",
+    "title": "Pemodelan, error dan parser",
+    "material": "23-rust-engineering/03-model-dan-parser/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 23-rust-engineering/lab/Cargo.toml",
+    "prerequisites": [
+      "23.02"
+    ],
+    "source": [
+      "R37",
+      "R56"
+    ]
+  },
+  {
+    "id": "23.04",
+    "title": "Trait, generics dan koleksi",
+    "material": "23-rust-engineering/04-trait-dan-koleksi/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo clippy --manifest-path 23-rust-engineering/lab/Cargo.toml --all-targets -- -D warnings",
+    "prerequisites": [
+      "23.03"
+    ],
+    "source": [
+      "R37",
+      "R57"
+    ]
+  },
+  {
+    "id": "23.05",
+    "title": "Future, layanan HTTP dan serialisasi",
+    "material": "23-rust-engineering/05-async-dan-layanan/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 23-rust-engineering/servis/Cargo.toml",
+    "prerequisites": [
+      "23.04"
+    ],
+    "source": [
+      "R61",
+      "R62",
+      "R63",
+      "R64"
+    ]
+  },
+  {
+    "id": "24.01",
+    "title": "Memori, layout dan pointer",
+    "material": "24-systems-programming/01-memori-dan-layout/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 24-systems-programming/lab/Cargo.toml",
+    "prerequisites": [
+      "23.05"
+    ],
+    "source": [
+      "R37",
+      "R57"
+    ]
+  },
+  {
+    "id": "24.02",
+    "title": "Thread, channel dan sinkronisasi",
+    "material": "24-systems-programming/02-thread-dan-channel/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 24-systems-programming/lab/Cargo.toml",
+    "prerequisites": [
+      "24.01"
+    ],
+    "source": [
+      "R37",
+      "R57"
+    ]
+  },
+  {
+    "id": "24.03",
+    "title": "Framing dan socket lokal",
+    "material": "24-systems-programming/03-framing-dan-socket/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 24-systems-programming/lab/Cargo.toml",
+    "prerequisites": [
+      "24.02"
+    ],
+    "source": [
+      "R57",
+      "R25"
+    ]
+  },
+  {
+    "id": "24.04",
+    "title": "ABI, WebAssembly dan profiling",
+    "material": "24-systems-programming/04-ffi-wasm-dan-profil/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 24-systems-programming/lab/Cargo.toml",
+    "prerequisites": [
+      "24.03"
+    ],
+    "source": [
+      "R37",
+      "R57"
+    ]
+  },
+  {
+    "id": "24.05",
+    "title": "Cargo workspace, gRPC, macro dan benchmark",
+    "material": "24-systems-programming/05-workspace-dan-grpc/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --manifest-path 24-systems-programming/lanjutan/Cargo.toml --workspace",
+    "prerequisites": [
+      "24.04"
+    ],
+    "source": [
+      "R37",
+      "R57"
+    ]
+  },
+  {
+    "id": "25.01",
+    "title": "Model dan kontrak keluaran",
+    "material": "25-ai-engineering/01-model-dan-kontrak/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 25-ai-engineering/lab/uji.test.mjs",
+    "prerequisites": [
+      "24.05"
+    ],
+    "source": [
+      "R96"
+    ]
+  },
+  {
+    "id": "25.02",
+    "title": "Retrieval, embedding dan RAG",
+    "material": "25-ai-engineering/02-retrieval/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 25-ai-engineering/lab/uji.test.mjs",
+    "prerequisites": [
+      "25.01"
+    ],
+    "source": [
+      "R97",
+      "R36"
+    ]
+  },
+  {
+    "id": "25.03",
+    "title": "Tools, agen dan kegagalan terukur",
+    "material": "25-ai-engineering/03-tools-dan-reliabilitas/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 25-ai-engineering/lab/uji.test.mjs",
+    "prerequisites": [
+      "25.02"
+    ],
+    "source": [
+      "R96",
+      "R36"
+    ]
+  },
+  {
+    "id": "25.04",
+    "title": "Evaluasi, biaya dan observabilitas",
+    "material": "25-ai-engineering/04-evaluasi/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 25-ai-engineering/lab/uji.test.mjs",
+    "prerequisites": [
+      "25.03"
+    ],
+    "source": [
+      "R97"
+    ]
+  },
+  {
+    "id": "26.01",
+    "title": "Model ancaman alur AI",
+    "material": "26-ai-security/01-model-ancaman-ai/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 26-ai-security/lab/uji.test.mjs",
+    "prerequisites": [
+      "25.04"
+    ],
+    "source": [
+      "R36",
+      "R35"
+    ]
+  },
+  {
+    "id": "26.02",
+    "title": "Provenance, retrieval dan izin",
+    "material": "26-ai-security/02-retrieval-dan-izin/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 26-ai-security/lab/uji.test.mjs",
+    "prerequisites": [
+      "26.01"
+    ],
+    "source": [
+      "R36",
+      "R97"
+    ]
+  },
+  {
+    "id": "26.03",
+    "title": "Tool, sandbox dan review manusia",
+    "material": "26-ai-security/03-tool-dan-review/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 26-ai-security/lab/uji.test.mjs",
+    "prerequisites": [
+      "26.02"
+    ],
+    "source": [
+      "R36",
+      "R35"
+    ]
+  },
+  {
+    "id": "26.04",
+    "title": "Evaluasi defensif, log dan insiden",
+    "material": "26-ai-security/04-evaluasi-defensif/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 26-ai-security/lab/uji.test.mjs",
+    "prerequisites": [
+      "26.03"
+    ],
+    "source": [
+      "R36",
+      "R97"
+    ]
+  },
+  {
+    "id": "27.01",
+    "title": "Memilih pendekatan",
+    "material": "27-spesialisasi-tambahan/01-pilih-spesialisasi/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 27-spesialisasi-tambahan/lab/analisis.test.mjs",
+    "prerequisites": [
+      "26.04"
+    ],
+    "source": [
+      "R19",
+      "R35"
+    ]
+  },
+  {
+    "id": "27.02",
+    "title": "PHP, Composer dan Laravel",
+    "material": "27-spesialisasi-tambahan/02-php-dan-laravel/TEORI.md",
+    "runner": "lab",
+    "testCommand": "php 27-spesialisasi-tambahan/lab/php/uji.php",
+    "prerequisites": [
+      "27.01"
+    ],
+    "source": [
+      "R67",
+      "R66"
+    ]
+  },
+  {
+    "id": "27.03",
+    "title": "Python dan Go",
+    "material": "27-spesialisasi-tambahan/03-python-dan-go/TEORI.md",
+    "runner": "lab",
+    "testCommand": "python3 27-spesialisasi-tambahan/lab/python/test_ringkas.py",
+    "prerequisites": [
+      "27.02"
+    ],
+    "source": [
+      "R68",
+      "R69"
+    ]
+  },
+  {
+    "id": "27.04",
+    "title": "Vue, React Native dan Jest",
+    "material": "27-spesialisasi-tambahan/04-vue-native-dan-jest/TEORI.md",
+    "runner": "lab",
+    "testCommand": "npm --prefix 27-spesialisasi-tambahan/lab/web test",
+    "prerequisites": [
+      "27.03"
+    ],
+    "source": [
+      "R65",
+      "R29"
+    ]
+  },
+  {
+    "id": "27.05",
+    "title": "Redis dan MongoDB",
+    "material": "27-spesialisasi-tambahan/05-redis-dan-mongodb/TEORI.md",
+    "runner": "lab",
+    "testCommand": "npm --prefix 27-spesialisasi-tambahan/lab/web run test:data",
+    "prerequisites": [
+      "27.04"
+    ],
+    "source": [
+      "R31"
+    ]
+  },
+  {
+    "id": "27.06",
+    "title": "Bahasa Go dari fungsi ke program terminal",
+    "material": "27-spesialisasi-tambahan/06-golang-dasar/TEORI.md",
+    "runner": "lab",
+    "testCommand": "go -C 27-spesialisasi-tambahan/06-golang-dasar test ./...",
+    "prerequisites": [
+      "27.05",
+      "27.03"
+    ],
+    "source": [
+      "R69"
+    ]
+  },
+  {
+    "id": "27.07",
+    "title": "Laravel PHP dengan Eloquent dan SQLite",
+    "material": "27-spesialisasi-tambahan/07-laravel-php/TEORI.md",
+    "runner": "lab",
+    "testCommand": "php 27-spesialisasi-tambahan/07-laravel-php/uji.php",
+    "prerequisites": [
+      "27.06",
+      "27.02"
+    ],
+    "source": [
+      "R66"
+    ]
+  },
+  {
+    "id": "27.08",
+    "title": "Goravel untuk Go",
+    "material": "27-spesialisasi-tambahan/08-goravel/TEORI.md",
+    "runner": "lab",
+    "testCommand": "go -C 27-spesialisasi-tambahan/08-goravel test ./...",
+    "prerequisites": [
+      "27.07",
+      "27.06"
+    ],
+    "source": [
+      "R98"
+    ]
+  },
+  {
+    "id": "27.09",
+    "title": "Rustavel untuk Rust",
+    "material": "27-spesialisasi-tambahan/09-rustavel/TEORI.md",
+    "runner": "lab",
+    "testCommand": "cargo test --locked --manifest-path 27-spesialisasi-tambahan/09-rustavel/Cargo.toml",
+    "prerequisites": [
+      "27.08",
+      "23.05"
+    ],
+    "source": [
+      "R99"
+    ]
+  },
+  {
+    "id": "28.01",
+    "title": "Brief, peran dan penerimaan",
+    "material": "28-proyek-profesional/01-brief-dan-penerimaan/TEORI.md",
+    "runner": "lab",
+    "testCommand": "npm --prefix 28-proyek-profesional/lab test",
+    "prerequisites": [
+      "27.09"
+    ],
+    "source": [
+      "R19"
+    ]
+  },
+  {
+    "id": "28.02",
+    "title": "Irisan inventaris dan transaksi",
+    "material": "28-proyek-profesional/02-irisan-inventaris/TEORI.md",
+    "runner": "lab",
+    "testCommand": "npm --prefix 28-proyek-profesional/lab test",
+    "prerequisites": [
+      "28.01"
+    ],
+    "source": [
+      "R25",
+      "R31",
+      "R24"
+    ]
+  },
+  {
+    "id": "28.03",
+    "title": "Operasi, pemulihan dan serah terima",
+    "material": "28-proyek-profesional/03-operasi-dan-serah-terima/TEORI.md",
+    "runner": "lab",
+    "testCommand": "npm --prefix 28-proyek-profesional/lab test",
+    "prerequisites": [
+      "28.02"
+    ],
+    "source": [
+      "R32",
+      "R19"
+    ]
+  },
+  {
+    "id": "29.01",
+    "title": "Lowongan dan bukti kompetensi",
+    "material": "29-persiapan-karier/01-lowongan-dan-bukti/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 29-persiapan-karier/lab/uji.test.mjs",
+    "prerequisites": [
+      "28.03"
+    ],
+    "source": [
+      "R19"
+    ]
+  },
+  {
+    "id": "29.02",
+    "title": "Portofolio dan technical English",
+    "material": "29-persiapan-karier/02-portofolio-dan-technical-english/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 29-persiapan-karier/lab/uji.test.mjs",
+    "prerequisites": [
+      "29.01"
+    ],
+    "source": [
+      "R19",
+      "R53"
+    ]
+  },
+  {
+    "id": "29.03",
+    "title": "Kolaborasi, estimasi dan klien",
+    "material": "29-persiapan-karier/03-kolaborasi-dan-klien/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 29-persiapan-karier/lab/uji.test.mjs",
+    "prerequisites": [
+      "29.02"
+    ],
+    "source": [
+      "R19"
+    ]
+  },
+  {
+    "id": "29.04",
+    "title": "Interview dan take-home",
+    "material": "29-persiapan-karier/04-interview-dan-take-home/TEORI.md",
+    "runner": "lab",
+    "testCommand": "node --test 29-persiapan-karier/lab/uji.test.mjs",
+    "prerequisites": [
+      "29.03"
+    ],
+    "source": [
+      "R24",
+      "R19"
+    ]
+  }
+]

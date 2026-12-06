@@ -1,0 +1,11 @@
+{
+  "name": "personal-software-engineering-academy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Akademi rekayasa perangkat lunak di VS Code",
+  "engines": { "node": ">=24.2.0" },
+  "scripts": {
+    "test": "node .internal/scripts/validasi.mjs",
+    "test:kelengkapan": "node .internal/scripts/validasi.mjs --lengkap"
+  }
+}

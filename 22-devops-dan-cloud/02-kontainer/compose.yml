@@ -1,0 +1,17 @@
+services:
+  app:
+    image: akademi-devops:lab
+    build: .
+    environment:
+      RELEASE_VERSION: latihan-1
+    ports:
+      - "127.0.0.1:8080:8080"
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/ready').then(r => { if (!r.ok) process.exitCode = 1 }).catch(() => { process.exitCode = 1 })"]
+      interval: 5s
+      timeout: 2s
+      retries: 4

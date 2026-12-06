@@ -1,0 +1,20 @@
+body {
+  color: #121826;
+  font-family: system-ui, sans-serif;
+}
+
+.catatan.penting {
+  color: #0f766e;
+}
+
+.catatan {
+  color: #334155;
+}
+
+.penting {
+  color: #9f1239;
+}
+
+a:focus-visible {
+  outline: 3px solid #1d4ed8;
+}

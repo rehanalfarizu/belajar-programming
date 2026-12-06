@@ -1,0 +1,11 @@
+{
+  "name": "akademi-lab-http-express",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test uji.test.mjs",
+    "test:baseline": "node --test baseline.test.mjs"
+  },
+  "engines": { "node": ">=24.2.0" },
+  "dependencies": { "express": "5.3.0" }
+}

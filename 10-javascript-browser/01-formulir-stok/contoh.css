@@ -1,0 +1,22 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 1rem;
+}
+
+.card {
+  max-width: 32rem;
+  margin-inline: auto;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+p {
+  color: #333;
+}
+
+.status {
+  color: #163b65;
+}

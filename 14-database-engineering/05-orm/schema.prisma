@@ -1,0 +1,21 @@
+generator client {
+  provider               = "prisma-client"
+  output                 = "./generated/client"
+  moduleFormat           = "esm"
+  generatedFileExtension = "ts"
+  importFileExtension    = "ts"
+}
+
+datasource db {
+  provider = "postgresql"
+  schemas  = ["akademi14"]
+}
+
+model Room {
+  id       Int    @id @default(autoincrement())
+  name     String @unique
+  capacity Int
+
+  @@map("rooms")
+  @@schema("akademi14")
+}

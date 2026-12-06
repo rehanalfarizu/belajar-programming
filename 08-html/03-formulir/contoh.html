@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pilih ruang baca</title>
+  </head>
+  <body>
+    <main>
+      <h1>Pilih ruang baca</h1>
+      <form method="get" action="contoh.html">
+        <fieldset>
+          <legend>Permintaan kunjungan fiktif</legend>
+          <label for="ruang">Ruang</label>
+          <select name="ruang" id="ruang" required>
+            <option value="">Pilih satu</option>
+            <option value="a">Ruang A</option>
+            <option value="b">Ruang B</option>
+          </select>
+          <label for="kursi">Jumlah kursi (1 sampai 4)</label>
+          <input name="kursi" id="kursi" type="number" min="1" max="4" required>
+          <button type="submit">Periksa pilihan</button>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>

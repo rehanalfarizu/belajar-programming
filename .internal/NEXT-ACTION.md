@@ -1,0 +1,9 @@
+# Titik lanjut implementasi
+
+Jalur utama saat ini sampai [Final Project Modul 21](../21-infrastruktur-dan-networking/06-final-project.md). Materi 22–29 sudah ada. Lihat [matriks](CAKUPAN.md) dan [bukti eksekusi](BUILD-STATUS.md) untuk batas setiap hasil.
+
+1. Verifikasi [Modul 22](../22-devops-dan-cloud/00-panduan.md) pada Docker Engine dan klaster latihan yang aktif. Jalankan build Compose, smoke, health, peluncuran ulang dan rollback. Jalankan workflow pada runner repositori latihan. Catat image, versi, hasil rollout dan pemulihan. Terraform lokal, validasi Compose, linter workflow dan rendering Kustomize sudah lulus. Docker Engine tidak menyediakan socket dan aplikasi Docker gagal dibuka dari sesi ini.
+2. Setelah 22 diverifikasi, tautkan Final Project 21 ke 22, lalu sambung modul terverifikasi berikutnya sesuai urutan. Singkirkan kunci penyembunyian hanya untuk rentang terverifikasi yang berurutan. Berhenti di modul berikutnya yang masih draf dan arahkan Final Project terakhir ke jurnal.
+3. Verifikasi [React Native](../27-spesialisasi-tambahan/04-vue-native-dan-jest/TEORI.md) pada simulator atau perangkat latihan. Ekspor bundle Android dari folder lab sudah lulus. Uji perubahan state, pembaca layar dan teks besar. Periksa juga [capstone](../28-proyek-profesional/00-panduan.md) di PostgreSQL native dengan lebih dari satu koneksi serta Playwright untuk operator. PostgreSQL di loopback meminta autentikasi dan klaster uji baru gagal saat membuat shared memory.
+4. Ulangi Playwright Modul 12 dan latihan PostgreSQL native Modul 14 pada lingkungan yang mendukung proses browser serta shared memory. Hasil sekarang mencakup build, tes DOM simulasi, HTTP Next dan PostgreSQL WASM.
+5. Jalankan `npm test` dan `npm run test:kelengkapan`. Final Project, manifest, matriks, visibilitas dan status harus mencatat urutan dan batas yang sama.

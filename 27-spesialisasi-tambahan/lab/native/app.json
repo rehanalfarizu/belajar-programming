@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Status Layanan",
+    "slug": "status-native",
+    "version": "1.0.0",
+    "platforms": ["android", "ios"]
+  }
+}

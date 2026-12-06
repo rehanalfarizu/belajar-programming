@@ -1,0 +1,15 @@
+[package]
+name = "akademi-rustavel-status"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+
+[dependencies]
+axum = "0.8"
+rustavel-core = { git = "https://github.com/4xmen/rustavel", rev = "37670792ec34d167ba67e642df7b48bbf0880a25" }
+
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt"] }
+tower = { version = "0.5", features = ["util"] }

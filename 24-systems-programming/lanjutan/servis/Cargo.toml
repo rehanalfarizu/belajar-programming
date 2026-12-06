@@ -1,0 +1,27 @@
+[package]
+name = "akademi-telemetri"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[dependencies]
+akademi-record-derive = { path = "../derive" }
+prost = "0.14"
+tonic = "0.14"
+tonic-prost = "0.14"
+tracing = "0.1"
+
+[build-dependencies]
+prost-build = "0.14"
+protoc-bin-vendored = "3"
+tonic-prost-build = "0.14"
+
+[dev-dependencies]
+akademi-sistem = { path = "../../lab" }
+criterion = { version = "0.5", default-features = false }
+tokio = { version = "1", features = ["net", "rt-multi-thread", "macros", "sync", "time"] }
+tokio-stream = { version = "0.1", features = ["net"] }
+
+[[bench]]
+name = "penjumlahan"
+harness = false

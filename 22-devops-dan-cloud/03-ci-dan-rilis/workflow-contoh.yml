@@ -1,0 +1,19 @@
+name: CI layanan latihan
+"on":
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: node --test 22-devops-dan-cloud/02-kontainer/test/uji.test.mjs
+      - run: docker compose -f 22-devops-dan-cloud/02-kontainer/compose.yml config --quiet

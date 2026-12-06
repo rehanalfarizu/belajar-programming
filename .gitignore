@@ -22,3 +22,31 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Berkas lokal akademi
+.DS_Store
+node_modules/
+coverage/
+.env
+.env.*
+!.env.example
+*.cpuprofile
+*.heapprofile
+__pycache__/
+
+# Hasil build dan pengujian frontend
+.next/
+dist/
+playwright-report/
+test-results/
+
+# Prisma client hasil generate pada lab ORM
+14-database-engineering/05-orm/generated/
+
+# Artefak lokal Cargo, Composer dan Terraform
+target/
+27-spesialisasi-tambahan/lab/php/vendor/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan

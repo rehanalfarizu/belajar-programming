@@ -1,0 +1,5 @@
+*
+!layanan
+!layanan/server.mjs
+!test
+!test/uji.test.mjs

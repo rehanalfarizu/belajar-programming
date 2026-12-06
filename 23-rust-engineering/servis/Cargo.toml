@@ -1,0 +1,20 @@
+[package]
+name = "akademi-rust-servis"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[features]
+postgres = ["dep:sqlx"]
+
+[dependencies]
+akademi-stok = { path = "../lab" }
+axum = "0.8"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "time"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+sqlx = { version = "0.8", optional = true, default-features = false, features = ["runtime-tokio", "postgres"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }

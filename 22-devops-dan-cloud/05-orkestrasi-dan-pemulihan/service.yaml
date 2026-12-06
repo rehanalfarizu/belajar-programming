@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: akademi-devops
+spec:
+  type: ClusterIP
+  selector:
+    app: akademi-devops
+  ports:
+    - port: 8080
+      targetPort: http

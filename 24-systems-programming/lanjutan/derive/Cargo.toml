@@ -1,0 +1,12 @@
+[package]
+name = "akademi-record-derive"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+quote = "1"
+syn = "2"

@@ -1,0 +1,57 @@
+{
+  "folders": [{ "name": "Akademi", "path": "." }],
+  "settings": {
+    "explorer.compactFolders": false,
+    "files.exclude": {
+      ".git": true,
+      ".gitignore": true,
+      ".internal": true,
+      ".DS_Store": true,
+      "**/node_modules": true,
+      "**/coverage": true,
+      "**/dist": true,
+      "**/.next": true,
+      "**/playwright-report": true,
+      "**/test-results": true,
+      "**/build": true,
+      "**/.cache": true,
+      "**/__pycache__": true,
+      "01-orientasi/01-ruang-belajar/*.mjs": true,
+      "02-komputer-dan-terminal/**/*.mjs": true,
+      "01-orientasi/referensi-bahasa.md": true,
+      "03-javascript-dasar/**/*.mjs": true,
+      "03-javascript-dasar/proyek-kalkulator": true,
+      "03-javascript-dasar/proyek-ringkasan": true,
+      "04-logika-dan-problem-solving/**/*.mjs": true,
+      "22-devops-dan-cloud": true,
+      "23-rust-engineering": true,
+      "24-systems-programming": true,
+      "25-ai-engineering": true,
+      "26-ai-security": true,
+      "27-spesialisasi-tambahan": true,
+      "28-proyek-profesional": true,
+      "29-persiapan-karier": true,
+      "AGENTS.md": true,
+      "Belajar.code-workspace": true,
+      "LICENSE": true,
+      "package.json": true,
+      "README.md": true
+    },
+    "editor.minimap.enabled": false,
+    "markdown.preview.breaks": false
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Debug file JavaScript yang aktif",
+        "type": "node",
+        "request": "launch",
+        "program": "${file}",
+        "cwd": "${workspaceFolder}",
+        "console": "integratedTerminal",
+        "skipFiles": ["<node_internals>/**"]
+      }
+    ]
+  }
+}

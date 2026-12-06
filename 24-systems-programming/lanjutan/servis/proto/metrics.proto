@@ -1,0 +1,15 @@
+syntax = "proto3";
+package metrics;
+
+service Reports {
+  rpc Count(ReadingBatch) returns (BatchResult);
+}
+
+message ReadingBatch {
+  repeated uint32 readings = 1;
+}
+
+message BatchResult {
+  uint32 count = 1;
+  uint64 total = 2;
+}

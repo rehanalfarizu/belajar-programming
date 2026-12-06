@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pilih agenda</title>
+  </head>
+  <body>
+    <main>
+      <h1>Pilih agenda</h1>
+      <ul id="agenda"></ul>
+      <p id="status" aria-live="polite">Belum ada pilihan.</p>
+    </main>
+    <script>
+      const items = [{ id: 'a', name: 'Diskusi' }, { id: 'b', name: 'Latihan' }];
+      const list = document.querySelector('#agenda');
+      const status = document.querySelector('#status');
+
+      for (const item of items) {
+        const row = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.dataset.id = item.id;
+        button.textContent = item.name;
+        button.setAttribute('aria-pressed', 'false');
+        row.append(button);
+        list.append(row);
+      }
+
+      list.addEventListener('click', (event) => {
+        const button = event.target.closest('button[data-id]');
+        if (button === null || !list.contains(button)) return;
+        const pressed = button.getAttribute('aria-pressed') === 'true';
+        button.setAttribute('aria-pressed', String(!pressed));
+        status.textContent = `${button.textContent}: ${pressed ? 'dilepas' : 'dipilih'}`;
+      });
+    </script>
+  </body>
+</html>

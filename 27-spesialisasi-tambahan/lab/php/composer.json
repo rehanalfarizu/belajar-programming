@@ -1,0 +1,13 @@
+{
+  "name": "akademi/route-lab",
+  "require": {
+    "php": "^8.2",
+    "illuminate/routing": "^12.0",
+    "illuminate/events": "^12.0"
+  },
+  "config": {
+    "platform": {
+      "php": "8.2.0"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1",
+    "prisma": "7.10.1"
+  },
+  "name": "akademi-lab-orm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "prisma generate",
+    "test": "node --test uji.test.mts"
+  }
+}

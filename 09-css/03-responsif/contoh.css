@@ -1,0 +1,33 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 1rem;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 65ch;
+  margin-inline: auto;
+}
+
+.jadwal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.kartu {
+  border: 1px solid #64748b;
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 44rem) {
+  .jadwal {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "akademi-capstone-inventaris",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test uji.test.mjs",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.17.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "jsdom": "29.1.1"
+  }
+}

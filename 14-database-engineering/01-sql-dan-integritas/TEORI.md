@@ -1,0 +1,22 @@
+# 14.01 — Bentuk tabel dan uji integritas
+
+**Prasyarat** · [Final Project Backend](../../13-backend-engineering/07-final-project.md) dan satu database PostgreSQL latihan kosong. Atur `PGHOST`, `PGPORT`, `PGUSER`, dan `PGDATABASE` untuk target lab. Periksa target dengan `psql -X -c 'SELECT current_database(), current_user;'` sebelum menulis skema.
+
+## Tutorial kecil — Ubah daftar menjadi tabel berkunci
+
+Operator perlu mencatat ruang dan kapasitas. Tabel menyimpan baris dengan kolom bertipe. `PRIMARY KEY` mengidentifikasi baris. `UNIQUE` menolak pengulangan nama, `NOT NULL` mewajibkan data, dan `CHECK (capacity >= 0)` menjaga angka. Kunci asing pada pemesanan merujuk ke ruang yang ada. Baca [skema](skema.sql) dan buat prediksi sebelum menjalankan.
+
+```sh
+psql -X -v ON_ERROR_STOP=1 -f 14-database-engineering/01-sql-dan-integritas/skema.sql
+psql -X -v ON_ERROR_STOP=1 -f 14-database-engineering/01-sql-dan-integritas/crud.sql
+```
+
+Ketik `SELECT name, capacity FROM akademi14.rooms ORDER BY id;`, lalu tambah `WHERE capacity >= 4` sebelum `ORDER BY`. Tanda titik memisahkan skema dari nama tabel. `FROM` menyebut sumber, `WHERE` menyaring baris, dan `ORDER BY` menentukan urutan. Dengan filter itu hasilnya dua ruang. Pada file CRUD, tugas menyisipkan `Rapat D`, menambah dua kursi, membaca total urutan, lalu menghapus satu record dengan predikat eksplisit. `RETURNING` memperlihatkan baris yang berubah. `ROLLBACK` membatalkan perubahan data, meskipun nomor berikut sequence tidak perlu kembali seperti semula.
+
+**Debugging** · Pada salinan dalam transaksi lab, coba memasukkan kapasitas negatif, nama berulang, dan pemesanan yang merujuk ke ID yang tidak ada. Baca nama constraint, akhiri transaksi dengan `ROLLBACK`, dan uji data sah. Periksa predikat dengan SELECT yang setara sebelum `UPDATE` atau `DELETE`.
+
+**Mandiri** · Buat skema persewaan fiktif dengan kolom lengkap dan dua invariant yang diuji. Tambahkan dan perbarui satu baris dalam transaksi latihan. Selesai jika kamu bisa menunjukkan hasil sah dan gejala constraint pada tiga kesalahan, sambil membedakan peran DB dan validasi API.
+
+**Langkah berikutnya** · [14.02 — Gabungkan tabel dan ringkas data](../02-relasi-dan-query/TEORI.md).
+
+**Rujukan** · [R55](../../.internal/research/REFERENSI.md#r55).
