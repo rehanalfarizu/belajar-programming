@@ -11,6 +11,10 @@ const workspace = JSON.parse(readFileSync(path.join(root, 'Belajar.code-workspac
 const moduleRows = Array.from(matrix.matchAll(
   /^\| `([0-9]{2})` \| ([^|]+) \| (NOT_STARTED|IN_PROGRESS|IMPLEMENTED|VERIFIED|BLOCKED) \|/gm,
 ));
+// Integritas rekaman review; kualitas isi tetap dinilai lewat pembacaan dan bukti per gate.
+const pedagogyRows = Array.from(matrix.matchAll(
+  /^\| \[(\d{2}\.\d{2})\]\(([^)]+)\) \| ([SPKR]) \| ([SPKR]) \| ([SPKR]) \| ([SPKR]) \| ([SPKR]) \| ([SPKR]) \| ([SPKR]) \| ([SPKR]) \| (.+) \|$/gm,
+));
 const errors = [];
 const requireComplete = process.argv.includes('--lengkap');
 const seenIds = new Set();
@@ -118,7 +122,7 @@ for (const session of sessions) {
       assert.ok(seenIds.has(required), 'Prasyarat tidak ada atau belum tersedia: ' + required);
     }
     assert.ok(Array.isArray(source) && source.length > 0, 'Referensi kosong');
-    for (const reference of source) assert.match(reference, /^R\d{2}$/);
+    for (const reference of source) assert.match(reference, /^R\d{2,}$/);
     if (!separate) {
       assert.ok(Array.isArray(session.expectedOutput), 'Output contoh harus berupa daftar');
       for (const line of session.expectedOutput) assert.equal(typeof line, 'string');
@@ -183,6 +187,16 @@ check('Inventaris modul', () => {
   }
 });
 
+check('Rekaman review pedagogis seluruh sesi', () => {
+  assert.deepEqual(pedagogyRows.map((row) => row[1]), sessions.map(({ id }) => id),
+    'Setiap sesi wajib mempunyai satu rekaman A–H dalam urutan manifest.');
+  for (const [index, row] of pedagogyRows.entries()) {
+    assert.equal(path.normalize(row[2]), path.normalize('../' + sessions[index].material),
+      'Lokasi bukti review tidak cocok dengan sesi ' + row[1]);
+    assert.ok(row[11].trim(), 'Bukti, kekurangan dan tindakan review belum dicatat: ' + row[1]);
+  }
+});
+
 check('Dokumen pendamping Modul 30', () => {
   for (const file of ['README.md', 'JURNAL.md', 'TUTOR.md', 'CHECKPOINT-DASAR.md', 'CHECKPOINT-LANJUTAN.md']) {
     fileInsideRoot(path.join('30-progres-belajar', file));
@@ -190,6 +204,12 @@ check('Dokumen pendamping Modul 30', () => {
 });
 
 if (requireComplete) {
+  check('Kelengkapan pedagogis A–H', () => {
+    assert.equal(pedagogyRows.length, sessions.length, 'Rekaman review seluruh sesi belum lengkap.');
+    const pending = pedagogyRows.filter((row) => row.slice(3, 11).some((gate) => gate !== 'S'));
+    assert.equal(pending.length, 0, pending.length + ' sesi masih memiliki gate terbuka. Contoh: '
+      + pending.slice(0, 12).map((row) => row[1]).join(', ') + '. Baca CAKUPAN.md untuk bukti dan tindakan.');
+  });
   check('Kelengkapan akademi', () => {
     const pending = moduleRows.filter(([, number, , status]) => number !== '30' && status !== 'VERIFIED');
     if (pending.length > 0) {
@@ -274,4 +294,5 @@ if (errors.length > 0) {
 } else {
   console.log(exampleCount + ' contoh dijalankan, ' + linkCount + ' tautan lokal diperiksa, dan tes regresi Proyek F lulus.');
   console.log(separateLabCount + ' lab beralat khusus diperiksa strukturnya. Jalankan uji runtime sesuai materi lab.');
+  console.log(pedagogyRows.length + ' rekaman review A–H cocok dengan manifest. Ini pemeriksaan integritas rekaman, bukan kelulusan pedagogis.');
 }

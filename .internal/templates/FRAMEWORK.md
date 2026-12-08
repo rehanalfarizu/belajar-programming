@@ -7,3 +7,7 @@
 5. Bandingkan cara dengan alat bawaan dan cara dengan framework. Periksa dampak pada biaya operasi dan pemeliharaan, keamanan, performa, pengujian dan deployment. Nyatakan batas pemakaian dan kapan alat dasar mencukupi. Tautkan dokumentasi primer sesuai versi.
 
 Perlihatkan jejak satu masukan dari titik masuk sampai keluaran dan satu keadaan gagal. Tunjukkan siapa yang mengendalikan aliran dan bagaimana kesalahan diubah menjadi respons. Catat hasil pengujian lokal dan deployment sesuai lingkungan yang benar-benar diperiksa.
+
+## Review sebelum status siap
+
+Pisahkan tahap penulisan dan review. Catat bukti A–H, lokasi implementasi, kekurangan, tindakan serta hasil pada [matriks yang sudah ada](../CAKUPAN.md#audit-kepatuhan-seluruh-sesi-ah). Gunakan aturan [AGENTS](../../AGENTS.md#prioritas-pembelajaran-dan-kelulusan). Review membaca penjelasan dan mengikuti keadaan berkas pada tiap tahap, bukan menghitung heading atau keyword. Jika gate tidak relevan, jelaskan artefak yang dinilai serta alasannya. Jangan menandai VERIFIED selama masih ada gate terbuka. Bedakan simulasi/review editor dari uji pemula manusia dan kemampuan pelajar.

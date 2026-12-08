@@ -6,13 +6,32 @@ Retrieval memberi konteks yang relevan. RAG memasukkan hasil retrieval sebagai b
 
 ## Bangun pencarian dua dimensi
 
+Contoh berikut dibatasi pada dua vektor yang masing-masing memiliki dua komponen number hingga dengan magnitudo kecil seperti fixture. Cosine membagi hasil perkalian titik dengan hasil kali panjang kedua vektor. Perkalian titik menjumlahkan hasil kali komponen pada posisi yang sama. Panjang vektor diperoleh dari akar jumlah kuadrat komponennya. Membagi hanya dengan panjang kueri kebetulan benar bila panjang dokumen 1, tetapi gagal ketika dokumen berubah menjadi `[1, 1]`.
+
+Buat `cosine-saya.mjs` pada folder sesi dengan nama baru jika sudah ada karya. Ketik contoh, prediksi, simpan lalu jalankan `node 25-ai-engineering/02-retrieval/cosine-saya.mjs` dari akar akademi.
+
 ~~~js
 const kueri = [1, 1];
 const dokumen = [1, 0];
-console.log((kueri[0] * dokumen[0] + kueri[1] * dokumen[1]) / Math.sqrt(2));
+const perkalianTitik = kueri[0] * dokumen[0] + kueri[1] * dokumen[1];
+const panjangKueri = Math.sqrt(kueri[0] * kueri[0] + kueri[1] * kueri[1]);
+const panjangDokumen = Math.sqrt(dokumen[0] * dokumen[0] + dokumen[1] * dokumen[1]);
+if (panjangKueri === 0 || panjangDokumen === 0) {
+  console.log("Cosine tidak terdefinisi untuk vektor nol");
+} else {
+  console.log(perkalianTitik / (panjangKueri * panjangDokumen));
+}
 ~~~
 
-Prediksi skor untuk `[0, 1]` dan `[1, 1]`. Lacak pemotongan potongan, token, ranked list dan ID kutipan. Buka [retrieval](../lab/retrieval.mjs). Ia memberi skor setelah filter akses dan membatasi tiga hasil. Jawaban kosong bila bukti kurang.
+Indeks 0 dan 1 memilih dua komponen. `Math.sqrt` menghasilkan akar kuadrat, dan nama antara memperlihatkan bagian rumus. Kondisi nol diperiksa sebelum pembagian karena vektor nol tidak mempunyai arah. Untuk data contoh, hasilnya sekitar 0,7071. Vektor sintetis ini hanya memperagakan perhitungan, belum membuktikan mutu embedding semantik.
+
+| Dokumen pengganti | Prediksi cosine dengan kueri `[1, 1]` | Bukti yang diperiksa |
+| --- | --- | --- |
+| `[0, 1]` | Sekitar 0,7071 | Panjang dokumen1 |
+| `[1, 1]` | Sekitar 1 | Pembagi juga mengikuti panjang dokumen |
+| `[0, 0]` | Pesan vektor nol | Pembagian tidak dijalankan |
+
+Ubah hanya nilai dokumen pada salinan dan bandingkan dengan prediksi. Pembulatan floating point dapat membuat hasil mendekati 1 tanpa persis 1. Untuk tes numerik, gunakan toleransi kecil yang dinyatakan, misalnya selisih maksimal `1e-12`. Periksa juga kueri nol. Untuk nilai yang sangat besar atau sangat kecil, penguadratan dapat overflow atau underflow; versi numerik yang lebih stabil memerlukan penanganan skala. Contoh ini tidak mengklaim menangani seluruh rentang number. Untuk dimensi lain, rumus perlu menjumlahkan seluruh komponen dan memvalidasi dimensi yang sama; jangan memakai indeks dua dimensi ini sebagai implementasi umum. Lacak pemotongan potongan, token, ranked list dan ID kutipan. Buka [retrieval](../lab/retrieval.mjs). Ia memberi skor setelah filter akses dan membatasi tiga hasil. Jawaban kosong bila bukti kurang.
 
 ## Praktik terbimbing
 

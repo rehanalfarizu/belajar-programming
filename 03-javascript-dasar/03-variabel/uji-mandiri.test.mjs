@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const program = fileURLToPath(new URL('./mandiri-saya.js', import.meta.url));
 
-test('rekap kursi menampilkan dua sesi, termasuk sisa nol', () => {
+test('keluaran dataset contoh rekap kursi, termasuk sisa nol', () => {
   assert.ok(existsSync(program), 'Buat mandiri-saya.js sesuai panduan praktikum 03.03.');
 
   const result = spawnSync(process.execPath, [program], {

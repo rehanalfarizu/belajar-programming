@@ -15,3 +15,7 @@ Untuk proyek lanjutan, minta bukti SDLC dari kebutuhan sampai operasi, pemelihar
 ## Evaluasi dan dokumentasi
 
 Buat rubrik teramati untuk kebenaran, pengujian, diagnosis, dan penjelasan. Minta catatan penggunaan yang bisa diulang, data uji, hasil, asumsi, dan keputusan desain. Untuk keputusan material, gunakan catatan keputusan dengan konteks, pilihan, bukti, dan kondisi peninjauan ulang.
+
+## Review sebelum status siap
+
+Pisahkan tahap penulisan dan review. Catat bukti A–H, lokasi implementasi, kekurangan, tindakan serta hasil pada [matriks yang sudah ada](../CAKUPAN.md#audit-kepatuhan-seluruh-sesi-ah). Gunakan aturan [AGENTS](../../AGENTS.md#prioritas-pembelajaran-dan-kelulusan). Review membaca penjelasan dan mengikuti keadaan berkas pada tiap tahap, bukan menghitung heading atau keyword. Jika gate tidak relevan, jelaskan artefak yang dinilai serta alasannya. Jangan menandai VERIFIED selama masih ada gate terbuka. Bedakan simulasi/review editor dari uji pemula manusia dan kemampuan pelajar.

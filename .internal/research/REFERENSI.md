@@ -497,6 +497,36 @@ Diakses 2026-12-04. Digunakan untuk registrasi rute, parameter path, handler, dr
 Rustavel · Repositori proyek 4xmen/rustavel, revisi `37670792ec34d167ba67e642df7b48bbf0880a25`.
 Diakses 2026-12-04. Digunakan untuk status eksperimental, kelompok rute, integrasi Axum dan SQLx. [Kode sumber pada revisi yang diuji](https://github.com/4xmen/rustavel/tree/37670792ec34d167ba67e642df7b48bbf0880a25).
 
+## R100
+
+Belajar Javascript: Memahami Struktur Data Array pada Javascript · Petani Kode · artikel oleh Ahmad Muhardian, terbit 2018-09-20.
+Diakses 2026-12-08. Dipakai untuk konteks daftar, literal array, indeks nol, `length`, loop, penggantian elemen, dan `push`. Contoh `document.write`, `var`, serta materi penghapusan dan method lanjutan tidak dipakai sebagai API atau pola implementasi sesi pemula ini. [Buka artikel](https://www.petanikode.com/javascript-array/).
+
+## R101
+
+Array · Programmer Zaman Now · repositori `belajar-javascript-standard-library`, berkas `array.html` pada branch `master`.
+Diakses 2026-12-08. Contoh yang dibaca memisahkan penggunaan loop dan beberapa method array, termasuk `push`. Dipakai sebagai pembanding urutan demonstrasi, bukan sebagai sumber normatif semantik JavaScript; branch dapat berubah dan tidak dipin ke commit tertentu. [Buka berkas](https://github.com/ProgrammerZamanNow/belajar-javascript-standard-library/blob/master/array.html).
+
+## R102
+
+The ESTree Spec · ESTree community · `es5.md`, branch `master` yang berjalan dan tidak dipin ke commit tertentu.
+Diakses 2026-12-08. Dipakai untuk melihat bentuk node AST seperti `Program` dan `BinaryExpression` pada format yang digunakan sejumlah alat JavaScript. ESTree adalah spesifikasi komunitas untuk representasi AST, bukan standar ECMAScript dan bukan representasi internal parser Node/V8; diagram pada materi hanya model sederhana. [Buka spesifikasi node ES5](https://github.com/estree/estree/blob/master/es5.md).
+
+## R103
+
+`switch` statement · MDN/Mozilla · Berjalan · publikasi —.
+Diakses 2026-12-08. Dipakai untuk semantik evaluasi ekspresi pembanding, kecocokan ketat `case`, pemilihan `default`, fall-through, serta efek `break` dan `return`. Skenario, data, dan program latihan ditulis orisinal untuk kebutuhan kurikulum. [Buka dokumentasi](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch).
+
+## R104
+
+Introduction to Computer Science, 2.1 Computational Thinking · Rice University/OpenStax · Berjalan · publikasi —; diakses 2026-12-08.
+Dipakai untuk 04.01. Dekomposisi, pengenalan pola, abstraksi, algoritma langkah demi langkah, serta pengujian dan debugging sebagai bagian pemecahan masalah. [Buka sumber](https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking).
+
+## R105
+
+Flowchart · American Society for Quality (ASQ) · Berjalan · publikasi —; diakses 2026-12-08.
+Dipakai untuk 04.01. Tujuan flowchart, urutan langkah dan panah, input/output, proses, serta keputusan dengan jalur berbeda. [Buka sumber](https://asq.org/quality-resources/flowchart).
+
 ## Referensi gaya pengajaran
 
 ## Riset penyempurnaan pedagogis
@@ -524,3 +554,35 @@ Ketepatan 03.03 diperiksa pada [deklarasi `let` dan `const` ECMAScript](https://
 - Teori computer science dan tutorial dev environment memberi pola tujuan, konsep, langkah, dan cek langsung. Akademi ini mulai dari alat yang dipakai pada tiap tahap serta memeriksa keluaran sebelum menambah kontrol baru.
 - Briefing kalkulator, checklist JavaScript, dan starter TODO memberi pola memahami kebutuhan, mengetik sendiri, menjalankan, lalu mengubah satu masukan. Starter lama dan hasil pribadi dari referensi tidak dibawa ke akademi.
 - Briefing refactoring kasir memberi pola menetapkan keluaran awal, mengubah satu bagian, lalu mengulangi pemeriksaan. Pola ini dipakai pada percobaan perubahan dan diagnosis di modul pemula.
+
+## Riset pendalaman teori 8 Desember 2026
+
+Sumber berikut dibaca untuk lampiran **Deep Theory and Pedagogical Quality Refactor**. Pengamatan dibatasi pada halaman atau berkas yang tercantum. Materi 03.01–03.04 memakai cerita, data, penjelasan dan latihan orisinal. Tidak ada klaim bahwa seluruh kursus ditamatkan atau bahwa efektivitas pada pelajar sudah diuji.
+
+| Sumber, edisi dan bagian yang diperiksa | Pola atau fakta yang digunakan | Penerapan dan batas |
+| --- | --- | --- |
+| [Petani Kode · kategori Web](https://www.petanikode.com/kategori/web/) dan [Variabel dan Tipe Data JavaScript](https://www.petanikode.com/javascript-variabel/) · artikel web berjalan, diakses 8 Desember 2026 | Artikel memberi konteks data, cara deklarasi dan aturan penamaan dengan contoh. | Bagian nama 03.03 dipisahkan dari assignment. Artikel juga menampilkan bentuk var serta assignment tanpa deklarasi. Tutorial awal akademi memakai let/const sesuai rujukan resmi, tanpa mengadopsi semua bentuk dari artikel. |
+| [Programmer Zaman Now · Belajar JavaScript Dasar](https://github.com/ProgrammerZamanNow/belajar-javascript-dasar) dan [console.html](https://github.com/ProgrammerZamanNow/belajar-javascript-dasar/blob/master/console.html) · cabang master, blob `b092d9c7265c3d8709a85bbfb13aa09fcfa1ab7b`, diakses 8 Desember 2026 | Daftar berkas memisahkan variabel, konversi, tipe dan operator. console.html memperlihatkan panggilan console dalam script browser. | Gunakan tujuan kecil per konsep. Tutorial 03.01 hanya memakai console.log di Node agar kebutuhan browser dan beberapa metode tidak diperkenalkan bersamaan. Kode dibaca lewat konektor GitHub setelah akses halaman blob web gagal. Video tidak ditonton. |
+| [belajar-fullstack · README](https://github.com/rehanalfarizu/belajar-fullstack/blob/main/README.md) · cabang main, blob `66687c7b2c3925c69103455f04bc2af0a56c4872`, diakses 8 Desember 2026 | README meminta pelajar menutup teori, mengerjakan soal, menjalankan kasus uji dan membandingkan keputusan. Ia menyatakan batas validator. | Penilaian memakai source dan penalaran selain keluaran. Halaman web gagal dibuka, kemudian README berhasil dibaca lewat konektor GitHub. START-HERE.md dan dua pelajaran pemula pada salinan lokal juga dibaca, tetapi merupakan perubahan lokal pada cabang fitur-baru dan tidak diperlakukan sebagai isi main. Tidak ada berkas referensi yang diubah. |
+| [JavaScript.info · Variables](https://javascript.info/variables) dan [Data types](https://javascript.info/types) · halaman berjalan, diakses 8 Desember 2026 | Bab memisahkan nama, deklarasi, nilai dan perbandingan jenis, serta menyediakan contoh dan pertanyaan. | 03.02 memberi jeda setelah string/number/typeof. 03.03 membedakan deklarasi, inisialisasi dan assignment. Analogi pengikatan diberi batas. Pembacaan dibatasi pada bab terkait, tidak seluruh situs. |
+| [MDN · Grammar and types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types), [let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let), [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const) · panduan/reference berjalan, diakses 8 Desember 2026 | Aturan identifier, deklarasi, inisialisasi let, temporal dead zone dan pembatasan assignment const. | Digunakan untuk ketepatan nama serta gejala pada 03.03. Setiap gejala yang ditulis dicoba pada Node.js 24.11.1. MDN adalah dokumentasi pendamping, dan semantik dicocokkan dengan spesifikasi ECMAScript. |
+| [The Odin Project · Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations) dan [Variables and Operators](https://www.theodinproject.com/lessons/foundations-variables-and-operators) · halaman berjalan, diakses 8 Desember 2026 | Pelajaran menghubungkan bacaan, contoh yang dicoba dan tugas sebelum melanjutkan ke proyek. | Tutorial akademi meminta berkas milik pelajar, prediksi dan modifikasi kecil. Lingkungan Node dijelaskan tersendiri sesuai akademi. Bagian yang dibaca tidak membuktikan seluruh alur kursus telah diuji. |
+| [Rust Book · Understanding Ownership](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html) dan [What Is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) · buku daring berjalan, diakses 8 Desember 2026 | Buku membangun alasan ownership, scope dan String sebelum memerinci pemindahan serta penyalinan. | Dipakai untuk memeriksa kepadatan 23.02 dan merencanakan delapan tahap terpisah. Materi Rust belum diubah pada tahap ini. Tidak mengklaim compiler telah menguji tutorial Rust yang belum ditulis. |
+
+Ketepatan teknis tambahan memakai [deklarasi lexical ECMAScript](https://tc39.es/ecma262/#sec-let-and-const-declarations), spesifikasi berjalan yang diakses 8 Desember 2026, serta [Console Node.js 24.11.1](https://nodejs.org/download/release/v24.11.1/docs/api/console.html). Dua pemanggilan pada 03.01 dijelaskan menurut urutan program. Tidak digeneralisasikan bahwa semua penulisan console selalu sinkron.
+
+Sesi 03.04 dicocokkan dengan [MDN Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/Number), [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/String) dan [Number.isNaN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN), diakses 8 Desember 2026. Klaim yang diperiksa meliputi konversi eksplisit tanpa new, hasil NaN yang bertipe number, pemeriksaan isNaN yang tidak mengonversi argumennya, serta perbedaan keberhasilan konversi dari validitas jumlah. Perilaku string kosong, spasi, kode dengan nol di depan dan masukan campuran juga dijalankan pada Node.js 24.11.1. Bukti eksekusi tercatat pada [status pembangunan](../BUILD-STATUS.md).
+
+## Sumber penegakan kepatuhan seluruh kurikulum
+
+Diakses 8 Desember 2026. Penjelasan ditulis orisinal dan contoh diuji pada Node.js 24.11.1. Batas sumber gaya pengajaran tetap mengikuti catatan sebelumnya. Review semua 141 sesi memeriksa isi lokal, bukan menamatkan seluruh kursus eksternal atau menguji seluruh runtime.
+
+| Sumber | Klaim yang diperiksa dan penerapan | Batas |
+| --- | --- | --- |
+| [AGENTS.md resmi](https://learn.chatgpt.com/docs/agent-configuration/agents-md) · panduan berjalan | Urutan file/override dan batas bawaan project_doc_max_bytes 32 KiB menjadi dasar audit ukuran serta konsolidasi AGENTS. | Tidak membuktikan konfigurasi efektif atau rantai file yang dimuat chat ini. Tidak ada konfigurasi global diubah. |
+| [Process Node24.11.1](https://nodejs.org/download/release/v24.11.1/docs/api/process.html#processmemoryusage) | PID, RSS, heapUsed serta lingkup byte mendukung02.02. Sampel proses benar-benar dijalankan. | Activity Monitor/GUI dan kebocoran memori tidak disimpulkan dari dua angka. |
+| [MDN Expressions and Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators) | Operand, prioritas, aritmetika, pembanding, Boolean dan short-circuit mendukung03.05. | Pengajaran dibatasi tipe/input yang dinyatakan, tidak menyatakan semua operator sudah dibahas pada satu sesi. |
+| [MDN if...else](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else) dan [for](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for) | Urutan cabang, truthiness, blok dan kepala for, termasuk kondisi gagal serta pembaruan setelah badan, mendukung03.06–03.07. | Debugger dan pemahaman manusia memerlukan bukti terpisah. |
+| [MDN while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while), [continue](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/continue), [do...while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while) | Posisi pengujian, jalur continue for/while, terminasi dan semicolon mendukung03.08. | Contoh loop tidak berakhir dijelaskan melalui jejak; tidak dijalankan tanpa batas. |
+| [MDN Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) dan [return](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return) | Deklarasi, pemanggilan, parameter/argumen, nilai kembali, scope dan ASI mendukung03.09. | Parameter primitif dibedakan dari object yang belum diperdalam pada sesi ini. |
+| [MDN Math.sqrt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/sqrt) | Akar kuadrat pada dua norma cosine25.02. Variasi dokumen sama arah dan vektor nol diuji. | Fixture dua dimensi bermagnitudo kecil; tidak menyatakan stabil untuk seluruh rentang floating point atau membuktikan mutu embedding semantik. |

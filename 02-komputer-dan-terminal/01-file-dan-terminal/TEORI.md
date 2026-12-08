@@ -14,7 +14,13 @@ Ketika kamu memasukkan `node path-ke-berkas.js`, shell memisahkan nama program d
 
 1. Ketik `pwd` dan pastikan hasilnya berakhir dengan `belajar-programming`. Catat alamat absolut yang ditampilkan. Gunakan `ls` untuk melihat nama berkas dan folder setingkat dengan `00-MULAI-DI-SINI.md`.
 2. Di Explorer, buat `cek-path-saya.js` di `02-komputer-dan-terminal/01-file-dan-terminal` jika belum ada. Jika sudah ada pekerjaanmu, baca dahulu dan gunakan berkas itu atau buat salinan dengan nama berbeda. Tulis satu `console.log` dengan teks `Jalur ditemukan.` pada berkas baru dan simpan. Jika memakai nama lain, sesuaikan perintah. Baris itu memberi tanda bahwa Node menemukan sumber dan menjalankannya.
-3. Dari akar akademi, telusuri nama folder di Explorer. Prediksi hasil perintah, lalu jalankan.
+Isi minimal berkas baru pada langkah 2 adalah berikut. Ketik pada file yang baru dibuat, kemudian simpan sebelum menjalankannya.
+
+```js
+console.log("Jalur ditemukan.");
+```
+
+Dari akar akademi, telusuri nama folder di Explorer. Prediksi hasil perintah, lalu jalankan.
 
 ```sh
 node 02-komputer-dan-terminal/01-file-dan-terminal/cek-path-saya.js
@@ -37,7 +43,17 @@ Kembali dengan `cd ..`. Prediksi hasil `cd .`, lalu periksa `pwd`. Bandingkan ou
 
 ## 3. Pertahankan nama berspasi sebagai satu argumen
 
-Buat folder `ruang uji` di bawah `01-file-dan-terminal` melalui Explorer jika belum tersedia. Ketik satu baris output pada `cek.js` di dalam folder uji atau gunakan salinan milikmu. Jalankan dari folder sesi dengan `node "ruang uji/cek.js"`. Kutip meminta shell meneruskan alamat berspasi itu sebagai satu argumen. Tanpa kutip, shell memisahkan `ruang` dan `uji/cek.js`. Prediksi bagian pertama yang akan dicari Node, lalu buktikan perbaikan dengan membandingkan keluaran.
+Buat folder `ruang uji` di bawah `01-file-dan-terminal` melalui Explorer jika belum tersedia. Ketik satu baris output pada `cek.js` di dalam folder uji atau gunakan salinan milikmu. Dari akar akademi, masuk ke folder sesi melalui perintah berikut. Periksa hasil `pwd` sebelum menjalankan berkas.
+
+```sh
+cd 02-komputer-dan-terminal/01-file-dan-terminal
+pwd
+node "ruang uji/cek.js"
+```
+
+ Kutip meminta shell meneruskan alamat berspasi itu sebagai satu argumen. Tanpa kutip, shell memisahkan `ruang` dan `uji/cek.js`. Prediksi bagian pertama yang akan dicari Node, lalu buktikan perbaikan dengan membandingkan keluaran.
+
+Sesudah percobaan path berspasi, kembalilah ke akar dengan `cd ../..` lalu periksa `pwd`.
 
 ## Praktik mandiri
 

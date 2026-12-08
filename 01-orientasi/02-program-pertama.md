@@ -14,7 +14,13 @@ Editor menyiapkan berkas di disk. Shell di terminal membaca perintah `node` bese
 
 1. Di Explorer, klik kanan `01-orientasi`, pilih **New File**, ketik `program-pertama-saya.js`, lalu tekan Enter. Jika berkas itu sudah berisi pekerjaanmu, buka dan baca hasilnya dahulu. Untuk mengulang dari nol, gunakan nama baru dan sesuaikan perintahnya.
 2. Di baris pertama, ketik `console.log`. `console` adalah nama objek bawaan yang menyediakan operasi tampilan dan diagnosis. Titik memilih `log`, yaitu operasi untuk menampilkan nilai.
-3. Tambahkan `()` hingga terbentuk `console.log()`. Kurung berarti panggil operasi itu. Prediksi yang akan terlihat jika dipanggil tanpa isi. Simpan dengan **⌘S**, lalu jalankan di terminal.
+3. Tambahkan `()` hingga seluruh isi file menjadi satu baris berikut.
+
+```js
+console.log()
+```
+
+Kurung berarti panggil operasi itu. Prediksi yang akan terlihat jika dipanggil tanpa isi. Simpan dengan **⌘S**, lalu jalankan di terminal.
 
 ```sh
 node 01-orientasi/program-pertama-saya.js

@@ -46,6 +46,34 @@ Lampiran pengguna **Unified Pedagogical and Engineering Refinement**, diterapkan
 
 ---
 
+## Pendalaman teori dan kualitas pedagogis
+
+Lampiran pengguna **Deep Theory and Pedagogical Quality Refactor**, diterima 8 Desember 2026, mengaudit commit `e69d010eab6afd69ad6873fff021f0bfbe5d9784`. SHA-256 naskah asli adalah `9acad0727b65ef3eff13ec8cb7fbdcb4d05417f688c983cadcdf164a570ff0ae`. Lampiran ini memperketat kualitas isi dan bukti pembelajaran. Seluruh cakupan S1–S4 serta penyempurnaan 6 Desember tetap berlaku.
+
+1. Audit isi aktual terhadap temuan 03.02, 03.03, 08.01, 09.01, 09.02, 12.01, PRINSIP.md, PATTERN.md, 23.02 dan batas tes keluaran. Pertahankan perbaikan yang sudah ada. [Audit dan keputusan](AUDIT.md#audit-kedalaman-teori-8-desember-2026).
+2. Tulis teori orisinal dalam Bahasa Indonesia seperti buku. Jelaskan pengertian, kebutuhan, masalah, mekanisme, syntax dan simbol, bagian wajib serta opsional, urutan eksekusi, variasi, kesalahan, alternatif, trade-off dan batas sesuai konsep. Analogi perlu batas yang jelas. Daftar istilah atau jumlah kata tidak menggantikan penjabaran.
+3. Gunakan subbab bernomor untuk satu konsep baru per tahap. Pisahkan jenis nilai, variabel, operasi dan fungsi. Pada Rust, pisahkan ownership, move, Copy, clone, reference, borrowing, mutable borrowing dan lifetime. Framework diawali mekanisme dasarnya. Pertahankan struktur folder yang ada.
+4. Tutorial dimulai dari masalah, logika manusia dan berkas kosong. Tampilkan code block kecil, terangkan syntax, minta prediksi, simpan, jalankan, jelaskan, ubah satu bagian, lalu tambah langkah. PRIMM dan pengurangan bantuan berakhir pada masalah mandiri yang berbeda. Contoh boleh lengkap, sedangkan praktikum mandiri dan Final Project tetap tanpa jawaban lengkap.
+5. Untuk tiap prinsip engineering, gunakan masalah nyata, kode awal, kelemahan, langkah perbaikan, kode akhir yang runnable, pengujian perilaku, trade-off dan tugas berbeda. Pertahankan cakupan SDLC, keamanan defensif, basis data, performa, infrastruktur, DevOps, Rust, AI dan bidang lain.
+6. Pisahkan kelengkapan isi, ketepatan teknis, kesiapan pedagogis dan kemampuan pelajar. Tes output contoh tidak membuktikan konsep. Pakai variasi input, penelusuran dan review source sesuai tahap. Jangan menimpa karya, jurnal atau checklist pelajar. Catat uji keterikutan manusia yang belum dilakukan.
+7. Bentuk satu patokan JavaScript melalui [03.03](../03-javascript-dasar/03-variabel/TEORI.md), kemudian perbaiki sesi paling awal yang masih kurang. Hindari perubahan dangkal ke seluruh 141 teori sekaligus. Gunakan [matriks](CAKUPAN.md#pendalaman-teori-dan-empat-bukti), [status](BUILD-STATUS.md) dan [checkpoint](NEXT-ACTION.md) yang sudah ada.
+8. Laporan menunjukkan file yang benar-benar diperdalam, perbandingan isi, tutorial dan praktikum, contoh yang dijalankan, hasil teknis, kekurangan tersisa dan materi berikutnya. Keberadaan folder atau validator lulus belum membuktikan seluruh akademi siap bagi pemula. [Riset tujuh sumber](research/REFERENSI.md#riset-pendalaman-teori-8-desember-2026).
+
+---
+
+## Penegakan kepatuhan seluruh kurikulum
+
+Lampiran pengguna **AGENTS.md Compliance and Pedagogical Quality Enforcement**, diterapkan 8 Desember 2026, SHA-256 `9f5f26def118244d44d57f63961291a03d4dc900dee0ae31715f62b1a869888c`, berlaku pada seluruh cakupan S1–S4 beserta tambahan sebelumnya. Permintaan eksplisit mencakup seluruh materi yang perlu direfaktor, bukan hanya patokan. Tahap penulisan tetap satu sesi mendalam menurut prasyarat, dengan checkpoint jika kapasitas sesi tidak mencukupi.
+
+1. Verifikasi cwd/root, AGENTS/override, sumber global yang dapat diakses, ukuran dan kemungkinan batas instruksi. Bedakan konteks yang terlihat dari file yang dibaca manual, laporkan batas bukti dan jangan mengubah konfigurasi global tanpa persetujuan. [Hasil pemeriksaan](AUDIT.md#audit-kepatuhan-dan-instruksi-8-desember-2026).
+2. Konsolidasikan AGENTS dengan aturan pembelajaran penting di awal. Detail kompetensi yang sudah tercakup di MASTER tetap dipertahankan di sini. Gunakan dokumen internal yang ada, tanpa sumber administrasi paralel.
+3. Terapkan [gate A–H](../AGENTS.md#prioritas-pembelajaran-dan-kelulusan) pada setiap sesi. Catat persyaratan, lokasi, bukti isi, kekurangan, tindakan dan status dalam [matriks 141 sesi](CAKUPAN.md#audit-kepatuhan-seluruh-sesi-ah). Kebenaran teori, prasyarat, narasi mendalam, tutorial kosong, PRIMM, praktikum, evaluasi artefak serta navigasi harus mempunyai bukti tersendiri. Alasan tidak relevan harus spesifik. Jangan memakai keyword/heading/validator sebagai bukti tunggal.
+4. Pisahkan authoring dari review, gunakan reviewer terpisah jika tersedia dan diizinkan, perbaiki temuan sebelum melanjutkan. Jika review belum independen, nyatakan. Jangan menyamakan review AI dengan uji pemula manusia atau kemampuan pelajar. VERIFIED pedagogis memerlukan seluruh gate terpenuhi.
+5. Pertahankan seluruh bidang dan teknologi yang sudah ditentukan, karya/jurnal/checklist pelajar, Mini/Final Project, keamanan serta anti-overengineering. Jangan menambah teknologi atau membangun ulang repo. Urutan kerja adalah audit, riset, teori, tutorial, praktikum, pengujian, review, perbaikan dan verifikasi.
+6. Laporan menunjukkan sesi yang diperiksa, kekurangan awal, file/konsep/tutorial yang diubah, bukti gate, pengujian, kekurangan tersisa dan checkpoint spesifik. Rekaman audit lengkap tidak berarti refaktor seluruh isinya telah selesai.
+
+---
+
 ## S1
 
 # MASTER PROMPT

@@ -11,7 +11,8 @@ const sessions = JSON.parse(readFileSync(path.join(root, '.internal/sesi.json'),
 export function ujiKeluaranPelajar(expectations, sessionHelp) {
   const id = process.argv[2];
 
-  test('keluaran latihan mandiri ' + (id ?? ''), () => {
+  // Pemeriksaan ini membandingkan stdout pada dataset contoh. Tinjau logika dan variasi sesuai materi.
+  test('kontrak keluaran dataset contoh ' + (id ?? ''), () => {
     const expected = expectations.get(id);
     assert.ok(expected, sessionHelp);
     const session = sessions.find((entry) => entry.id === id);

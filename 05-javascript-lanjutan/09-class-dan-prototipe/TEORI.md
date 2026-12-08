@@ -46,6 +46,8 @@ Keluaran `1 0` dan `true`. `new` membuat instance baru, `this` di metode merujuk
 
 ## Baca kode, telusuri, dan prediksi
 
+Tabel berikut menelusuri `StockCounter` pada `contoh.mjs`, dengan stok awal 2 dan 1. Ia memakai metode `take()` serta getter `remaining`. Tutorial `Shelf` pada `rak-saya.mjs` memakai `takeOne()` dan `count`; jangan menerapkan nama metode tabel langsung pada instance Shelf.
+
 | Langkah | State counter pertama | State kedua | Efek |
 | --- | --- | --- | --- |
 | new dengan 2 dan 1 | 2 | 1 | State masing-masing |
@@ -71,7 +73,7 @@ true
 
 ## Praktik terbimbing
 
-Buat dua instance pada file percobaan. Bandingkan `first.take === second.take`. Tunjukkan pola berbeda untuk state masing-masing.
+Pada tutorial `Shelf` di `rak-saya.mjs`, gunakan dua instance yang sudah dibuat dan bandingkan `first.takeOne === second.takeOne`. Periksa juga `typeof first.takeOne` untuk memastikan yang dibandingkan merupakan fungsi. Nama `take` dimiliki contoh `StockCounter` pada berkas pembanding. Membandingkan `first.take === second.take` pada Shelf justru dapat membandingkan dua undefined dan menghasilkan true yang tidak membuktikan metode bersama. Tunjukkan state masing-masing sebelum dan sesudah satu pemanggilan.
 
 ## Latihan mandiri
 

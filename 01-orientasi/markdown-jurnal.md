@@ -27,6 +27,27 @@ Tulis `[Contoh sapaan](02-contoh-sapaan.js)` pada catatanmu. Teks dalam kurung s
 
 Letakkan perintah di baris sendiri di antara pembatas blok kode. Gunakan penanda `sh` pada pembatas pembuka untuk mengenali kode terminal. Tulis hasil pada blok lain dengan penanda `text`. Pada kedua blok, ketik pembatas penutup di baris terpisah. Simpan dan lihat apakah heading setelah blok masih ditampilkan sebagai heading. [Aturan blok kode CommonMark](https://spec.commonmark.org/0.31.2/#fenced-code-blocks).
 
+Untuk melihat pembatas yang perlu diketik, berikut contoh sumber Markdown utuh. Ketik pada berkas percobaan, simpan dan buka preview. Empat backtick yang membatasi contoh di halaman ini hanya membuat contoh dapat ditampilkan. Pada catatanmu, ketik isi di dalam contoh, termasuk pembatas tiga backtick untuk dua blok.
+
+````md
+# Catatan sapaan
+
+- Prediksi saya adalah satu baris sapaan.
+- Saya membandingkan hasil dengan prediksi setelah menjalankan.
+
+[Contoh sapaan](02-contoh-sapaan.js)
+
+```sh
+node 01-orientasi/02-contoh-sapaan.js
+```
+
+```text
+Halo, pembaca!
+```
+````
+
+Contoh menunjukkan penulisan heading, baris kosong, dua butir daftar, tautan, blok perintah dan blok hasil. `md`, `sh` serta `text` sesudah pembatas memberi petunjuk jenis teks kepada penampil. Mereka tidak menjalankan Node. Setelah bisa membaca contohnya, tulis hasil percobaanmu sendiri pada tugas berikutnya.
+
 **Pengujian** · Heading muncul di Outline, kedua anggota daftar tampak terpisah, backtick tidak terlihat pada hasil render, dan tautan membuka berkas yang dimaksud. Periksa juga isi sumber, karena preview dapat menyembunyikan perbedaan indentasi.
 
 **Debugging** · Jika bagian akhir halaman tampak seperti kode, cari penutup fence yang hilang. Jika tautan tidak bekerja, cek lokasi file tujuan relatif terhadap catatan. Untuk jurnal publik, gunakan teks dan path yang bisa dibagikan. Jangan masukkan rahasia atau informasi pengguna nyata.
