@@ -1,6 +1,6 @@
 # Modul 18 — Arsitektur perangkat lunak
 
-Masuk setelah [Final Project testing](../17-testing-dan-quality/05-final-project.md). Gunakan satu kasus alokasi ruang untuk menalar batas dalam satu aplikasi dan semantik ketika bagian dipisah.
+Masuk setelah [Final Project testing](../17-testing-dan-quality/05-final-project.md). Gunakan satu kasus alokasi ruang untuk menalar batas dalam satu aplikasi dan semantik ketika bagian dipisah. Bawa kriteria konfirmasi dan daftar risiko dari [studi SDLC Modul 16](../16-software-engineering/01-kebutuhan/SDLC.md#2-requirements-engineering-dan-bukti-terukur) ketika memilih batas dan cara menguji kegagalan.
 
 1. [Layer, fitur, port dan adapter](01-batas-dan-adapter/TEORI.md).
 2. [Konsistensi, outbox, dan pesan](02-data-dan-kegagalan/TEORI.md).

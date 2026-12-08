@@ -2,6 +2,12 @@
 
 **Prasyarat** · [14.04](../04-pertumbuhan-dan-pemulihan/TEORI.md), skema fixture, serta TypeScript. Pakai `DATABASE_URL` dari koneksi lab yang kamu miliki. Simpan di konfigurasi lokal yang diabaikan Git atau ekspor tanpa menuliskannya di dokumen.
 
+## Model mental — Lacak SQL di balik API library
+
+SQL langsung memberi kendali atas query serta tipe nilai yang dikirim. Prisma menyediakan client dari skema model. Drizzle menyediakan penyusun query dan kontrak TypeScript dari deklarasi tabel. Ketiganya memerlukan driver, koneksi, versi yang sesuai, dan migrasi yang cocok dengan database aktif. Buka hasil rencana query ketika waktu tidak memenuhi sasaran. Periksa jumlah query per permintaan saat hasil mencakup relasi.
+
+Coba tiga versi pada data sama dan urutan eksplisit. Bandingkan hasil untuk ambang 4, 10, serta satu baris tepat di batas. Pada variasi N+1, ambil tiga ruang lalu tiga query tambahan untuk pemesanan. Bandingkan dengan satu JOIN atau dua query batch, dan jelaskan dampak terhadap ukuran hasil. Gunakan pagination dengan urutan serta pembeda unik, misalnya `ORDER BY day, id`. Uji dua baris pada tanggal sama. Pada migrasi, cocokkan schema kode, bentuk data lama, query hasil, tes dan rencana rollback atau pemulihan.
+
 ## Tutorial kecil — Tetapkan SQL pembanding
 
 Tulis kontrak “ruang dengan kapasitas minimal 4, urut menurut id”. Mulai dari SQL dengan parameter $1. Pool mempertahankan satu kumpulan koneksi yang dapat dibatasi dan digunakan ulang. Jalankan query untuk 4 dan 10, serta cek hasil dua baris dan kosong. Pisahkan angka masukan dari teks SQL. Urutan eksplisit penting untuk membandingkan hasil.

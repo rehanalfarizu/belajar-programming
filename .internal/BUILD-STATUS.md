@@ -1,5 +1,51 @@
 # Status pembangunan
 
+## Checkpoint penyempurnaan pedagogis · 6 Desember 2026
+
+Lampiran diterapkan sebagai tahap pendalaman. [Matriks](CAKUPAN.md#matriks-penyempurnaan-pedagogis-dan-engineering) memetakan 25 bagian dan [checkpoint](NEXT-ACTION.md) menunjukkan sesi berikutnya. Status lama mencatat cakupan dan bukti teknis terdahulu.
+
+| Ruang lingkup | Bukti pada tahap ini |
+| --- | --- |
+| 03.03 · patokan | Empat eksekusi dari potongan tutorial cocok dengan keluaran yang ditulis. Tiga gejala diagnosis Node.js cocok. Tes mandiri gagal saat file tidak ada dan saat data akhir meleset, kemudian lulus pada kontrol di salinan sementara. |
+| 01 · orientasi, program, Markdown, proyek | Akar terminal dan versi Node diperiksa. Empat hasil program kecil serta `SyntaxError` dan `MODULE_NOT_FOUND` diperiksa. Parser CommonMark memeriksa heading, daftar, tautan, blok kode dan dua gejala diagnosis. Pengamatan langsung di Explorer, Activity Monitor dan preview tetap mengikuti langkah manual. |
+| 02.01 · path | Berkas contoh dapat dicapai dari dua folder. Kontrol menunjukkan kegagalan pada folder kerja salah dan pada argumen tanpa kutip. Pengutipan path berspasi menghasilkan keluaran yang benar. |
+| Pekerjaan pelajar | Sembilan berkas yang ada pada awal sesi cocok secara byte setelah pengerjaan, termasuk perubahan pelajar pada contoh proses. Tidak ada solusi mandiri baru yang disimpan di jalur pelajar. |
+
+`npm test` lulus dengan 63 contoh berjalan, 2.514 tautan lokal diperiksa, 78 lab diperiksa strukturnya, dan regresi Proyek F lulus. Pemeriksaan kelengkapan melaporkan Modul 22, 27, dan 28 sebagai `IN_PROGRESS`.
+
+Kesiapan pedagogis tahap ini dinilai pada pelajaran yang diperbarui melalui teori, tutorial, latihan, dan diagnosis. Penguasaan memerlukan bukti pelajar. Pendalaman SDLC, prinsip, pattern, dan cakupan lain masih mengikuti urutan dan kriteria di matriks.
+
+## Pemeriksaan ulang lampiran dan lanjutan Modul 02
+
+SHA-256 salinan lampiran cocok dengan salinan pada checkpoint sebelumnya. Pendalaman diteruskan pada sesi 02.02 dan 02.03. Tes 02.02 membedakan file absen, PID `undefined`, keluaran berlebih, dan kontrol benar. Dua eksekusi di salinan uji menghasilkan PID dan dua ukuran memori positif. Pada zsh, tiga perlakuan terhadap aksen serta newline di 02.03 menghasilkan 3, 4, dan 4 byte sesuai prediksi. Ukuran batas dan bilangan biner juga diperiksa. Sepuluh berkas kerja pengguna dan jurnal tetap identik. Activity Monitor dan hasil karya pelajar masih memerlukan pengamatan langsung.
+
+`npm test` kembali lulus dengan 63 contoh, 2.520 tautan lokal, struktur 78 lab beralat khusus, dan regresi Proyek F. Pemeriksaan kelengkapan masih melaporkan Modul 22, 27, dan 28 sebagai `IN_PROGRESS`.
+
+## Pendalaman bertahap dan verifikasi lokal · 6 Desember 2026
+
+| Lingkup | Bukti |
+| --- | --- |
+| Proyek Modul 02, 12 sesi JavaScript dasar dan 3 sesi logika | Pemeriksa membaca berkas kerja pelajar. Pada 15 sesi, kontrol pada salinan sementara membedakan berkas absen, hasil salah, dan hasil benar. Papan diuji dari dua folder kerja. Kontrol menangkap PID palsu dan newline tersembunyi. |
+| Logika, JavaScript lanjutan, HTML/CSS | Materi dan proyek memiliki eksperimen baru, prasyarat, kasus batas dan variasi. Tujuh pemeriksaan contoh HTML/CSS lulus. Chromium headless 159 memeriksa judul, peran tabel, navigasi, label, validasi jumlah dan GET serta cascade, Grid, breakpoint, fokus dan reduced motion. |
+| Big O dan performa | Benchmark ukuran 1.000, 10.000, 80.000 membandingkan pencarian linear dan biner. Pada 80.000 elemen dan target tidak ada, hitungannya 80.000 dan 17. Dua tes baseline performa lulus. |
+| SDLC, prinsip, kualitas dan arsitektur | Studi SDLC memakai kasus reservasi dan melacak syarat sampai penghentian. Tes menerima jumlah tepat kapasitas. Mutasi operator gagal, lalu pemulihan lulus. Regresi Proyek F, empat tes port, kontrak dan proyeksi, serta enam tes batas waktu, retry dan circuit breaker lulus. Contoh dan risiko lanjutan dicatat pada matriks. |
+| PostgreSQL 18.3 native | Skema, query, transaksi, retensi, fixture pertumbuhan 50.000 baris dan dump/restore lulus di klaster terisolasi. EXPLAIN ANALYZE beralih dari scan sekuensial ke bitmap index/heap, dengan lima kecocokan. Restore mempertahankan 3 ruang, 3 pemesanan, dan 13 kendala skema. Fixture pertumbuhan juga lulus pada PGlite. |
+| Frontend 12 dan capstone 28 | Dua tes E2E frontend lulus. Pada capstone, tiga tes HTTP, transaksi PostgreSQL dengan pool maksimal tiga koneksi, dan DOM simulasi lulus. Hasil permintaan serentak mencakup 201 dan 409 dengan satu catatan ledger, lalu replay 200. E2E operator Chromium lulus dengan repository fixture sebagai pemeriksaan terpisah. |
+| DevOps 22 | Docker Engine 29.8.1 dan Compose 5.5.1 lulus build, health, smoke, user non-root, perubahan rilis konfigurasi dan pemulihan. Klaster sementara kind 0.31.0 / Kubernetes 1.35.0 lulus rollout 2 replika, kegagalan `ErrImageNeverPull`, dan rollback 2 replika dengan probe `ready` dan `live`. Workflow GitHub terkelola masih tertunda. |
+| Mobil 27 | Simulator iOS 26.1 dapat boot setelah pemeriksaan izin. Pada percobaan pertama pengunduhan Expo Go belum selesai dalam jendela uji, sehingga tombol, pembaca layar dan teks besar belum diperiksa. |
+| Pekerjaan pelajar | Kontrol disimpan di salinan sementara. Sepuluh berkas karya awal, termasuk jurnal, identik secara byte berdasarkan SHA-256. |
+
+## Lanjutan pendalaman Modul 05–15 · 6 Desember 2026
+
+- Modul 05 memiliki eksperimen tambahan dari evaluasi modul dan JSON hingga generator, Fetch, waktu dan retensi. Keempat belas suite membedakan starter dan kontrol kerja di salinan sementara. Tes UTC lulus dengan zona UTC serta Asia/Jakarta.
+- Modul 06 menambah perbandingan jumlah operasi, asumsi, dan kasus penyangkal pada struktur data dan algoritma. Empat tes contoh Git Modul 07 lulus untuk stage, konflik, remote lokal, tag dan review.
+- Modul 10 lulus tiga tes fixture. Chromium memeriksa delegasi via keyboard dan klik, serta status memuat, hasil berisi, hasil kosong, tipe salah, JSON null dan status 404.
+- Modul 11 lulus typecheck dan tiga tes perilaku tambahan. Kontrol terpisah menghasilkan 5 pada program bertipe sesuai, serta 23 di Node dan diagnostik compiler ketika angka diganti string.
+- React lulus build Vite, empat tes Vitest, dan dua E2E Chromium. Next production lulus build, empat respons HTTP (awal, detail, 404, API), dan interaksi tombol setelah hidrasi. Modul 13 lulus 22 tes termasuk kontrak Node HTTP dan Express, batas dalam sesi, serta GraphQL, WebSocket, gRPC, JWT dan NestJS.
+- Dua koneksi PostgreSQL native membuktikan lock timeout `55P03`, pelepasan lock dan rollback. Dua tes ORM SQL/Prisma/Drizzle dan satu suite full-stack untuk kontrak akses pemilik lulus pada PostgreSQL 18.3. Suite full-stack memakai pool maksimal satu koneksi.
+- Tiga tes kontrak adapter di Modul 16.02 lulus. Satu suite menerima adapter daftar dan indeks, dan kontrol mendeteksi adapter yang keliru saat stok 0.
+- Simulator iOS 26.1 selesai boot. Expo Go 58.0.7 terpasang dan membuka dialog tautan Metro. Pengendalian jendela simulator gagal pada sesi ini, sehingga tindakan tombol, pembaca layar dan teks besar masih terbuka.
+
 ## Checkpoint kelengkapan kurikulum · 4 Desember 2026
 
 Jalur 01–21 tersedia berurutan dari pintu masuk. Salinan AGENTS pengguna identik dengan berkas repositori pada awal sesi. Spesifikasi utama, ID sesi lama, dan pekerjaan pelajar dipertahankan.

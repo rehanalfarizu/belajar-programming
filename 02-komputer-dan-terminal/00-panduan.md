@@ -10,6 +10,6 @@
 | 04 | [Mini Project](04-mini-project.md) | Catatan reproduksi dipakai untuk menguji data baru. |
 | 05 | [Final Project dan evaluasi](05-final-project.md) | Panduan buatanmu bisa dipakai untuk mengulang semua pemeriksaan. |
 
-**Peran berkas** · Baca `TEORI.md` di setiap folder bernomor. Jalankan contoh `.js` yang ditunjuk materi. Sunting hanya berkas yang kamu buat atau starter `latihan.txt`. Berkas `.mjs` lama dan `*.test.mjs` merupakan alat pemeliharaan modul. Contoh tutorial dapat dipakai untuk memeriksa sintaks. Proyek dinilai dari hasil kerja dan penjelasanmu.
+**Peran berkas** · Baca `TEORI.md` di setiap folder bernomor. Jalankan contoh `.js` yang ditunjuk materi. Kerjakan pada berkas milikmu atau starter `latihan.txt`. [Tes observasi](02-proses-dan-memori/uji-observasi.test.mjs) dan [tes paket papan](uji-papan.test.mjs) membaca hasil yang kamu buat. Tes kosakata lama memeriksa kontrak starter. Proyek dinilai dari keluaran, bukti pengujian, dan penjelasanmu.
 
 **Langkah berikutnya** · [02.01 — Temukan dan jalankan berkas](01-file-dan-terminal/TEORI.md).

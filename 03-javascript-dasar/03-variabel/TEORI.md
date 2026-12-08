@@ -1,78 +1,118 @@
 # 03.03 — Simpan nilai dengan let dan const
 
-**Tujuan** · Lacak pembacaan dan perubahan nilai, lalu pilih let atau const sesuai kebutuhan.
+**Tujuan** · Jelaskan kapan nilai dibaca dan diganti, lalu pilih `let` atau `const` berdasarkan kebutuhan program.
 
-**Prasyarat** · [03.02 — Kenali teks, angka, dan kondisi](../02-nilai-dan-tipe/TEORI.md).
+**Prasyarat** · [03.02 — Kenali teks, angka, dan kondisi](../02-nilai-dan-tipe/TEORI.md). Kamu sudah dapat membuat berkas `.js`, menulis teks dan angka, serta melihat keluarannya di terminal.
 
-[Pembanding JavaScript](01-contoh-stok.js) · [Berkas diagnosis](02-debug-stok.js). Sunting berkas percobaan dan kerja mandirimu.
+Mulai dengan bab ini. Setelah dapat menjelaskan isi tabel jejak, kerjakan [praktikum mandiri](PRAKTIKUM.md). Gunakan [contoh stok](01-contoh-stok.js) untuk membandingkan cara kerja. [Berkas diagnosis](02-debug-stok.js) digunakan pada bagian debugging.
 
-## Pahami cara kerjanya
+## Mengapa program perlu memberi nama pada nilai?
 
-Variabel adalah nama yang terikat pada nilai. Deklarasi membuat nama. Inisialisasi memberi nilai awal. Assignment mengganti nilai yang dirujuk oleh nama. Gunakan `const` jika nama tidak akan diberi nilai baru dan `let` jika perlu menggantinya. Tanda `=` di assignment dipahami sebagai “hitung sisi kanan lalu simpan hasilnya ke nama di kiri”.
+Petugas gudang perlu mencatat buku sebelum dan sesudah barang masuk. Jika program memuat angka `4` dan `5` langsung di beberapa baris, pembaca harus menebak apakah angka itu stok, batas pesanan, atau jumlah barang yang dikirim. Ketika jumlah awal berganti, beberapa angka juga bisa luput dari pembaruan. Memberi nama `stock` membuat maksud nilai terbaca. Menghitung stok akhir dari stok awal membuat perubahan data mengikuti aturan yang sama saat angka masukannya diganti.
 
-`const` dan `let` adalah keyword atau kata yang memiliki peran dalam tata bahasa JavaScript. `stock` merupakan identifier. Nama itu peka huruf besar-kecil, jadi `stock` dan `Stock` berbeda. Nama yang dipakai untuk satu variabel sebaiknya menunjukkan isinya.
+Dalam JavaScript, variabel adalah nama yang terikat pada nilai. Bayangkan lembar stok berisi dua kolom. Kolom *nama produk* tetap berisi `Buku`. Kolom *stok saat ini* dapat diisi angka baru setelah satu transaksi. Nama kolom membantu menemukan informasi meskipun nilai di kolom stok berubah. Dalam kode, aturan apakah nama boleh diberi nilai baru dinyatakan menggunakan `const` atau `let`.
 
-Bayangkan sebuah papan catatan dengan kolom bernama `stock`. Mengganti angka pada kolom itu tidak mengubah nama kolomnya. Nilai lama bisa digunakan saat menghitung nilai baru. `const` menjaga ikatan nama. Pembahasan tentang isi objek akan menunjukkan bahwa properti sebuah objek masih dapat berubah.
+| Istilah | Apa yang terjadi |
+| --- | --- |
+| Deklarasi | Memperkenalkan nama dalam ruang tempat nama itu bisa dipakai. `const` dan `let` adalah kata kunci JavaScript untuk deklarasi. |
+| Identifier atau pengenal | Nama untuk merujuk ke nilai, misalnya `productName` atau `stock`. Gunakan nama yang menjelaskan isi dan perhatikan kapitalisasi. |
+| Inisialisasi | Memberi nilai awal. Pada contoh `let stock = 4;`, nama `stock` mulai dengan nilai `4`. |
+| Pembacaan | Memakai nilai yang sedang terikat pada nama, misalnya pada `console.log(stock)`. |
+| Penugasan ulang | Menghitung nilai di kanan `=`, lalu menyimpannya melalui nama yang sudah ada di kiri. |
 
-## Tutorial kecil — Bangun contoh dari berkas kosong
+## 1. Deklarasikan satu nilai yang tetap
 
-Buat `percobaan-saya.js` di `03-javascript-dasar/03-variabel` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/03-variabel/percobaan-saya.js`.
+**Tujuan kecil** · Tunjuk nama dan nilai pada satu deklarasi `const`.
 
-1. Nama barang akan tetap dan stok bisa bertambah. Ketik `const productName = "Buku";` dan `let stock = 4;`. Kata kunci mendeklarasikan nama. `=` memberikan nilai awal. Tambah `console.log(stock);` dan periksa angka 4.
-2. Ketik `stock = stock + 1;`. Baca sisi kanan lebih dulu. Nilai lama 4 ditambah 1, lalu hasil 5 disimpan kembali. Tambah `console.log(productName);` dan `console.log(stock);`. Prediksi tiga barisnya.
-3. Uji ulang dari nilai awal nol. Jalankan, lalu kembalikan ke 4. Bandingkan perilaku jika kamu mencoba memberi nilai baru kepada nama yang dideklarasikan dengan `const`.
+Di Explorer VS Code, buat `percobaan-saya.js` dalam `03-javascript-dasar/03-variabel`. Jika kamu sudah pernah memakai nama itu, buat berkas percobaan baru dan pakai nama barunya pada perintah `node`. Ketik dua baris berikut dan simpan dengan **⌘S**.
 
-## Baca kode dan prediksi
+~~~js
+const productName = "Buku";
+console.log(productName);
+~~~
 
-| Langkah | `productName` | `stock` | Output |
+Baca baris pertama dari kiri ke kanan. `const` menetapkan bahwa nama di sebelahnya akan terikat pada satu nilai dan tidak diberi nilai baru. `productName` adalah pengenal. `=` menghubungkan deklarasi dengan nilai awal. `"Buku"` adalah literal string, yaitu teks yang ditulis langsung di kode. `;` menandai akhir instruksi. Pada baris kedua, tanda kurung memberi nilai `productName` sebagai argumen untuk `console.log`.
+
+Prediksi satu baris output dan alasannya. Jalankan perintah berikut dari akar akademi di terminal VS Code.
+
+~~~sh
+node 03-javascript-dasar/03-variabel/percobaan-saya.js
+~~~
+
+Hasilnya `Buku`. JavaScript membuka kutip untuk membaca literal. Yang dicetak adalah isi teksnya. Ubah isi literal menjadi `"Spidol"`. Prediksi apa yang muncul dan apa yang terjadi pada nama `productName`, jalankan, lalu pulihkan teks awal.
+
+## 2. Simpan keadaan yang dapat berubah
+
+**Tujuan kecil** · Baca nilai awal dan nilai setelah satu perubahan.
+
+Pertahankan deklarasi `productName`. Ganti bagian cetaknya dengan tiga baris berikut.
+
+~~~js
+let stock = 4;
+console.log(stock);
+stock = stock + 1;
+~~~
+
+Kali ini petugas menerima satu buku. Data masuknya adalah stok awal `4` dan tambahan `1`. Dalam bahasa manusia, algoritmanya adalah catat stok awal, tampilkan angka awal, hitung stok lama ditambah barang masuk, lalu simpan hasil perhitungan sebagai stok saat ini.
+
+Di `let stock = 4;`, `let` memberi izin untuk mengganti nilai melalui nama `stock`. Pada `stock = stock + 1;`, pengenal di kiri adalah tujuan penugasan. Di kanan, `stock` dipakai untuk membaca nilai lama. `+` menjumlahkan dua angka. Potongan `stock + 1` disebut *ekspresi* karena menghasilkan suatu nilai. Baris penugasan tersebut memakai hasil ekspresi untuk mengubah keadaan program.
+
+Sebelum menjalankan, prediksi apa yang dicetak dan berapa nilai terakhirnya di dalam program. Terminal hanya menampilkan `4`. Nilai terakhirnya sudah menjadi `5`, tetapi belum ada instruksi untuk menampilkannya. Tambahkan dua baris ini setelah penugasan dan jalankan ulang.
+
+~~~js
+console.log(productName);
+console.log(stock);
+~~~
+
+## 3. Telusuri urutan dan uji satu perubahan
+
+**Tujuan kecil** · Bedakan nilai yang dihitung dari nilai yang terlihat di terminal.
+
+| Instruksi | Stok sebelum baris | Stok setelah baris | Keluaran yang ditambahkan |
 | --- | --- | --- | --- |
-| Deklarasi dua nama | Buku | 4 | — |
-| Cetak stok | Buku | 4 | 4 |
-| Assignment tambah satu | Buku | 5 | — |
-| Cetak nama dan stok | Buku | 5 | Buku, 5 |
+| `const productName = "Buku";` | Nama stok belum dipakai | Nama stok belum dipakai |  |
+| `let stock = 4;` | Nama stok belum dipakai | 4 |  |
+| `console.log(stock);` | 4 | 4 | `4` |
+| `stock = stock + 1;` | 4 | 5 |  |
+| `console.log(productName);` | 5 | 5 | `Buku` |
+| `console.log(stock);` | 5 | 5 | `5` |
 
-Berapa kali stok berubah? Apa hasil jika baris cetak pertama dipindahkan setelah assignment? Catat prediksimu sebelum menjalankan contoh dari terminal pada akar repositori.
+Bandingkan jejakmu dengan [contoh acuan](01-contoh-stok.js).
 
-```sh
+~~~sh
 node 03-javascript-dasar/03-variabel/01-contoh-stok.js
-```
+~~~
 
-Bandingkan dengan hasil contoh setelah mencatat prediksi.
+Keluaran acuan adalah `4`, `Buku`, lalu `5`, masing-masing satu baris. Pada berkasmu sendiri, ubah stok awal menjadi `0`. Tulis tiga baris prediksi, jalankan, dan telusuri nilai yang berubah. Pulihkan angka awal. Pindahkan panggilan cetak pertama setelah penugasan, lalu jelaskan mengapa terminal sekarang membaca nilai yang berbeda pada baris pertama.
 
-<details>
-<summary>Lihat output contoh</summary>
+Kamu baru saja memakai empat tahap PRIMM. Kamu memprediksi hasil (*Predict*), menjalankan kode (*Run*), menelusuri perubahan (*Investigate*), dan memodifikasi satu bagian (*Modify*). Tahap *Make* ada pada [praktikum dengan kasus baru](PRAKTIKUM.md).
 
-```text
-4
-Buku
-5
-```
+## 4. Diagnosis nama dan penugasan
 
-</details>
+**Tujuan kecil** · Gunakan jenis error untuk menemukan instruksi yang perlu diperbaiki.
 
-## Praktik terbimbing
+Jalankan `node 03-javascript-dasar/03-variabel/02-debug-stok.js` dan cari baris penugasan yang ditunjuk Node. Node akan melaporkan `TypeError: Assignment to constant variable.`. Nilai awal telah tersedia, tetapi penugasan meminta perubahan yang tidak diizinkan oleh deklarasinya. Pada salinan pribadi, pilih satu perbaikan. Jika stok harus diperbarui beberapa kali, gunakan `let`. Jika program hanya membutuhkan nilai awal dan satu hasil tetap, beri hasil itu nama lain dengan `const`. Jelaskan mengapa pilihanmu cocok sebelum menjalankan salinan.
 
-Ubah nilai awal menjadi `0` dan ulangi tabel jejak. Simpan, jalankan, lalu pulihkan contoh.
+| Gejala | Hal pertama yang diperiksa |
+| --- | --- |
+| `ReferenceError: Stock is not defined` | Bandingkan ejaan nama saat mendeklarasikan dan membaca. `Stock` dan `stock` berbeda. |
+| `ReferenceError: Cannot access 'stock' before initialization` | Cari pembacaan `stock` yang terjadi sebelum deklarasinya dijalankan. |
+| `TypeError: Assignment to constant variable.` | Temukan penugasan setelah deklarasi `const`. Periksa apakah aturan program memang membutuhkan perubahan pada nama itu. |
+| Terminal mengulang keluaran lama | Cocokkan nama tab dengan nama pada perintah dan pastikan berkas disimpan. |
 
-## Latihan mandiri
+## Kapan memilih nilai tetap atau nilai yang diperbarui?
 
-Penjaga gudang mencatat `Pensil`, stok masuk 8, lalu barang keluar 3. Buat `mandiri-saya.js`. Cetak nama, stok awal, dan stok akhir pada tiga baris. Gunakan `const` untuk nama dan `let` untuk stok. Untuk stok awal 3, angka akhir harus 0. Catat nilai sebelum dan sesudah assignment. Data latihan berisi stok awal minimal 3.
+Persediaan yang berubah setelah beberapa transaksi membutuhkan nama yang dapat diperbarui. Ketika satu laporan perlu memperlihatkan jumlah sebelum dan sesudah, dua nama tetap seperti `stokAwal` dan `stokAkhir` dapat menjaga kedua nilai tetap tersedia. Bandingkan informasi yang perlu disimpan sebelum memilih bentuknya. Gunakan nama yang menunjukkan satuan jika konteks mudah tertukar, misalnya `jumlahBuku`.
 
-Jalankan `node 03-javascript-dasar/03-variabel/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
-
-## Debugging
-
-Jalankan `node 03-javascript-dasar/03-variabel/02-debug-stok.js` untuk mengamati gejala awal. Jalankan program dan temukan `TypeError` pada assignment. Jelaskan mengapa nama yang perlu berubah memiliki deklarasi yang keliru. Perbaiki deklarasinya dan periksa nilai terakhir. Periksa juga huruf besar-kecil nama ketika melihat `ReferenceError`.
+`const` membatasi penugasan melalui nama. Pada bab objek kamu akan belajar bahwa aturan ini berbeda dari perubahan isi objek. Pilihan `const` atau `let` menyampaikan maksud program. Aturan seperti “stok tidak boleh negatif” perlu diperiksa terpisah. Untuk tugas kecil ini, keputusan pertama didasarkan pada keterbacaan dan ketepatan logika. Dampak performa perlu bukti pengukuran pada kasus yang relevan.
 
 ## Periksa pemahaman
 
-**Tantangan** · Bandingkan dua assignment berturut-turut dengan menghitung perubahan total sekali. Kapan nilai antara perlu disimpan?
+Tanpa membuka contoh, jawab tiga hal. Apa yang dilakukan JavaScript pada sisi kanan `=`? Mengapa memindahkan `console.log(stock)` mengubah keluaran? Kapan menyimpan nilai lama dan nilai baru sekaligus membantu pembaca?
 
-**Refleksi** · Dalam pencatatan persediaan, nilai apa yang tetap dan apa yang berubah setiap transaksi?
+**Selesai jika** · Kamu dapat menjelaskan jejak, menunjukkan satu diagnosis dan perbaikannya, serta menyelesaikan [praktikum mandiri](PRAKTIKUM.md) pada berkasmu sendiri. Catat bukti di [jurnal](../../30-progres-belajar/JURNAL.md).
 
-**Selesai jika** · Prediksimu punya alasan, latihan memenuhi kriteria dan hasil uji cocok, serta kamu bisa menjelaskan gejala dan sebab bug. Catat bukti di [jurnal](../../30-progres-belajar/JURNAL.md).
-
-**Remedial** · Untuk setiap baris, tandai deklarasi, pembacaan, assignment, atau output. Tulis kembali nilai stok setelah setiap baris. Gunakan [petunjuk bertahap](../../30-progres-belajar/TUTOR.md) jika masih buntu.
+**Remedial** · Gambar dua kolom bernama `productName` dan `stock`. Tandai baris yang memperkenalkan nama, mengganti angka, serta menampilkan output. Periksa jejak sebelum menambah instruksi. Jika buntu, gunakan [bantuan bertingkat](../../30-progres-belajar/TUTOR.md).
 
 <details>
 <summary>Kontrak dan tes latihan sebelumnya</summary>

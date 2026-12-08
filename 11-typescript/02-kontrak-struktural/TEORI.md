@@ -2,6 +2,12 @@
 
 **Prasyarat** · [11.01](../01-tipe-dan-validasi/TEORI.md).
 
+## Model mental — Bentuk yang diizinkan dan bukti untuk mempersempit
+
+Tipe struktural menilai anggota yang diperlukan oleh pemanggil. Argumen bisa memiliki properti tambahan jika kompatibel. Object literal langsung mendapat pemeriksaan ekstra untuk menangkap typo. `room?: string` menyatakan bahwa properti itu boleh tidak ada. Pada pembacaan dalam mode strict, tangani kemungkinan `undefined` atau sediakan default yang eksplisit. `readonly` bekerja melalui tipe yang dipakai, dan datanya tetap object JavaScript. Jika bagian lain memegang alias yang bisa menulis, isi yang dibaca dapat berubah.
+
+Buat tabel untuk `{ title: 'Diskusi' }`, satu object dengan `title` dan `owner`, serta object yang kehilangan `title`. Prediksi diagnostik dan hasil runtime secara terpisah. Untuk union, pilih satu field pembeda dengan nilai literal berbeda. Pada `switch`, uji tiap bentuk dan jadikan kasus sisa bernilai `never` jika semua bentuk wajib ditangani. Tambah varian ketiga dalam salinan dan periksa diagnostic sebelum menulis cabang baru. [TypeScript Handbook · Narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html).
+
 ## Tutorial kecil — Nyatakan yang diperlukan pemanggil
 
 Buat `agenda-saya.mts` pada folder ini. Mulai dengan `interface Meeting { readonly title: string; room?: string }`. `interface` memberi bentuk yang dibutuhkan. `readonly` membatasi penugasan dari tampilan tipe itu. Tanda tanya membuat properti opsional, jadi pembacaan `room` dapat menghasilkan `undefined`.

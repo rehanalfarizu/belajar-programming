@@ -74,6 +74,12 @@ node --test 05-javascript-lanjutan/07-pilih-dan-petakan/uji.test.mjs
 
 Simpan perubahan sebelum menguji lagi. Tes pada starter kosong diharapkan gagal.
 
+## Praktikum — Pertahankan urutan dan duplikat
+
+Siapkan catatan `A:2`, `B:0`, `A:1`, dan `C:3`. Prediksi keputusan predikat masing-masing, array hasil penyaringan, lalu array nama. Hasilnya `['A', 'A', 'C']`. Set akan menghilangkan nama yang sama. Uji semua stok nol dan daftar kosong. Ambil snapshot input sebelum panggilan. Array hasil yang baru masih bisa merujuk object lama ketika kamu menyaring object tanpa mengubah bentuknya.
+
+Untuk variasi, keluarkan label seperti `A · 2` dalam urutan sama dan bandingkan satu loop dengan `filter().map()`. Jelaskan kapan dua tahap lebih mudah dibaca dan kapan hasil ukur menunjukkan perlunya satu lintasan.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/07-pilih-dan-petakan/debug.mjs`. Hasil berisi null di setiap posisi yang seharusnya terpilih. Pada kasus ini `JSON.stringify` mengubah elemen undefined menjadi null. Periksa baris callback map yang memakai badan dalam kurung kurawal. Pastikan setiap callback tersebut memberi nilai yang dibutuhkan.

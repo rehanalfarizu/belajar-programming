@@ -2,6 +2,14 @@
 
 **Prasyarat** · [12.03](../03-kualitas-frontend/TEORI.md), dasar URL serta request Modul 10.
 
+## Model mental — Server Components, HTML awal, dan hidrasi
+
+Lab ini menggunakan App Router. `app/layout.jsx` menetapkan kerangka HTML dan `app/page.jsx` memberi halaman awal. Pada server, framework dapat menjalankan Server Components untuk membaca data, lalu menyiapkan hasil yang bisa dirangkai ke halaman. Pada pemuatan awal, browser menerima HTML dan data yang diperlukan framework. Client Components memberi bagian yang bisa mengelola state dan handler setelah hidrasi. Batas `'use client'` dimulai dari modul yang ditandai serta graf import kliennya. Dorong interaktivitas ke bagian yang membutuhkannya agar data server dan modul berat tidak ikut masuk tanpa alasan.
+
+Buat tabel sebelum menjalankan. Untuk rute `/` cek heading. Untuk rute detail sah cek nama kegiatan. Untuk ID absen cek 404. Untuk `GET /api/agenda` cek status, tipe media dan daftar. Untuk tombol cek keluaran HTML awal lalu perilaku keyboard dan perubahan setelah interaksi. Buat satu kontrol yang hanya membaca HTML agar dapat membedakan bukti render server dari bukti browser.
+
+Pada deploy, jalankan build dan serve hasil production dengan runtime yang sesuai. Putuskan cache per sumber. Data jadwal publik dapat menerima kebijakan freshness berbeda dari data operator. Akses data privat diperiksa di server pada tiap jalur yang relevan. Jangan memasukkan token ke props klien atau environment publik. Gunakan satu fixture nyata untuk membandingkan kebutuhan HTML awal, latensi, konfigurasi server dan pemeliharaan terhadap Vite SPA. [Next.js · Server and Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components).
+
 ## Tutorial kecil — Tempatkan halaman pada rute
 
 Pada Vite, router mencocokkan URL ke komponen klien. App Router menentukan rute dari berkas dan dapat menyiapkan HTML dari komponen server. Biayanya build server, aturan cache, dan batas peran server–klien. Dari akar jalankan:

@@ -14,6 +14,12 @@ Operator menentukan cara bagian ekspresi dikelompokkan. Pada `2 + 3 * 4`, perkal
 
 Seperti memeriksa tiket, status aktif dan jumlah tiket yang cukup adalah dua syarat terpisah. Simpan tiap kondisi dalam nama yang jelas jika gabungannya sulit dibaca. Untuk latihan harga, gunakan rupiah dalam satuan bulat. Representasi number dapat membulatkan sebagian pecahan biner.
 
+## Uraikan aritmetika dan keputusan
+
+Satu ekspresi dapat memuat dua keputusan bisnis. Hitung total dahulu, kemudian periksa syarat promo. Kurung menegaskan apakah kemasan dikenakan pada tiap paket atau sekali per pesanan. Untuk dua produk seharga 3000 dan kemasan 500, biaya per paket memberi total 7000. Biaya kemasan sekali saja memberi total 6500. Kedua ekspresi sah, tetapi mewakili aturan berbeda.
+
+Pisahkan syarat promo menjadi batas total dan status anggota. Ketika total tepat 7000, perbedaan `>=` dan `>` menentukan apakah syarat pertama terpenuhi. Boolean `false` pada anggota tetap membuat hasil akhir `false` ketika memakai `&&`. Jejak dua keputusan membantu menguji batas angka dan status secara terpisah.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/05-operator` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/05-operator/percobaan-saya.js`.
@@ -58,6 +64,16 @@ Coba hilangkan tanda kurung dari perkalian pada salinanmu. Hitung ulang sebelum 
 Toko menjual dua paket berisi barang 3.000 dan kemasan 500. Buat `mandiri-saya.js`. Tampilkan total dan status promo. Batas promo 7.000 dan pelanggan perlu menjadi anggota. Uji anggota `true` dan `false`, lalu uji ketika paket tinggal satu. Periksa baik batas angka maupun syarat keanggotaan. Jelaskan peran kurung pada perhitungan.
 
 Jalankan `node 03-javascript-dasar/05-operator/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Pada data acuan, pakai dua paket dengan biaya kemasan per paket dan status anggota `true`. Cetak `7000`, lalu `true` pada baris terpisah. Tetap jalankan percobaan anggota `false` dan satu paket secara manual.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.05
+~~~
 
 ## Debugging
 

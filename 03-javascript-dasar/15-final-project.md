@@ -2,11 +2,15 @@
 
 Panitia ingin memeriksa biaya pesanan yang dicatat sebelum acara. Buat alat kecil yang dapat dijalankan oleh rekan panitia dari terminal dan dapat diuji dengan pesanan baru.
 
+**Prasyarat** · [Fungsi](09-fungsi/TEORI.md), [array](10-array/TEORI.md), [object](11-object/TEORI.md), [pilihan kode](13-pilihan-switch/TEORI.md), dan [pemeriksaan otomatis sederhana](14-pemeriksaan-perilaku.md).
+
 ## Kebutuhan
 
 Kerjakan di folder baru `03-javascript-dasar/rekap-saya`. Mulai dari berkas kosong `rekap.js` dan `CARA-PAKAI.md`. Gunakan Node.js, nilai JavaScript, fungsi, array, object, kondisi, dan perulangan. Data dimasukkan melalui kode sumber. Simpan detail setiap item berupa nama, harga satuan, dan jumlah. Harga dan jumlah adalah bilangan bulat nonnegatif. Ongkir ditentukan oleh kode `ambil` (0 rupiah) dan `antar` (5.000 rupiah). Kode lain menghasilkan satu baris `Cara penerimaan tidak dikenal.` dan menghentikan laporan.
 
 Untuk pesanan sah, tampilkan `Unit`, `Subtotal`, serta `Total` pada tiga baris dalam format `Unit: 3` tanpa pemisah ribuan. Hitung biaya dari data dan pertahankan data pesanan. Sebuah daftar kosong mempunyai ongkir nol. Buat satu fungsi yang mengembalikan hasil agar pengujian perhitungan dapat dilakukan di luar kode yang mencetak. Batas input biaya item dan kuantitas masing-masing 1 juta, dengan paling banyak 100 item.
+
+**Kebutuhan kualitas** · Operator harus bisa menjalankan ulang proyek dan memeriksa kasus baru melalui catatan yang sama. Pisahkan penghitungan dari pencetakan supaya pengujian aturan tidak bergantung pada posisi setiap baris terminal. Simpan masukan sebagai data fiktif dan jalankan dengan alat yang diperkenalkan pada modul ini.
 
 | Kasus | Data | Unit | Subtotal | Total |
 | --- | --- | --- | --- | --- |
@@ -15,6 +19,9 @@ Untuk pesanan sah, tampilkan `Unit`, `Subtotal`, serta `Total` pada tiga baris d
 | Kosong | Daftar kosong, `antar` | 0 | 0 | 0 |
 | Nol pada item | Satu catatan kartu dengan jumlah 0, `ambil` | 0 | 0 | 0 |
 | Kode salah | Data item yang sama dengan kasus pertama, `ANTAR` | Laporkan satu pesan kesalahan | | |
+| Prioritas penolakan | Daftar kosong, `ANTAR` | Laporkan satu pesan kesalahan | | |
+
+Pertahankan data item. Pada unit berjumlah nol, subtotal item adalah nol. Untuk daftar kosong, tetapkan ongkir nol setelah pemeriksaan kode. Pada daftar berisi item dan kode sah, gunakan tarif sesuai kode. Tulis hasil tafsiranmu sebelum membangun program dan jelaskan satu ketentuan yang akan kamu klarifikasi jika spesifikasi bisnis berubah.
 
 ## Tahapan dan pengujian
 

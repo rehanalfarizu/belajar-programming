@@ -4,19 +4,25 @@
 
 **Prasyarat** · Kamu bisa membuat `.js`, menyimpan, dan menjalankannya setelah [Modul 01](../../01-orientasi/05-final-project.md).
 
-## Tutorial kecil — Jalankan berkas dari dua folder
+## Mengapa perintah yang sama dapat mencari berkas berbeda?
 
 Masalahnya adalah menemukan berkas saat posisi terminal berubah. *File system* menyimpan berkas dan folder dalam suatu hierarki. *Path* atau alamat absolut dimulai dari `/` pada macOS. Path relatif dimulai dari folder kerja shell. `/` di tengah path memisahkan komponen. `.` berarti folder saat ini dan `..` berarti satu tingkat ke induk.
 
+Ketika kamu memasukkan `node path-ke-berkas.js`, shell memisahkan nama program dari argumennya. Setelah dimulai, Node memakai folder kerja proses sebagai titik awal jika alamat berkas relatif. Mengklik tab editor mengubah berkas yang sedang kamu lihat. Folder kerja terminal berubah saat shell menjalankan `cd` atau saat kamu membuka terminal dengan lokasi awal berbeda. Periksa titik awal melalui `pwd` sebelum menebak nama file.
+
+## 1. Gunakan alamat dari akar akademi
+
 1. Ketik `pwd` dan pastikan hasilnya berakhir dengan `belajar-programming`. Catat alamat absolut yang ditampilkan. Gunakan `ls` untuk melihat nama berkas dan folder setingkat dengan `00-MULAI-DI-SINI.md`.
-2. Di Explorer, buat `cek-path-saya.js` di `02-komputer-dan-terminal/01-file-dan-terminal`. Tulis satu `console.log` dengan teks `Jalur ditemukan.` dan simpan. Baris itu memberi kita satu tanda bahwa Node menemukan sumber dan menjalankannya.
+2. Di Explorer, buat `cek-path-saya.js` di `02-komputer-dan-terminal/01-file-dan-terminal` jika belum ada. Jika sudah ada pekerjaanmu, baca dahulu dan gunakan berkas itu atau buat salinan dengan nama berbeda. Tulis satu `console.log` dengan teks `Jalur ditemukan.` pada berkas baru dan simpan. Jika memakai nama lain, sesuaikan perintah. Baris itu memberi tanda bahwa Node menemukan sumber dan menjalankannya.
 3. Dari akar akademi, telusuri nama folder di Explorer. Prediksi hasil perintah, lalu jalankan.
 
 ```sh
 node 02-komputer-dan-terminal/01-file-dan-terminal/cek-path-saya.js
 ```
 
-4. Ketik `cd 02-komputer-dan-terminal`. `cd` mengubah folder kerja shell. Cek `pwd` dan coba ulangi perintah lama. Catat bagian alamat yang kini dicari dari tempat yang salah. Kurangi satu komponen awal dan uji dengan perintah berikut.
+## 2. Gunakan alamat dari dalam modul
+
+Ketik `cd 02-komputer-dan-terminal`. `cd` mengubah folder kerja shell. Cek `pwd` dan coba ulangi perintah lama. Sebelum menjalankan, tulis alamat yang kamu perkirakan akan dicari Node. Folder modul sudah menjadi titik awal. Mengulang namanya di bagian awal argumen membuat Node mencari folder dengan nama yang sama satu tingkat lebih dalam. Gunakan alamat relatif yang sesuai dengan titik awal baru.
 
 ```sh
 node 01-file-dan-terminal/cek-path-saya.js
@@ -27,11 +33,13 @@ node 01-file-dan-terminal/cek-path-saya.js
 | Akar akademi | Modul → sesi → berkas | `Jalur ditemukan.` |
 | Folder modul | Sesi → berkas | `Jalur ditemukan.` |
 
-5. Kembali dengan `cd ..`. Prediksi hasil `cd .`, lalu periksa `pwd`. Bandingkan output programmu dengan [contoh](01-contoh-path.js) melalui `node 02-komputer-dan-terminal/01-file-dan-terminal/01-contoh-path.js` dari akar. Versi acuan menampilkan teks yang sama.
+Kembali dengan `cd ..`. Prediksi hasil `cd .`, lalu periksa `pwd`. Bandingkan output programmu dengan [contoh](01-contoh-path.js) melalui `node 02-komputer-dan-terminal/01-file-dan-terminal/01-contoh-path.js` dari akar. Versi acuan menampilkan teks yang sama.
 
-## Praktik terbimbing dan mandiri
+## 3. Pertahankan nama berspasi sebagai satu argumen
 
-Buat folder `ruang uji` di bawah `01-file-dan-terminal` melalui Explorer. Buat `cek.js` di dalamnya dengan satu baris output pilihanmu. Uji dari folder sesi dengan `node "ruang uji/cek.js"`. Kutip meminta shell meneruskan alamat berspasi itu sebagai satu bagian. Prediksi gejala ketika kutip hilang dan buktikan perbaikannya dengan membandingkan keluaran.
+Buat folder `ruang uji` di bawah `01-file-dan-terminal` melalui Explorer jika belum tersedia. Ketik satu baris output pada `cek.js` di dalam folder uji atau gunakan salinan milikmu. Jalankan dari folder sesi dengan `node "ruang uji/cek.js"`. Kutip meminta shell meneruskan alamat berspasi itu sebagai satu argumen. Tanpa kutip, shell memisahkan `ruang` dan `uji/cek.js`. Prediksi bagian pertama yang akan dicari Node, lalu buktikan perbaikan dengan membandingkan keluaran.
+
+## Praktik mandiri
 
 Untuk kerja mandiri, buat `label-simpan-saya.js` di folder sesi. Target output `Berkas cadangan ditemukan.` persis satu kali. Tentukan path relatif dari akar dan folder sesi tanpa menyalin perintah di atas. Dari folder sesi, cek juga apakah `./label-simpan-saya.js` dan `label-simpan-saya.js` bekerja saat diberikan kepada Node. Di [jurnal](../../30-progres-belajar/JURNAL.md) catat folder kerja, perintah nyata, dan hasil untuk masing-masing. Jika buntu, gambar rute yang dilalui dari folder kerja ke berkas tujuan.
 

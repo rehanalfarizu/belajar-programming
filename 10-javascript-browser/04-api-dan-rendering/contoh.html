@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Baca agenda</title>
+  </head>
+  <body>
+    <main>
+      <h1>Baca agenda</h1>
+      <button type="button" id="load">Muat agenda</button>
+      <p id="status" role="status">Belum dimuat.</p>
+      <ul id="agenda" aria-label="Kegiatan"></ul>
+    </main>
+    <script>
+      const button = document.querySelector('#load');
+      const status = document.querySelector('#status');
+      const list = document.querySelector('#agenda');
+
+      button.addEventListener('click', async () => {
+        button.disabled = true;
+        list.replaceChildren();
+        status.textContent = 'Memuat.';
+        try {
+          const response = await fetch('./data.json');
+          if (!response.ok) throw new Error('Status HTTP gagal.');
+
+          const { items } = await response.json();
+          if (!Array.isArray(items) || !items.every(item => typeof item === 'string')) {
+            throw new Error('Bentuk agenda keliru.');
+          }
+
+          const rows = document.createDocumentFragment();
+          for (const item of items) {
+            const row = document.createElement('li');
+            row.textContent = item;
+            rows.append(row);
+          }
+          list.append(rows);
+          status.textContent = items.length === 0 ? 'Tidak ada agenda.' : items.length + ' kegiatan.';
+        } catch {
+          status.textContent = 'Jadwal gagal dimuat.';
+        } finally {
+          button.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>

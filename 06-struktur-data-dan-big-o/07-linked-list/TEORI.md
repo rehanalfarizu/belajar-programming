@@ -35,6 +35,12 @@ Buat tiga node `{ value, next }` mulai dari ekor dengan `next: null`. Kaitkan du
 
 Uji kepala kosong. Buat satu kaitan yang melewati node kedua dan jelaskan keluaran yang hilang. Untuk mencapai indeks 2 dibutuhkan dua langkah referensi. Penyisipan setelah node yang sudah dipegang memerlukan penggantian beberapa referensi.
 
+## Eksperimen — Uji batas rantai dan keputusan struktur
+
+Gambar rantai dengan 4 lalu 8 node. Buat pencarian yang menghitung setiap `next` yang dilalui. Pada kedua ukuran, cari node pertama, terakhir, serta nilai absen. Ketika nilai pertama cocok, tidak ada penelusuran `next`. Pada kasus absen, pembacaan terakhir mencapai `null`. Tunjukkan data dan kondisi berhenti di jejak. Bandingkan dengan kebutuhan baca dari indeks berulang. Array menawarkan akses indeks langsung, sedangkan linked list membutuhkan perjalanan dari node yang dikenal.
+
+Pada salinan, tautkan dua node sehingga membentuk siklus, lalu batasi pelacakan ke lima langkah dan catat gejalanya. Kontrak contoh adalah rantai tanpa siklus. Jika sumber tak tepercaya dapat membawanya, rancang deteksi dengan referensi yang sudah dikunjungi dan uji pada input valid serta siklus sintetis.
+
 ## Latihan mandiri
 
 Lengkapi `firstAtLeast(head, minimum)`. Input adalah kepala linked list satu arah tanpa siklus, paling banyak 50 node dengan `value` bilangan bulat dan `next` node atau `null`, dan ambang integer. Kembalikan **nilai** pada node pertama yang mencapai ambang. Gunakan `null` bila tidak ada. Pertahankan seluruh node dan berhenti memeriksa setelah menemukan hasil.

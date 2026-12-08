@@ -4,6 +4,12 @@
 
 Issue menjelaskan kebutuhan atau masalah, langkah reproduksi, dan kriteria penerimaan. Pull request mengusulkan penggabungan dari branch sumber ke branch tujuan. Reviewer membaca perubahan, bukti uji, dan dampaknya. Tag menamai revisi Git, sedangkan release GitHub bisa menambahkan catatan dan aset pada tag.
 
+## Model mental — Arah usulan dan bukti perubahan
+
+Issue menjawab masalah pengguna dan kondisi selesai. PR menghubungkan perubahan yang dapat dibaca dengan issue serta bukti uji. Tentukan base sebagai tujuan dan compare sebagai cabang usulan. Bila base salah, daftar perubahan bisa memakai basis yang berbeda dan review dapat menilai bagian yang keliru. Catat keduanya sebelum melihat diff.
+
+Merge commit mempertahankan jejak dua cabang. Squash menyatukan perubahan menjadi satu commit baru di cabang tujuan. Rebase memutar ulang commit pada basis baru dan menghasilkan ID commit baru. Pada lab, gambar contoh tiga commit pendek sebelum memilih. Hubungkan alasan pemilihan dengan kebutuhan review, bisect, dan pemulihan. Untuk membalik commit biasa yang telah disepakati bersama, buat commit pembalik dengan `git revert` dan verifikasi isi serta riwayat. [Git revert](https://git-scm.com/docs/git-revert).
+
 ## Tutorial kecil — Tulis perubahan yang bisa ditinjau
 
 1. Tulis issue lokal `ISSUE-SAYA.md` di luar repo percobaan. Pengguna belum tahu cara memeriksa hasil setelah mengikuti satu langkah. Tetapkan satu kriteria yang bisa diuji, misalnya panduan menyebut perintah dan hasil yang diharapkan.

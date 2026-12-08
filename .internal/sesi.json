@@ -49,6 +49,7 @@
     "example": "02-komputer-dan-terminal/02-proses-dan-memori/contoh.mjs",
     "exercise": "02-komputer-dan-terminal/02-proses-dan-memori/latihan.txt",
     "test": "02-komputer-dan-terminal/02-proses-dan-memori/uji.test.mjs",
+    "extraFiles": ["02-komputer-dan-terminal/02-proses-dan-memori/uji-observasi.test.mjs"],
     "debug": "02-komputer-dan-terminal/02-proses-dan-memori/debug.mjs",
     "syntaxError": false,
     "prerequisites": [
@@ -143,6 +144,10 @@
     "example": "03-javascript-dasar/03-variabel/01-contoh-stok.js",
     "exercise": "03-javascript-dasar/03-variabel/latihan.mjs",
     "test": "03-javascript-dasar/03-variabel/uji.test.mjs",
+    "extraFiles": [
+      "03-javascript-dasar/03-variabel/PRAKTIKUM.md",
+      "03-javascript-dasar/03-variabel/uji-mandiri.test.mjs"
+    ],
     "debug": "03-javascript-dasar/03-variabel/02-debug-stok.js",
     "syntaxError": false,
     "prerequisites": [

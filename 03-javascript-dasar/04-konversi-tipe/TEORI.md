@@ -12,6 +12,19 @@ Data formulir sering diterima sebagai teks. Konversi tipe menafsirkan nilai dala
 
 Pikirkan label harga yang disalin dari struk. Bentuknya terlihat seperti angka, tetapi program perlu memastikan bahwa nilai dapat dihitung. Lakukan konversi di batas tempat input diterima agar angka dan teks tidak tertukar di tengah proses.
 
+## Tentukan kontrak sebelum mengubah tipe
+
+Kolom jumlah dari formulir memiliki dua tugas. Pertama, aplikasi menentukan apakah pengguna sudah memberi isian. Kedua, aplikasi menentukan apakah nilai itu dapat dihitung sesuai aturan. JavaScript dapat memberi number ketika isian masih tidak memenuhi kontrak. Misalnya `Number("")` dan `Number("0")` sama-sama menghasilkan nol. Jika nol sah dan kolom kosong tidak sah, pemeriksaan ada isi perlu terjadi sebelum hasil konversinya dipakai.
+
+| Masukan | Hasil `Number(...)` | Keputusan pada kolom jumlah wajib dan bulat |
+| --- | --- | --- |
+| `"07"` | `7` | Ada angka dan nilai bulat. |
+| `"0"` | `0` | Sah bila nol diizinkan. |
+| `""` | `0` | Kosong menurut aturan form. |
+| `"7 unit"` | `NaN` | Masukan tidak dapat dipakai sebagai angka. |
+
+Konversikan di batas penerimaan input. Simpan teks awal bila diperlukan untuk menjelaskan kesalahan, dan gunakan nilai hasil konversi dalam hitungan. Ketika menerima pecahan, angka luar batas, atau input umum pada modul lanjutan, tambahkan aturan sesuai kebutuhan.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/04-konversi-tipe` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/04-konversi-tipe/percobaan-saya.js`.
@@ -56,6 +69,16 @@ Coba `"04"`, teks `"beras"`, dan string kosong satu per satu. Catat hasil, lalu 
 Sebuah formulir memberi teks `"18"`, dan petugas menambah 2. Buat `mandiri-saya.js`. Cetak `20`, `number`, dan `true` pada tiga baris, dengan baris terakhir membuktikan hasil konversi `"kopi"` adalah `NaN`. Uji lagi untuk `"0"` dan untuk `""`. Catat apakah konversi angka sendiri cukup untuk menolak isian kosong.
 
 Jalankan `node 03-javascript-dasar/04-konversi-tipe/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Pulihkan data formulir awal sebelum menjalankan tes. Keluaran yang diperiksa adalah `20`, `number`, dan `true`. Bandingkan secara manual hasil masukan `"0"` serta `""` dan sebutkan aturan yang membedakannya.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.04
+~~~
 
 ## Debugging
 

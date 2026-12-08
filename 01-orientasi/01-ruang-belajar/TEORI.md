@@ -26,9 +26,21 @@ Masalahnya sederhana. Sebelum menjalankan program, kita perlu tahu lokasi pencar
 
 Prediksi apa yang akan berubah jika perintah versi dijalankan di folder lain pada terminal yang sama. Bandingkan dua perintah itu. Uji juga `node -v`, bentuk pendek opsi yang sama, lalu cocokkan hasilnya dengan `node --version`.
 
+### Temukan penyebab sebelum mengubah pengaturan
+
+Folder kerja adalah lokasi awal yang dipakai terminal untuk membaca alamat relatif. Tab editor dapat membuka berkas dari subfolder walaupun terminal masih berada di akar akademi. Saat `pwd` menampilkan alamat akar, perintah `node 01-orientasi/02-contoh-sapaan.js` akan mencari berkas berdasarkan alamat itu. Jika kamu mengganti folder kerja, Node yang dijalankan biasanya tetap sama, sementara alamat menuju berkas harus dihitung dari lokasi baru.
+
+| Yang terlihat | Bukti berikutnya |
+| --- | --- |
+| Explorer sudah membuka akademi dan `pwd` berakhir dengan `belajar-programming`. | Catat alamat itu sebagai titik awal untuk perintah relatif berikutnya. |
+| Explorer tepat, tetapi `pwd` berakhir dengan nama folder lain. | Buka terminal baru dari workspace dan ulangi `pwd`. Cocokkan sebelum menjalankan contoh. |
+| Shell menampilkan `command not found: node`. | Jalankan `command -v node` untuk melihat apakah shell bisa menemukan program. Cocokkan hasil dengan terminal macOS, lalu catat kedua keadaan pada jurnal. |
+
+`command -v node` menanyakan cara shell menemukan nama `node`. Pada instalasi biasa, hasilnya adalah alamat program yang ditemukan dalam daftar lokasi pencarian shell. `node --version` memulai program itu dan meminta versinya. Keduanya menjawab pertanyaan yang berbeda tentang hasil sebelum menjalankan JavaScript.
+
 ## Praktik terbimbing
 
-Buat berkas percobaan di Explorer. Klik kanan folder `01-ruang-belajar`, pilih **New File**, beri nama `catatan-orientasi-saya.txt`, lalu tekan Enter. Ketik satu kalimat yang kamu pilih dan tekan **⌘S** untuk menyimpan. Tutup tab, buka berkas yang sama, dan cocokkan isinya. `.txt` menandai teks biasa. Gunakan Activity Monitor di macOS untuk menemukan VS Code pada tab CPU atau Memory. Catat indikator yang kamu lihat, misalnya kolom memori.
+Buat berkas percobaan di Explorer. Klik kanan folder `01-ruang-belajar`, pilih **New File**, beri nama `catatan-orientasi-saya.txt`, lalu tekan Enter. Jika sudah berisi pekerjaanmu, pilih nama baru. Ketik satu kalimat yang kamu pilih dan tekan **⌘S** untuk menyimpan. Sebelum menutup tab, perkirakan isi yang akan terlihat saat dibuka kembali. Tutup tab, buka berkas yang sama, lalu cocokkan isi dan namanya. `.txt` menandai teks biasa. Gunakan Activity Monitor di macOS untuk menemukan VS Code pada tab CPU atau Memory. Catat indikator yang kamu lihat, misalnya kolom memori.
 
 ## Praktik mandiri
 

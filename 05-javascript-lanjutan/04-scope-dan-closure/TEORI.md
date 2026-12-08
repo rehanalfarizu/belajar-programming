@@ -100,6 +100,12 @@ node --test 05-javascript-lanjutan/04-scope-dan-closure/uji.test.mjs
 
 Simpan perubahan sebelum menguji lagi. Tes pada starter kosong diharapkan gagal.
 
+## Praktikum — Dua instance dan dua cara berbagi state
+
+Bentuk `A = makeCounter(0)` dan `B = makeCounter(0)`. Prediksi `A(), A(), B(), A()`, lalu catat state A dan B sebelum serta sesudah setiap pemanggilan. Harapannya 1, 2, 1, dan 3. Closure membawa pengikatan milik panggilan factory. Jika B menghasilkan 3, periksa apakah pembaruan terjadi pada variabel luar.
+
+Pada salinan, buat `const C = A` setelah empat langkah di atas. Bandingkan `C()` dan `A()`. Kedua nama merujuk fungsi yang sama, sehingga hasil berikutnya 4 dan 5. Dalam latihan mandiri baru, buat factory untuk melacak giliran tersisa pada dua loket. Tentukan perilaku saat nol dan buktikan satu loket tidak mengurangi giliran milik loket lain.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/04-scope-dan-closure/debug.mjs`. Hasil awal menunjukkan fungsi kedua ikut memakai hitungan fungsi pertama. Cari posisi deklarasi state. Pindahkan state ke scope yang cocok dan buktikan hasil panggilan `1, 1, 2`. Jika muncul ReferenceError, periksa kapan pengikatan diinisialisasi dan blok mana yang memilikinya.

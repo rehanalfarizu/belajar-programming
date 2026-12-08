@@ -66,6 +66,12 @@ Lengkapi `formatStock(rawUnit, amount)` untuk tampilan satu kuantitas. Inputnya 
 node --test 05-javascript-lanjutan/13-teks-dan-angka/uji.test.mjs
 ```
 
+## Praktikum — Pisahkan nilai hitung dari tampilan
+
+Prediksi hasil untuk `' KG '` dan angka 2.5. Hasilnya `'2.50 kg'`. Uji nol, satuan yang sudah huruf kecil, dan satu angka dengan dua desimal. Telusuri perubahan tipe ketika angka menjadi teks. Pertahankan angka untuk kalkulasi berikutnya supaya operasi penjumlahan dan pengurutan tetap numerik.
+
+Pada variasi mandiri, buat keluaran dengan koma desimal. Tentukan locale dalam kontrak dan tulis perbedaan nilai input serta format keluaran. Jika satuan dapat memuat karakter di luar ASCII, buat kebijakan casing sebelum memperluas kontrak.
+
 ## Debugging dan evaluasi
 
 Jalankan `node 05-javascript-lanjutan/13-teks-dan-angka/debug.mjs`. Seharusnya dua nilai 1.25 menghasilkan satu tampilan `2.50`, tetapi program mencetak `1.251.25`. Telusuri nilai dan tipe sebelum tanda `+`. Geser format tampilan ke titik yang sesuai, lalu ulangi dengan nol dan angka bulat.

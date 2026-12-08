@@ -2,6 +2,12 @@
 
 **Prasyarat** · [Final Project Backend](../../13-backend-engineering/07-final-project.md) dan satu database PostgreSQL latihan kosong. Atur `PGHOST`, `PGPORT`, `PGUSER`, dan `PGDATABASE` untuk target lab. Periksa target dengan `psql -X -c 'SELECT current_database(), current_user;'` sebelum menulis skema.
 
+## Model mental — Bahasa SQL, server, dan bentuk data
+
+SQL menyatakan perubahan atau hasil yang diinginkan. PostgreSQL adalah server yang menyimpan data, mengurai statement, memilih rencana untuk query, dan menjalankannya. `psql` adalah klien terminal yang mengirim statement serta menampilkan hasil. Bedakan error tidak bisa menyambung dari error statement setelah tersambung. Gunakan satu database latihan, lalu baca skema dan peran pengguna aktif sebelum mengubah data.
+
+Kolom punya tipe. Baris mewakili satu kasus nyata. Primary key memilih identitas unik, foreign key menjaga referensi, dan constraint membatasi nilai yang sah. SQL bisa mengevaluasi kondisi menjadi true, false, atau unknown karena `NULL`. Untuk mencari nilai absen, pakai `IS NULL` dan bandingkan dengan `= NULL` pada percobaan baca. Jika kolom wajib diisi, gunakan `NOT NULL` selain batas numerik yang dibutuhkan. Gambar contoh ruang nol yang sah serta nilai kapasitas hilang yang ditolak.
+
 ## Tutorial kecil — Ubah daftar menjadi tabel berkunci
 
 Operator perlu mencatat ruang dan kapasitas. Tabel menyimpan baris dengan kolom bertipe. `PRIMARY KEY` mengidentifikasi baris. `UNIQUE` menolak pengulangan nama, `NOT NULL` mewajibkan data, dan `CHECK (capacity >= 0)` menjaga angka. Kunci asing pada pemesanan merujuk ke ruang yang ada. Baca [skema](skema.sql) dan buat prediksi sebelum menjalankan.

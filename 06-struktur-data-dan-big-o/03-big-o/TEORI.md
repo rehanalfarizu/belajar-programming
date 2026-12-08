@@ -58,6 +58,28 @@ Bandingkan dengan hasil contoh setelah mencatat prediksi.
 
 </details>
 
+## Tutorial kecil — Hitung biaya satu rangkaian operasi
+
+Pada model array dinamis, kapasitas awal 1 dan berlipat dua ketika penuh. Penambahan biasa membayar satu operasi tulis. Penambahan saat penuh membayar penyalinan semua entri lama ditambah satu operasi tulis. Untuk lima penambahan, tulis hasil prediksimu. Simpan simulasi sebagai `amortisasi-saya.mjs` di folder sesi.
+
+```js
+let capacity = 1;
+let total = 0;
+for (let length = 0; length < 5; length += 1) {
+  let operations = 1;
+  if (length === capacity) {
+    operations += length;
+    capacity *= 2;
+  }
+  total += operations;
+  console.log(length + 1, operations, total);
+}
+```
+
+Jalankan `node 06-struktur-data-dan-big-o/03-big-o/amortisasi-saya.mjs`. Tiga kolom menunjukkan nomor penambahan, biaya langkah itu, dan biaya kumulatif. Urutan biaya per langkah adalah 1, 2, 3, 1, 5. Totalnya 12. Penambahan kelima berbiaya 5 sementara rata-rata biaya sepanjang rangkaian ini 12 ÷ 5. Untuk `n` penambahan, salinan terjadi pada ukuran 1, 2, 4, 8, dan seterusnya yang jumlahnya kurang dari `2n`. Dengan `n` penulisan, total kurang dari `3n`. Maka biaya amortisasi per penambahan berada di `Θ(1)` meskipun satu langkah tertentu berbiaya linear terhadap panjang saat penyalinan.
+
+Ubah batas putaran menjadi 16 dan 17 dan bandingkan biaya langkah terakhir serta total. Lalu ubah pertumbuhan kapasitas menjadi bertambah satu slot setiap penuh. Prediksi urutan biaya untuk lima penambahan dan jelaskan mengapa jumlahnya menjadi kuadrat ketika input membesar. Model memisahkan hitungan operasi dari waktu mesin. Uji kinerja implementasi nyata dengan dataset dan baseline jika keputusan produk bergantung padanya.
+
 ## Praktik terbimbing
 
 Jalankan [benchmark](ukur.mjs) dengan `node 06-struktur-data-dan-big-o/03-big-o/ukur.mjs`. Catat ukuran, jumlah pemeriksaan, median waktu per pencarian, dan sampel heap. Ulangi. Jalankan dengan `node --cpu-prof 06-struktur-data-dan-big-o/03-big-o/ukur.mjs` lalu buka profil `.cpuprofile` di VS Code. Cari nama fungsi yang sering muncul pada sampel CPU. Heap adalah wilayah penyimpanan nilai dinamis. Sampel heap mencakup dataset dan runtime. Untuk menaksir memori tambahan algoritma, hitung penyimpanan tambahan yang dibutuhkan oleh algoritma saat ukuran input berubah.

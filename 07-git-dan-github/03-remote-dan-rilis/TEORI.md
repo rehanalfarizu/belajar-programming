@@ -4,6 +4,12 @@
 
 Remote adalah nama lokal untuk alamat repositori lain. Push memperbarui ref remote. Fetch memperoleh objek dan ref tanpa langsung menyatukan perubahan ke cabang aktif. Cabang seperti `origin/main` mencatat posisi remote terakhir yang ditemukan. Tag memberi nama versi tertentu dan biasanya dibiarkan menunjuk commit yang sama.
 
+## Model mental — Upstream, nama remote, dan revisi rilis
+
+`main` adalah cabang lokal. `origin/main` adalah referensi lokal terhadap posisi remote terakhir yang diketahui. Cabang dapat mempunyai upstream sehingga status bisa menampilkan ahead dan behind setelah fetch. Angka itu menjelaskan jumlah commit yang dapat dijangkau hanya dari salah satu sisi. Pesan push ditolak karena non-fast-forward berarti ref remote telah maju ke riwayat yang belum menjadi leluhur dari revisi yang kamu kirim.
+
+Prediksi keadaan pada tiga titik. Sebelum fetch, referensi lokal remote dapat tertinggal. Setelah fetch, `origin/main` bergerak sementara `HEAD` tetap. Setelah integrasi fast-forward, keduanya bertemu. Catat `git status -sb`, `git log --oneline HEAD..origin/main`, dan arah perubahan. Catat pula bahwa tag anotasi memiliki metadata rilis dan menunjuk revisi yang dipilih. Buktikan tag di clone pembaca.
+
 ## Tutorial kecil — Bandingkan sebelum dan sesudah fetch
 
 Buat repositori pusat bare dalam folder baru berisi jalur `pusat.git`. Bare menyimpan objek dan riwayat tanpa working tree. Siapkan lab dengan satu commit berisi `Versi awal` di `catatan.txt`, lalu jalankan:

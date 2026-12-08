@@ -12,6 +12,14 @@ Spesifikasi menjelaskan perilaku untuk input yang didukung. Pseudocode membantu 
 
 Bayangkan memeriksa setumpuk struk satu demi satu. Seusai struk ketiga, subtotalmu hanya mencerminkan tiga struk yang telah dilihat. Kasus tepi adalah input pada batas perilaku, seperti daftar kosong, tidak ada transaksi yang cocok, atau transaksi cocok dengan nilai nol. Buat prediksi bagi tiap kasus, pikirkan perbedaan penyebab dan gejala, lalu uji.
 
+## Model mental — Kecocokan, jumlah catatan, dan total
+
+Predikat adalah tes benar atau salah terhadap satu catatan. Dalam kasus iuran, “kategori sama” memilih catatan. Akumulator total menyimpan rupiah yang sudah terpilih. Jika perlu mengetahui berapa catatan yang cocok, buat akumulator kedua. Total 0 bisa berasal dari satu kecocokan bernilai nol atau dari ketiadaan kecocokan. Makna ini menentukan apakah keluaran harus memuat satu angka atau dua.
+
+Jejaki data buku 2000, alat 500, lalu buku 0. Mulai dengan total 0 dan hitungan 0. Catatan pertama mengubah keduanya menjadi 2000 dan 1. Catatan kedua melewati pembaruan. Catatan terakhir mengubah hitungan ke 2, sementara total tetap 2000. Setiap putaran hanya mengubah akumulator ketika predikat benar. Periksa juga daftar kosong. Nilai awal 0 adalah hasil yang sah karena tidak ada harga yang ditambahkan.
+
+Gunakan pencocokan persis selama kontrak membedakan huruf besar. Jika pengelola ingin menyatukan kelas huruf, ubah kontrak dan tes terlebih dahulu. Normalisasi dapat menggabungkan label yang semula berbeda. Untuk satu penelusuran, loop langsung mudah diaudit. Indeks per kategori masuk akal ketika pencarian berulang dan biaya merawat indeks bisa dijelaskan.
+
 ## Tutorial kecil — Dari logika ke program
 
 Buat `percobaan-saya.js` di `04-logika-dan-problem-solving/02-algoritma-keranjang`. Simpan perubahan dan jalankan `node 04-logika-dan-problem-solving/02-algoritma-keranjang/percobaan-saya.js` dari akar akademi setiap kali memeriksa hasil.
@@ -55,6 +63,8 @@ Gambar flowchart dengan keputusan “kategori cocok?” dan “masih ada data?�
 Buat `sumByCategory(entries, category)` di `mandiri-saya.js` untuk mengembalikan total dari catatan yang cocok persis. Nilai rupiah bulat nonnegatif. Uji data `buku` 2000 dan `alat` 500 untuk kategori `buku`, kategori yang hilang, dan daftar kosong. Periksa juga data cocok dengan nilai rupiah nol. Pertahankan data awal. Tulis kapan hasil total nol masih bisa menyertai suatu kecocokan.
 
 Jalankan `node 04-logika-dan-problem-solving/02-algoritma-keranjang/mandiri-saya.js`. Catat prediksi dan hasil. Buat pemeriksaan [seperti pada Modul 03](../../03-javascript-dasar/14-pemeriksaan-perilaku.md) untuk satu kasus batas.
+
+Dari pemanggil, cetak nilai untuk kategori buku pada data utama, kategori hilang, daftar kosong, lalu satu catatan kategori buku bernilai nol. Harapannya empat baris, `2000`, `0`, `0`, dan `0`. Tulis hitungan catatan yang cocok di jurnal untuk membedakan dua kasus dengan total nol. Jalankan `node 04-logika-dan-problem-solving/uji-latihan.mjs 04.02` dari akar akademi untuk memeriksa keluaran berkas kerja. Tulis jejak dan bukti input tetap secara terpisah.
 
 ## Debugging
 

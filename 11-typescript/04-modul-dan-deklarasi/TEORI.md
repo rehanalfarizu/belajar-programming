@@ -2,6 +2,12 @@
 
 **Prasyarat** · [11.03](../03-generic-dan-utility/TEORI.md) dan ESM Modul 05.
 
+## Model mental — Sumber yang menunjukkan tipe dan program yang dijalankan
+
+`.mjs` memuat program ESM yang berjalan. `.d.mts` mendeskripsikan tipe bagi konsumen TypeScript. `.mts` memuat sumber ESM beserta tipe. Jalur import menunjuk modul yang akan diambil pada runtime, sedangkan compiler dapat mencari deklarasi yang sesuai saat pemeriksaan. Cocokkan nama ekspor serta ekstensi dengan implementasi. Jalankan perintah runtime setelah memperbaiki diagnostik agar kedua bukti terlihat.
+
+Buat variasi dengan deklarasi yang menjanjikan string, tetapi implementasi lama sementara mengembalikan angka. Type checking konsumen dapat berhasil karena ia mempercayai deklarasi. Tambahkan tes yang memeriksa tipe hasil aktual. Tes harus menangkap ketidakcocokan, kemudian sinkronkan implementasi atau deklarasi sesuai kontrak. Untuk modul yang perlu ditransformasi atau di-bundle, catat langkah build, konfigurasi, dan artefak yang benar-benar dijalankan. [TypeScript Handbook · Modules Reference](https://www.typescriptlang.org/docs/handbook/modules/reference.html).
+
 ## Tutorial kecil — Gambarkan batas JavaScript lama
 
 Buat `format-saya.mjs` berisi fungsi ekspor kecil yang menerima angka dan menghasilkan string. Jalankan contoh panggilan di Node untuk melihat kontrak asli. Buat `format-saya.d.mts` pada folder yang sama dan ketik deklarasi `export function formatQuantity(count: number): string;`. Berkas `.d.mts` mendeskripsikan modul ESM bagi compiler. Kode produk tetap berada di `.mjs`.

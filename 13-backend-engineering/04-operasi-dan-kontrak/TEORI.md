@@ -2,6 +2,12 @@
 
 **Prasyarat** · [13.03](../03-sesi-dan-izin/TEORI.md), koleksi, dan waktu UTC Modul 05.
 
+## Model mental — Efek samping, kontrak dan pemulihan
+
+OpenAPI mendeskripsikan interface. Petakan method, path, bentuk parameter, respons normal dan respons gagal ke tes asli. Baca implementasi dan dokumentasi secara berpasangan. Untuk operasi lambat, bedakan pekerjaan yang selesai saat permintaan berlangsung dengan pekerjaan yang masuk antrean. Jika memilih antrean, catat cara pengguna mengetahui hasil, semantik pengulangan, serta pemulihan worker.
+
+Pada fixture lokal, buktikan webhook memvalidasi identitas pengirim dan bentuk data, serta mencatat satu efek ketika event ID yang sama dikirim ulang. Untuk cache, pilih data yang bisa tertinggal, pemilik invalidasi, dan waktu kembali membaca sumber. Ukur hit, miss, dan error dengan data setara sebelum mengubah infrastruktur.
+
 ## Tutorial kecil — Tentukan kapan cache masih sah
 
 Buat cache satu record berisi `value` dan `until`. Kalau belum ada atau `until <= clock()`, baca sumber, simpan nilai, lalu perbarui batas. Pakai jam sintetik untuk uji `0`, `4999`, dan `5000`. Hitung panggilan sumber. Bandingkan TTL cache server dengan header Cache-Control yang memengaruhi penyimpanan oleh klien. Untuk data terpersonalisasi, tentukan kunci dan aturan privasi sebelum menyimpannya.

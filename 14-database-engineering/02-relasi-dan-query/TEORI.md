@@ -2,6 +2,12 @@
 
 **Prasyarat** · [14.01](../01-sql-dan-integritas/TEORI.md) dan data fixture yang sudah dimuat.
 
+## Model mental — Kardinalitas dan pengulangan pengetahuan
+
+Sebelum menulis JOIN, sebutkan arti satu baris keluaran. Pada JOIN ruang dan pemesanan, satu ruang dapat muncul berulang karena hasil berisi satu baris per pasang. Untuk laporan per ruang, lakukan agregasi setelah memastikan relasi yang dibutuhkan. Jika menggabungkan pemesanan dengan tabel peserta, jumlah kursi dapat terhitung ulang saat satu pemesanan punya banyak peserta. Agregasikan lebih dahulu pada tingkat yang benar dan cek satu contoh dengan dua peserta.
+
+Normalisasi menempatkan fakta pada pemiliknya supaya update tidak perlu menyentuh beberapa salinan. Nama ruang ditetapkan oleh rekaman ruang. Denormalisasi boleh menyimpan nilai turunan ketika beban baca dan toleransi keterlambatan sudah terukur. Catat siapa memperbarui nilai turunan dan bagaimana membetulkan selisih. Bandingkan JOIN, CTE, dan hasil ringkas pada dataset yang sama serta uji ruang yang tidak punya pesanan.
+
 ## Tutorial kecil — Modelkan hubungan sebelum JOIN
 
 Gambar ERD dengan `rooms` dan `bookings`. Sebuah ruang dapat punya banyak pemesanan. Tiap pemesanan merujuk ke satu ruang. Nama ruang tetap di tabel ruang agar perubahan nama dilakukan sekali. Jika pengguna dapat hadir di banyak pemesanan dan tiap pemesanan punya banyak pengguna, tambahkan tabel penghubung dengan dua foreign key dan pasangan unik.

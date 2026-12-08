@@ -2,7 +2,7 @@
 
 Mulai setelah [Final Project full-stack](../15-fullstack-engineering/04-final-project.md). Di modul ini kamu menangani perubahan kebutuhan dengan bukti, melindungi perilaku lama, dan membuat keputusan desain yang dapat dijelaskan.
 
-1. [Kebutuhan, SDLC, dan kontrak](01-kebutuhan/TEORI.md).
+1. [Kebutuhan dan kontrak](01-kebutuhan/TEORI.md), lalu [jalur SDLC reservasi ruang](01-kebutuhan/SDLC.md).
 2. [Struktur, refactoring, dan regresi](02-refactoring/TEORI.md).
 3. [Review, kompatibilitas dan utang teknis](03-review/TEORI.md).
 4. [Mini Project](04-mini-project.md) dan [Final Project](05-final-project.md).

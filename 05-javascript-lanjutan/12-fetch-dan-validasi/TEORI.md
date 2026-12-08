@@ -69,6 +69,12 @@ node --test 05-javascript-lanjutan/12-fetch-dan-validasi/uji.test.mjs
 
 Starter yang belum dikerjakan menghasilkan kegagalan. Simpan jawaban, baca perbedaan hasil, lalu ulangi tes.
 
+## Praktikum — Tempatkan kegagalan pada lapisan yang tepat
+
+Buat fake yang mencatat URL serta jumlah panggilan. Siapkan respons 503 dengan pembaca body yang melempar jika dipanggil. Prediksi pemeriksa status berhenti lebih awal. Lalu uji status sukses dengan JSON rusak, JSON sah yang berisi stok string, nilai `null`, dan stok angka 0. Catat hasil pada setiap tahap, yaitu loader, status, parsing, lalu bentuk data.
+
+Untuk kasus mandiri, tambahkan properti yang boleh hilang dari respons versi lama. Tetapkan default, lalu pastikan stok nol masih sah. Berikan laporan tingkat kegagalan yang bisa dipahami pengguna dan simpan rincian yang diperlukan untuk diagnosis pada batas yang sesuai.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/12-fetch-dan-validasi/debug.mjs` dan catat hasil awal. Debug menghasilkan angka 5 untuk respons 404 karena status tidak diperiksa. Ubah alur agar gagal sebelum membaca JSON. Buat uji tambahan yang menunjukkan sebuah badan JSON tidak sah tetap gagal.

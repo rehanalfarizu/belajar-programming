@@ -11,6 +11,14 @@ npm run dev --prefix 12-frontend-engineering/01-reaktivitas
 
 Buka localhost yang terlihat pada terminal. Vite mentransformasi TSX selama pengembangan. `index.html` memberi elemen `root`, dan `createRoot` pada `main.tsx` memasukkan pohon komponen pada elemen itu.
 
+## Model mental — Dari aksi ke DOM
+
+Dalam versi JavaScript Modul 10, handler menulis perubahan ke DOM dan mengurus sinkronisasi daftar. Di React, komponen menerima props dari pemanggil dan membaca snapshot state yang ia miliki. JSX menyatakan susunan tampilan untuk data tersebut. Saat state diperbarui, React menjalankan komponen untuk menghitung hasil render, lalu commit memperbarui DOM pada bagian yang berubah. Render dapat selesai tanpa mutasi DOM jika hasilnya sama. Tempatkan efek seperti fokus, subscription atau judul halaman di handler atau tahap yang sesuai.
+
+Pada daftar, `key` menghubungkan satu item dengan hasil render berikutnya. Gunakan ID stabil. Uji menghapus item pertama saat item kedua punya input atau fokus. Jika memakai indeks sebagai key, identitas bisa terikat ke posisi yang kini ditempati item lain. Props juga tidak otomatis menjadi state. Pertimbangkan nilai mana yang dapat dihitung langsung dengan `filter` agar program tidak menyimpan dua sumber kebenaran.
+
+Lacak [entry point](main.tsx), `createRoot`, `AgendaApp`, lalu [katalog](katalog.tsx). Catat paket runtime dari `package.json` dan paket build/test yang diperlukan ketika mengembangkan. Uji fungsi filter sendiri ketika batas data penting, lalu interaksi dari sudut pandang pengguna. Untuk ukuran kecil, pilih DOM bawaan jika alurnya masih mudah dipahami. [React · Render and Commit](https://react.dev/learn/render-and-commit).
+
 ## Tutorial kecil — Render satu prop dahulu
 
 Buat `Ringkasan.tsx` dalam salinan kerja. Ketik `export function Ringkasan({ count }: { count: number }) { return <p>{count} kegiatan</p>; }`. Nama kapital memberi tahu parser JSX bahwa ini komponen. `{count}` membaca nilai JavaScript. Uji dari entry point dengan `<Ringkasan count={0} />`, lalu ubah 0 menjadi 2 dan prediksi teks. Cek juga diagnostik jika tipe `count` diganti string.

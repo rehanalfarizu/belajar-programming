@@ -35,6 +35,12 @@ Bangun graph A ke B dan C, lalu B dan C ke D. Ketik antrean berisi A, berikan ja
 
 Tandai tetangga saat masuk antrean supaya D hanya diproses sekali dan berjarak 2. Pada salinan, tunda tanda hingga simpul selesai diambil dan bandingkan jumlah antrean. Uji satu siklus serta simpul terisolasi. Ganti antrean dengan stack pada eksperimen terpisah dan jelaskan perubahan jaminan jarak.
 
+## Eksperimen — Uji jarak, arah, dan simpul terputus
+
+Gambar sisi A menuju B, B menuju C, serta A menuju C. Dari A, BFS menemukan C pada satu sisi. DFS dapat berjalan lewat B lebih dulu. Untuk memberi rute, simpan pendahulu pertama saat simpul ditemukan, lalu telusuri mundur dari tujuan. Tambah simpul D tanpa sisi masuk dan uji bahwa rute A ke D tidak tersedia. Tambahkan sisi C menuju A untuk menguji siklus.
+
+Dengan adjacency list, satu traversal memeriksa simpul yang terjangkau dan sisi yang keluar dari simpul itu. Hitung pemeriksaan pada dua graf yang ukurannya berbeda. BFS menghasilkan jarak minimum menurut jumlah sisi. Untuk biaya sisi yang berbeda, tetapkan kontrak berbobot dan pilih pendekatan yang mempertimbangkan biaya.
+
 ## Latihan mandiri
 
 Lengkapi `shortestHops(links, start, target)` dengan BFS. Links adalah Map dari ID string ke array tetangga string. Semua simpul yang dirujuk memiliki entri, dan jumlah simpul maksimal 100. Kedua ID masukan merupakan simpul di Map. Setiap sisi berbiaya satu langkah. Kembalikan banyak sisi pada jalur tercepat, 0 bila start sama dengan target, dan `-1` bila tidak terjangkau. Pertahankan input. Simpan jarak bersamaan dengan simpul atau dalam Map jarak.

@@ -17,6 +17,8 @@ Telusuri data, aturan, format, dan pencetakan. Simpan output, urutan baris, perl
 
 SRP meminta alasan perubahan yang selaras pada satu unit. OCP membantu menambah variasi lewat batas yang stabil saat variasi benar-benar ada. LSP membantu memastikan pengganti memenuhi harapan pemanggil. ISP meminta kontrak kecil sesuai penggunaan, dan DIP menjaga aturan inti bergantung pada kontrak, sementara detail menggantikan implementasi di balik kontrak itu. Pada laporan kecil, fungsi biasa sering mencukupi. Cocokkan DRY dengan aturan yang sama, KISS dengan tingkat bentuk kode yang diperlukan, dan YAGNI dengan kebutuhan kini. Tambahkan strategi atau port bila ada pemanggil kedua, kebutuhan pengujian, atau risiko terukur.
 
+Ikuti [perkembangan struktur kode](STRUKTUR-KODE.md) untuk menata laporan bertahap dan menguji dampak tiap perubahan. Gunakan [panduan prinsip pemrograman](PRINSIP.md) untuk memilih satu masalah, menguji perubahan kecil, dan mengerjakan variasi dari file kosong.
+
 **Debugging** · Ganti pembanding inklusif pada salinan dan cari kasus batas yang menangkapnya. Pulihkan dan tahan perubahan besar sampai satu respons bisa dijelaskan. **Mandiri** · Pisahkan logika pemformatan dari tampilan untuk laporan ketersediaan kursi. Pastikan entry point tetap menghasilkan teks sesuai kontrak. **Selesai jika** baseline dan uji ulang cocok serta arah dependensi dan biaya modul tambahan dapat diperiksa.
 
 **Langkah berikutnya** · [16.03 — Tinjau perubahan dan kompatibilitas](../03-review/TEORI.md).

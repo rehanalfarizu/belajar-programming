@@ -71,6 +71,12 @@ node --test 05-javascript-lanjutan/10-iterator-dan-generator/uji.test.mjs
 
 Starter yang belum dikerjakan menghasilkan kegagalan. Simpan jawaban, baca perbedaan hasil, lalu ulangi tes.
 
+## Praktikum — Baca satu hasil, berhenti, lalu mulai lagi
+
+Gunakan `[-1, 2, 2, 0, 5]`. Prediksi `value` dan `done` untuk empat panggilan `next()`. Tiga hasil pertama adalah 2, 2, dan 5. Panggilan keempat menandai selesai. Iterator yang baru dimulai kembali dari 2, sedangkan iterator lama tetap selesai.
+
+Pada variasi mandiri, buat pengguna generator yang hanya meminta dua hasil. Ukur berapa input yang diperiksa. Bandingkan dengan versi yang membentuk seluruh array dahulu. Jelaskan biaya ruang keduanya untuk dataset yang sama dan kapan array berguna untuk pengulangan.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/10-iterator-dan-generator/debug.mjs` dan catat hasil awal. Bug memakai return di tengah loop. Bacalah beda status done pada permintaan pertama. Perbaiki agar setiap elemen positif dapat diminta lagi.

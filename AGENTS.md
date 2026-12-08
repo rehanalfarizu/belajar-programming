@@ -98,6 +98,8 @@ AGENTS.md mengatur perilaku kerja. Spesifikasi utama mengatur cakupan. Peta kuri
 
 Apabila terdapat pertentangan antarspesifikasi, pertahankan persyaratan yang tidak bertentangan, dokumentasikan konflik, dan utamakan pengalaman belajar pemula serta instruksi terbaru pengguna.
 
+Untuk penyempurnaan terbaru, gunakan [persyaratan pedagogis dan engineering](.internal/MASTER-SPECIFICATION.md#penyempurnaan-pedagogis-dan-engineering). Terapkan PRIMM dalam urutan prediksi, jalankan, selidiki, modifikasi, dan buat karya baru. Mulai dari [sesi patokan 03.03](03-javascript-dasar/03-variabel/TEORI.md), lalu lanjutkan kesenjangan paling awal. Tes latihan harus membaca berkas pelajar. Catat kesiapan teknis, kesiapan pengajaran, dan penguasaan pelajar secara terpisah di [matriks](.internal/CAKUPAN.md#matriks-penyempurnaan-pedagogis-dan-engineering) dan [checkpoint](.internal/NEXT-ACTION.md).
+
 ## 5. Mode kerja Codex
 
 ### Mode pembangunan akademi

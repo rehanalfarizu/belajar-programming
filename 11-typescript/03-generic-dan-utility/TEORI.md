@@ -2,6 +2,12 @@
 
 **Prasyarat** · [11.02](../02-kontrak-struktural/TEORI.md).
 
+## Model mental — Lacak hubungan tipe, lalu cek data nyata
+
+Generic mempertahankan hubungan yang lebih sempit dari tipe umum. Dengan `T` yang disimpulkan dari objek, `Key extends keyof T` mengikat kunci pada nama properti yang dapat dibaca. `T[Key]` membawa tipe hasil sesuai kunci. Untuk `{ title: 'Memo', count: 2 }`, kunci `'count'` menghasilkan `number`. Kunci `'title'` menghasilkan `string`. Jika pembaca mengirim string yang belum diketahui, periksa nilainya sebelum memperlakukannya sebagai kunci sah.
+
+Utility type membentuk kontrak lain pada waktu pemeriksaan. Mulai dari `Article`, gunakan `Pick` untuk memilih field yang bisa diedit, lalu `Partial` agar setiap field terpilih opsional. Tulis tes untuk edit kosong dan edit judul. Pada salinan, coba memasukkan ID. Bandingkan diagnostik pada literal dengan data yang berasal dari JSON. Data runtime masih memerlukan penghapusan atau penolakan field yang tidak sah sesuai kebijakan. Hindari menambah generic untuk fungsi yang selalu menerima satu tipe tetap.
+
 ## Tutorial kecil — Satu operasi untuk lebih dari satu tipe
 
 Buat `field-saya.mts`. Ketik `function identity<T>(input: T): T { return input }`, lalu uji dengan angka dan teks. `<T>` mendeklarasikan parameter tipe. Compiler dapat menyimpulkan `T` dari masukan. Bandingkan dengan parameter `unknown`. Bentuk generic mempertahankan hubungan tipe masukan dan hasil.

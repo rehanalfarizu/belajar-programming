@@ -499,6 +499,26 @@ Diakses 2026-12-04. Digunakan untuk status eksperimental, kelompok rute, integra
 
 ## Referensi gaya pengajaran
 
+## Riset penyempurnaan pedagogis
+
+Diakses 6 Desember 2026. Riset ini memakai bagian yang dapat dibaca dan pola yang dapat diamati pada masing-masing sumber. Konteks, soal, data, dan kode akademi ditulis ulang secara orisinal.
+
+| Sumber dan versi atau edisi | Pengamatan pada materi yang diperiksa | Penerapan dan batas verifikasi |
+| --- | --- | --- |
+| [Petani Kode · kategori Web](https://www.petanikode.com/kategori/web/) dan [HTML Dasar](https://www.petanikode.com/html-dasar/) · artikel bertanggal 2016 | Artikel memperkenalkan peran HTML dalam web dan hubungannya dengan CSS serta JavaScript sebelum latihan pertama. | Gunakan konteks ekosistem sebelum membedah sintaks. Kategori dan satu artikel diperiksa. |
+| [Programmer Zaman Now · Belajar JavaScript Dasar](https://github.com/ProgrammerZamanNow/belajar-javascript-dasar) · cabang yang ditampilkan publik | Repositori memisahkan contoh `variable-let.html` dan `variable-const.html`. | Pisahkan tujuan kecil untuk deklarasi tetap dan nilai yang berubah. Pemeriksaan mencakup struktur repositori dan nama contoh. |
+| [belajar-fullstack](https://github.com/rehanalfarizu/belajar-fullstack/tree/2bfad234f6942dcafd35fef4d0bd724c7f9e86f0) · commit `2bfad234f6942dcafd35fef4d0bd724c7f9e86f0` | Salinan Git lokal memperlihatkan tugas yang menyebut hasil, lokasi, langkah kerja, dan alasan. | Praktikum 03.03 memakai kontrak, berkas milik pelajar, dan checklist. URL repositori tidak terbuka lewat penelusuran web sesi ini. |
+| [JavaScript.info · Variables](https://javascript.info/variables) · halaman berjalan | Bacaan variabel memakai analogi, bagian penamaan, dan soal dengan jawaban yang dapat disingkap. | Gunakan model mental, jelaskan kapitalisasi, lalu minta prediksi dan kerja dari berkas kosong. Satu bab dibaca. |
+| [Scrimba · Learn JavaScript](https://scrimba.com/learn-javascript-c0v) · silabus publik | Silabus memecah penghitung penumpang menjadi penulisan variabel, operasi kecil, penugasan ulang, dan tahap antarmuka. | Ajarkan satu perubahan yang terlihat per langkah. Silabus ditinjau melalui indeks publik. Editor interaktif tidak dijalankan. |
+| [freeCodeCamp · panduan kurikulum v9](https://contribute.freecodecamp.org/how-to-work-on-coding-challenges/) dan [sertifikasi JavaScript](https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/) · versi 9 | Penjelasan pengelola membedakan pelajaran, workshop terpandu, lab, dan cek pemahaman. | Pisahkan tutorial yang diketik mengikuti contoh dan praktikum baru dengan tes keluaran. Editor sertifikasi tidak dijalankan. |
+| [The Odin Project · Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations) · halaman berjalan | Konsep dasar mendahului proyek, misalnya variabel, tipe, fungsi, dan error sebelum proyek awal JavaScript. | Gunakan tautan prasyarat dan pancing transfer ke proyek berikutnya. Peta dan satu pelajaran dibaca. |
+| [Harvard CS50x](https://cs50.harvard.edu/x/) dan [Problem Set 1](https://cs50.harvard.edu/x/psets/1/) · edisi 2026 | Penjelasan kelas terhubung dengan rangkaian tugas yang diselesaikan pelajar. | Gunakan soal terpisah dengan petunjuk menjalankan dan hasil teramati. Tugas publik dibaca tanpa membuat akun atau mengirim jawaban. |
+| [roadmap.sh · JavaScript Roadmap](https://roadmap.sh/javascript) · halaman berjalan | Peta menempatkan kategori materi sebagai navigasi. | Pakai untuk pemeriksaan urutan dan topik. Gunakan spesifikasi bahasa untuk kebenaran perilaku kode. |
+| [Sentance, Waite, dan Kallia](https://eprints.gla.ac.uk/229013/) · 2019, DOI `10.1080/08993408.2019.1608781` | Penelitian PRIMM menjelaskan tahapan membaca, menelusuri, memodifikasi, dan membuat program melalui percobaan serta dialog. | Empat tahap pertama diterapkan pada contoh stok. Tahap *Make* memakai masalah baru tentang kursi lokakarya. Bukti penelitian berasal dari konteks yang diteliti penulis. |
+
+Ketepatan 03.03 diperiksa pada [deklarasi `let` dan `const` ECMAScript](https://tc39.es/ecma262/#sec-let-and-const-declarations), [MDN `let`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let), dan [MDN `const`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const). Ketepatan keluaran 01.02 dan perintah tes memakai dokumentasi [Console](https://nodejs.org/download/release/v24.11.1/docs/api/console.html) dan [Test Runner](https://nodejs.org/download/release/v24.11.1/docs/api/test.html) Node.js 24.11.1. Perilaku contoh diperiksa pada runtime itu.
+
+
 `rehanalfarizu/belajar-fullstack`, branch `main`, commit `2bfad234f6942dcafd35fef4d0bd724c7f9e86f0`. Salinan Git lokal dibaca dari branch `main` melalui `git show`. GitHub dan API publik tidak dapat dibuka dari sesi ini. [Repositori referensi](https://github.com/rehanalfarizu/belajar-fullstack/tree/2bfad234f6942dcafd35fef4d0bd724c7f9e86f0).
 
 - Teori computer science dan tutorial dev environment memberi pola tujuan, konsep, langkah, dan cek langsung. Akademi ini mulai dari alat yang dipakai pada tiap tahap serta memeriksa keluaran sebelum menambah kontrol baru.

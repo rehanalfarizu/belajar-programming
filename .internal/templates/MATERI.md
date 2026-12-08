@@ -16,6 +16,8 @@ Akhiri teori dengan pertanyaan yang meminta pelajar menjelaskan mengapa hasil te
 
 Sebutkan folder dan nama berkas. Ajarkan membuat dan menyimpannya di editor. Minta pelajar mengetik satu bagian, jelaskan setiap simbol baru, dan tunjukkan urutan eksekusi serta nilai sebelum dan sesudah. Sebelum menjalankan, minta prediksi beserta alasannya. Nyatakan perintah dan folder kerja, keluaran harapan, penjelasan hasil, serta percobaan perubahan satu bagian. Sediakan contoh yang dapat dijalankan jika relevan.
 
+Gunakan subbab lokal bernomor dengan satu tujuan kecil. Awali contoh dengan logika dalam bahasa manusia atau pseudocode. Pada PRIMM, pelajar memprediksi, menjalankan, menyelidiki jejak, memodifikasi satu bagian, lalu membuat karya baru. Minta jawaban dari ingatan sebelum melihat pembanding.
+
 ## Praktik, debugging, dan evaluasi
 
 Tunjukkan satu langkah terbimbing, lalu berikan masalah berbeda dengan bantuan lebih sedikit sesuai [template praktikum](PRAKTIKUM.md). Catat gejala yang bisa direproduksi, hipotesis, perbaikan, dan tes ulang. Mulai dari pemeriksaan manual. Gunakan pengujian otomatis setelah alatnya diajarkan. Nyatakan bukti penguasaan, remedial, rujukan primer, dan satu tautan lanjut. Hubungkan hasil ke [proyek bertahap](PROYEK.md).

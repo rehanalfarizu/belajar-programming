@@ -97,6 +97,20 @@ Simpan perubahan sebelum menguji lagi. Tes pada starter kosong diharapkan gagal.
 
 Jalankan `node 05-javascript-lanjutan/02-json/debug.mjs`. Berkas debug membaca [JSON rusak](rusak.json). Baca posisi SyntaxError, tunjukkan pemisah yang tidak memenuhi tata bahasa. Buat salinan rusak di `data-saya.json`, jalankan pembaca milikmu, lalu perbaiki salinan sampai muncul 6. Jika gejalanya ENOENT, bedakan kegagalan mencari berkas dari kegagalan parser.
 
+## Uji batas tata bahasa dan kontrak
+
+Tulis lima input berikut sebagai teks di salinan latihan. Prediksi hasil parsing dan keputusan aturan inventaris secara terpisah.
+
+| Isi berkas | Parser JSON | Aturan inventaris |
+| --- | --- | --- |
+| `{"stock":0}` | Membentuk object | Nilai stok valid untuk pembaca stok |
+| `{"stock":"0"}` | Membentuk object dengan string | Tipe stok salah |
+| `{"stock":0,}` | Gagal karena koma di akhir | Aturan belum dijalankan |
+| `[]` | Membentuk array kosong | Bentuk record tidak terpenuhi |
+| `null` | Menghasilkan nilai null | Bentuk record tidak terpenuhi |
+
+Gunakan kasus berisi bilangan yang melampaui batas aman untuk memeriksa perbedaan format angka dan kemampuan representasi JavaScript. Simpan data yang harus mempertahankan digit persis sebagai string bila kontrak produsen dan konsumen menyepakatinya. Jangan menukar tipe secara diam-diam. Jelaskan penyesuaian validasi sepihak yang bisa merusak pemanggil lama.
+
 ## Bukti penguasaan
 
 Buat revisi JSON kosong, salah tipe, dan tidak sah pada file percobaan. Jelaskan mana yang bisa diparse dan mana yang bisa dipakai inventaris. Catat output, penjelasan, tingkat bantuan, dan tes di [jurnal](../../30-progres-belajar/JURNAL.md).

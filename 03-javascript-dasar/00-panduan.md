@@ -11,6 +11,10 @@
 | 12–13 | [Tata bahasa](12-tata-bahasa/TEORI.md) → [switch](13-pilihan-switch/TEORI.md) |
 | 14–15 | [Tulis pemeriksaan otomatis sederhana](14-pemeriksaan-perilaku.md) → [Final Project dan evaluasi](15-final-project.md) |
 
+Pada sesi variabel, baca [teori dan jejak `let` serta `const`](03-variabel/TEORI.md), lalu kerjakan [rekap kursi lokakarya](03-variabel/PRAKTIKUM.md). Tesnya memeriksa berkas yang kamu tulis sendiri.
+
+Setelah membandingkan keluaran secara manual, jalankan pemeriksa pada sesi yang dikerjakan. Contohnya `node 03-javascript-dasar/uji-latihan.mjs 03.01` memeriksa `mandiri-saya.js` pada 03.01. Nomor sesi memilih berkas dan kontraknya. Untuk 03.03, gunakan tes khusus pada praktikum rekap kursi. Pemeriksaan keluaran melengkapi jejak dan diagnosis yang kamu catat. [Pemeriksa latihan](uji-latihan.mjs).
+
 Baca `TEORI.md` di folder sesi. Buat `percobaan-saya.js` dan `mandiri-saya.js` dari berkas kosong di folder sesi masing-masing. Jalankan berkas `01-contoh-*.js` sebagai pembanding sesudah berlatih. `02-debug-*.js` sengaja memiliki kekeliruan. Jalankan sesuai materi dan lakukan koreksi pada salinan milikmu. Starter `.mjs` dan tes `*.test.mjs` mempertahankan kontrak lama. Petunjuknya ada dalam bagian kontrak sebelumnya. Pemeriksaan berkas `.js` pada alur ini dimulai dari output manual dan berkembang ke pemeriksaan otomatis sederhana.
 
 **Langkah berikutnya** · [03.01 — Gabungkan dua instruksi tampilan](01-halo-dunia/TEORI.md).

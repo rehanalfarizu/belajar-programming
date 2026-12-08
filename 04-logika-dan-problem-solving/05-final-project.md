@@ -16,6 +16,10 @@ Data uji contoh adalah `A1` genre `Sains` stok 2, `B2` genre `Fiksi` stok 7, `A2
 | `sains` | 0 | Contoh | Kosong | 0 |
 | `Sains` | 0 | Daftar kosong | Kosong | 0 |
 
+**Kualitas** · Keluaran dua kali untuk data yang sama harus setara, dan pemanggil tetap dapat memakai daftar awal. Pilih nama yang membedakan kode, stok buku, dan total. Catat kontrak format supaya pemeriksa lain bisa menambah skenario.
+
+**Variasi mandiri** · Petugas ingin melihat buku yang harus dibeli. Pada salinan, gunakan ambang eksklusif untuk memilih stok yang lebih kecil dari target. Prediksi bagaimana hasil berubah untuk stok sama dengan target, ulangi dengan ambang nol, dan jelaskan perubahan invarian pada kedua versi.
+
 ## Tahapan dan verifikasi
 
 1. Tulis input, proses, output, pseudocode, dan satu pernyataan yang harus benar sesudah setiap putaran. Buat jejak minimal untuk kasus pertama.

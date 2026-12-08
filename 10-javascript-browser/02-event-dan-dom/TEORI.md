@@ -2,6 +2,14 @@
 
 **Prasyarat** · [10.01](../01-formulir-stok/TEORI.md) dan [class serta state](../../05-javascript-lanjutan/09-class-dan-prototipe/TEORI.md).
 
+## Model mental — Node, selector, dan tiga tahap event
+
+Browser membentuk pohon DOM. `document.querySelector` mencari elemen pertama yang cocok atau menghasilkan `null`. Periksa hasil sebelum memasang listener. Atribut `data-id` tersedia lewat `dataset.id` sebagai string. Simpan ID sebagai identitas item agar handler tetap mengenali item setelah daftar disusun ulang. `textContent` mengganti isi dengan teks. Pada data latihan yang berisi tanda markup, cara ini menjaga teks terbaca apa adanya.
+
+Ketika event diproses, fase capture melewati leluhur menuju sasaran, lalu event mencapai sasaran dan dapat merambat kembali saat bubbling. `target` menunjukkan asal event yang terlihat oleh listener pada contoh biasa. `currentTarget` menunjuk node tempat callback terpasang. Prediksi perbedaan saat teks tombol dibungkus `span`. `closest("button[data-id]")` menemukan tombol melalui node anak. Pastikan tombol yang ditemukan milik daftar yang sedang ditangani bila struktur punya daftar bersarang.
+
+Aktivasi tautan dan pengiriman formulir mempunyai perilaku bawaan browser. `preventDefault()` dapat mencegah tindakan default pada event yang mendukung pembatalan. `stopPropagation()` memengaruhi perjalanan event ke node lain. Uji pada salinan yang memiliki listener di tombol dan daftar. Periksa apa yang dibuktikan oleh tiap log. Gunakan delegasi ketika item sering berubah atau beberapa item memakai tindakan sama. Satu listener langsung mudah dipahami untuk satu kontrol statis. [DOM Standard · Dispatching events](https://dom.spec.whatwg.org/#concept-event-dispatch).
+
 ## Tutorial kecil — Bentuk node dari satu data
 
 Buat `agenda-saya.html` di folder sesi. Buat `main`, judul, `ul id="agenda"` dan paragraf `aria-live`. Tambahkan script setelah semua elemen. Mulai dari satu data `{ id: "a", name: "Diskusi" }`. Gunakan `document.createElement("li")`, buat elemen `button`, isi `textContent` dengan nama, lalu gabungkan keduanya dengan `append`. Sesudah item pertama terlihat, tambah loop untuk item kedua. `textContent` memperlakukan string sebagai teks. Uji data `"<b>Latihan</b>"` dan pastikan tanda literal terlihat.

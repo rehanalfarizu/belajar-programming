@@ -36,6 +36,12 @@ Buat tiga bucket. Kunci 1 dan 4 sama-sama masuk `key % 3` bernilai 1. Simpan pas
 
 Uji kunci 1, 4, dan 7. Yang terakhir masuk bucket sama dan tetap absen. Uji salinan yang selalu mengambil pasangan pertama, lalu tunjukkan aturan yang dilanggar. Bandingkan biaya ketika bucket kosong dan ketika semua kunci masuk bucket yang sama.
 
+## Eksperimen — Hitung tabrakan pada beberapa distribusi
+
+Bandingkan 0, 1, 2 dengan 0, 3, 6 saat kapasitas 3. Kedua dataset memiliki load factor 1 karena tiga entri dibagi tiga bucket. Catat panjang rantai terpanjang. Harapannya 1 pada data pertama dan 3 pada data kedua. Cari kunci terakhir dan satu kunci absen yang masuk bucket yang sama. Catat jumlah pembandingan kunci asli. Load factor merangkum banyak entri terhadap kapasitas, sementara distribusi menentukan bucket mana yang menumpuk.
+
+Ulangi dengan kapasitas 5. Tulis bucket baru untuk setiap entri. Jika hanya memperbesar array tanpa menghitung ulang posisi, lookup dapat membaca lokasi berbeda dari penyimpanan. Uji preserve semua pasangan sebelum menyatakan perubahan kapasitas berhasil.
+
 ## Latihan mandiri
 
 Lengkapi `buildBuckets(entries, capacity)`. Capacity adalah bilangan bulat 1–16. Entries adalah array paling banyak 50 pasangan `{ key, value }` dengan kunci integer aman nonnegatif dan nilai string. Kembalikan array bucket yang terpisah. Simpan pasangan di lokasi `key % capacity`. Untuk kunci yang diulang, ganti nilai pada posisi sebelumnya. Pertahankan urutan penambahan setiap kunci pertama di bucket dan biarkan input.

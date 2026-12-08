@@ -20,6 +20,17 @@ Setelah urut, indeks berjalan 0–4. `ceil(4.75) - 1` menunjuk indeks 4. Dengan 
 
 Jalankan `node 20-performance-dan-scalability/01-baseline-dan-profil/baseline.mjs --ukur`. Baca [kode](baseline.mjs). Inputnya sama, urutan percobaan bergantian, warm-up dipisah, dan biaya membuat Set masuk ke durasi. Jalankan dengan profiler memakai `node --cpu-prof --cpu-prof-dir="$(mktemp -d)" 20-performance-dan-scalability/01-baseline-dan-profil/baseline.mjs --ukur`. Periksa berkas `.cpuprofile` dari folder sementara dan identifikasi frame aplikasi dengan sampel terbanyak. Beban sekecil ini sering menghasilkan sedikit sampel; catat temuan itu bersama input dan versi Node.
 
+## Pisahkan empat penyebab hambatan
+
+| Dugaan | Pengamatan awal | Percobaan yang bisa membedakan |
+| --- | --- | --- |
+| CPU | Waktu CPU bergerak seiring latensi, dengan frame aplikasi sering muncul. | Jalankan fungsi murni dan profil input tetap. Bandingkan pengurangan pekerjaan sambil menjaga hasil. |
+| Memori | RSS, heap, waktu garbage collection, atau jumlah elemen yang dipertahankan naik sepanjang siklus. | Ulangi beban yang sama beberapa kali. Ukur jumlah state, heap, RSS, dan jeda setelah siklus. Uji batas retensi. |
+| Jaringan | Elapsed time naik dengan payload, waktu transfer, koneksi atau retry. CPU bisa tetap rendah. | Bandingkan respons kecil dan besar pada server loopback dengan fixture yang sama. Pisahkan waktu koneksi, waktu sampai header, dan waktu membaca badan. Loopback hanya menilai kondisi lokal. |
+| I/O penyimpanan | Query atau pembacaan file mendominasi durasi. Antrean koneksi dan buffers membantu menjelaskan. | Pisahkan perhitungan CPU dan akses fixture. Ulangi cache dingin dan hangat jika lingkungan memungkinkannya. Catat jumlah query serta rencana sebelum menambah indeks. |
+
+Kumpulkan baseline, ubah satu faktor, uji keluaran untuk memastikan perilaku tetap, ukur ulang, lalu nilai risiko dan biaya. Elapsed time yang besar bisa berasal dari beberapa komponen sekaligus. Gunakan trace atau pengukuran per tahap untuk memisahkan bagian sambil mempertahankan satuan dan beban.
+
 ## Latihan mandiri dan debugging
 
 Uji kelompok input dengan sedikit pencarian dan banyak pencarian. Catat juga RSS dan heap pada batas proses atau iterasi dengan [process.memoryUsage](../../.internal/research/REFERENSI.md#r22). Pisahkan waktu pembuatan indeks dari durasi lookup ketika menjawab skenario pemakaian ulang. Jika hasil melompat, cek urutan, warm-up, jumlah sampel, proses lain, GC dan skala. Untuk dugaan leak, bandingkan pola pemakaian memori setelah beberapa siklus kerja serupa, termasuk ukuran cache atau jumlah listener.

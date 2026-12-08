@@ -34,6 +34,12 @@ Buat array riwayat dan antrean. Masukkan `A`, `B` ke keduanya dengan `push`. Amb
 
 Ganti `shift` dengan `pop` pada antrean percobaan. Tunjukkan perubahan pelanggan yang dilayani. Untuk antrean besar, coba indeks kepala dan catat kapan entri lama masih ditahan array. Jelaskan kapan pemadatan diperlukan.
 
+## Eksperimen — Ukur disiplin antrean dan biaya pengambilan
+
+Buat antrean berisi nomor 0 sampai `n - 1`. Pada salinan pertama, baca dengan `shift` sampai habis. Pada salinan kedua, baca indeks kepala dan majukan satu posisi. Keduanya harus menghasilkan nomor yang sama dalam urutan sama. Untuk 4, 8, dan 16, hitung jumlah pengambilan serta jumlah slot yang model pergeseran perlu pindahkan. Pada 4, perpindahan modelnya `3 + 2 + 1 + 0 = 6`. Runtime dapat mengoptimalkan implementasi array, sehingga rumus ini adalah model kerja, sedangkan waktu nyata diukur terpisah.
+
+Jika menggunakan indeks kepala, tentukan kapan referensi pada slot yang sudah dibaca boleh dilepas dan cek pola pemadatan. Uji selang datang dan dilayani, serta pengambilan ketika kosong, supaya versi cepat menjaga FIFO.
+
 ## Latihan mandiri
 
 Lengkapi `servePickups(events)`. Masukan adalah array padat hingga 50 object. `{ type: 'arrive', id: 'A' }` menambahkan satu ID string. `{ type: 'serve' }` mengambil antrean terdepan bila tersedia. Abaikan pelayanan ketika antrean kosong. Kembalikan `{ served, waiting }` yang berisi dua array ID dalam urutan dilayani dan urutan menunggu. Pertahankan input dan duplikat.

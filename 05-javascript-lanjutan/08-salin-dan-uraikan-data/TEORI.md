@@ -68,6 +68,12 @@ node --test 05-javascript-lanjutan/08-salin-dan-uraikan-data/uji.test.mjs
 
 Starter yang belum dikerjakan menghasilkan kegagalan. Simpan jawaban, baca perbedaan hasil, lalu ulangi tes.
 
+## Praktikum — Uji nilai, identitas, dan kedalaman salinan
+
+Buat item dengan `stock: 1` dan `location: { shelf: 'B' }`. Prediksi nilai baru, nilai asli, `copy === item`, dan `copy.location === item.location` setelah membuat salinan dangkal dengan stok 0. Nilai stok dan identitas object luar berbeda, sedangkan referensi `location` sama. Pada salinan, letakkan `stock: 0` sebelum penyebaran properti lama. Prediksi penimpaan dari kiri ke kanan, lalu pulihkan.
+
+Pada kasus mandiri, ganti `location.shelf` dengan tetap menjaga data asli. Salin jalur yang berubah dan uji juga properti yang tidak disentuh. Jelaskan kapan data seperti Date, Map, atau fungsi memerlukan kebijakan penyalinan sendiri.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/08-salin-dan-uraikan-data/debug.mjs` dan catat hasil awal. Output stok tetap 5 karena penyebaran properti dilakukan setelah nilai baru. Perbaiki urutan dan buktikan input lama tidak ikut berubah.

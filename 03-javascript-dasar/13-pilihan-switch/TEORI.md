@@ -12,6 +12,12 @@ Untuk pilihan dari sejumlah kode yang sudah diketahui, `switch` mengevaluasi nil
 
 Contoh penyortiran pesanan memakai status tetap. Bila syaratnya berupa rentang angka, seperti kurang dari 20, bentuk `if` sering lebih tepat. Untuk satu pilihan yang hanya punya dua hasil, tambahan switch belum tentu membantu.
 
+## Tunjukkan titik masuk dan titik keluar cabang
+
+Pada kode `simpan`, pencarian berhenti pada nilai case yang cocok. Setelah itu, badan cabang mulai berjalan. Tanpa `break` atau `return` pada posisi yang sesuai, eksekusi dapat meneruskan instruksi dari case berikutnya. Ini berbeda dari pencocokan kondisi baru. Jika kode hanya harus memilih satu pesan, jelaskan bagian mana yang menghentikan eksekusi.
+
+Kode `SIMPAN` mempunyai kapital berbeda dan masuk jalur `default` berdasarkan kontrak. Mengubah cara normalisasi input berarti mengubah perilaku bisnis dan perlu keputusan eksplisit. Gunakan `if` untuk rentang atau gabungan kondisi ketika hal itu membuat kebijakan lebih mudah dibaca.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/13-pilihan-switch` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/13-pilihan-switch/percobaan-saya.js`.
@@ -53,6 +59,16 @@ Ubah input pada salinanmu ke `"courier"`, cocokkan prediksi, lalu uji satu kode 
 Layanan peminjaman memiliki kode baru `simpan` → `Masukkan rak` dan `antar` → `Kirim petugas`. Buat `dispatchLabel(code)` di `mandiri-saya.js`. Untuk kode lain kembalikan `Belum dikenal`. Gunakan `switch` dan uji kedua kode, string kosong, serta `SIMPAN`. Catat nilai tiap cabang dan jelaskan pencocokan yang peka kapitalisasi.
 
 Jalankan `node 03-javascript-dasar/13-pilihan-switch/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Panggil fungsi untuk `simpan`, `antar`, string kosong, dan `SIMPAN`. Cetak `Masukkan rak`, `Kirim petugas`, `Belum dikenal`, lalu `Belum dikenal`. Tunjukkan titik keluar dari cabang yang menghasilkan satu pesan.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.13
+~~~
 
 ## Debugging
 

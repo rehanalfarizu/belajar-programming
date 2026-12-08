@@ -6,6 +6,19 @@
 
 Working tree adalah berkas yang terlihat di editor. Staging area atau index menyimpan versi yang sudah kamu pilih untuk commit. `HEAD` menunjuk commit yang sedang digunakan. `git diff` membandingkan working tree dengan index. `git diff --cached` membandingkan index dengan commit aktif. Perintah `git add` mengambil keadaan berkas pada saat perintah dijalankan.
 
+## Model mental — Berkas, index, commit, dan referensi
+
+Git menyimpan snapshot yang dapat ditelusuri melalui commit. Commit membawa referensi ke pohon isi, induk, penulis, dan pesan. Cabang memiliki nama yang menunjuk ke commit. `HEAD` biasanya menunjuk cabang aktif. Saat membuka commit langsung, `HEAD` dapat berada dalam keadaan detached. Untuk kegiatan awal, kerjakan pada branch lab agar commit baru dapat ditemukan kembali dari nama cabang.
+
+| Status pendek | Index terhadap commit | Working tree terhadap index |
+| --- | --- | --- |
+| `??` | Belum tercatat | Berkas baru terlihat |
+| `A ␠` | Penambahan siap disimpan | Isi sama dengan versi yang disiapkan |
+| `␠M` | Belum ada perubahan disiapkan | Editor menyimpan perubahan |
+| `MM` | Ada perubahan yang disiapkan | Editor juga menyimpan perubahan tambahan |
+
+`␠` menandai spasi agar dua kolom mudah dibaca. Lakukan prediksi sebelum menjalankan perintah dan cocokkan isi berkas dengan `git diff` dan `git diff --cached`. Jika ingin mengecualikan berkas build, `.gitignore` biasanya memengaruhi berkas yang belum dilacak. Uji file baru dan satu file lab yang sudah pernah masuk commit. [Git status](https://git-scm.com/docs/git-status).
+
 ## Tutorial kecil — Simpan satu versi
 
 Jalankan perintah satu per satu. `$(...)` mengambil keluaran perintah di dalamnya, dan kutip mengamankan nama folder yang mungkin mengandung spasi. `mktemp -d` membuat folder kosong unik. `--initial-branch=main` menetapkan nama cabang awal.

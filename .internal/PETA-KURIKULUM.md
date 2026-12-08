@@ -9,6 +9,8 @@ Nomor folder 01–29 pada [matriks cakupan](CAKUPAN.md#status-modul-menurut-fold
 
 Pelajar masuk melalui halaman awal dan mengikuti tautan **Langkah berikutnya**. Workspace menampilkan rangkaian modul siap yang berurutan. Modul draf dipertahankan di lokasi aslinya. Panduan tiap modul memuat peran berkas, langkah kecil, praktik, proyek dan evaluasi. Pelajar membawa bukti evaluasi dari modul sebelumnya sebelum memulai modul baru.
 
+Gunakan [03.03](../03-javascript-dasar/03-variabel/TEORI.md) untuk melihat urutan teori, tutorial kecil, jejak, dan praktikum mandiri. Penerapan pada modul lain dimulai dari kesenjangan terawal pada [matriks penyempurnaan](CAKUPAN.md#matriks-penyempurnaan-pedagogis-dan-engineering).
+
 ## Dependensi antarfase
 
 Tabel ini mengelompokkan kompetensi. Tautan sesi mengikuti nomor folder sebagai urutan pelajar. Dalam urutan folder, infrastruktur dan DevOps 21–22 mendahului Rust dan systems 23–24.
@@ -27,6 +29,8 @@ Tabel ini mengelompokkan kompetensi. Tautan sesi mengikuti nomor folder sebagai 
 | 10 · Proyek dan karier | Bukti kompetensi → capstone → portofolio dan dokumentasi → technical interview, review, presentasi dan simulasi kerja. | [Capstone](../28-proyek-profesional/00-panduan.md) dan [karier](../29-persiapan-karier/00-panduan.md) tersedia di luar jalur utama. |
 
 ## Tautan kerja
+
+[Jalur SDLC](../16-software-engineering/01-kebutuhan/SDLC.md) menghubungkan kelayakan, kebutuhan, desain dan pilihan proses dengan [desain sistem](../18-software-architecture/00-panduan.md) serta [operasi, serah terima, dan penghentian capstone](../28-proyek-profesional/03-operasi-dan-serah-terima/TEORI.md).
 
 - [Cakupan topik, keluaran, dan pengujian](CAKUPAN.md).
 - [Laboratorium tambahan A–F](PETA-PROYEK.md).

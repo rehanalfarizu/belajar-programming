@@ -78,6 +78,12 @@ node --test 05-javascript-lanjutan/05-promise-dan-await/uji.test.mjs
 
 Simpan perubahan sebelum menguji lagi. Tes pada starter kosong diharapkan gagal.
 
+## Praktikum — Bedakan Promise, hasil, dan alasan gagal
+
+Buat loader yang Promise-nya baru diselesaikan ketika pemanggil siap merekam kondisi. Tambah penghitung saat loader dipanggil. Simpan fungsi penyelesai dari `new Promise((resolve) => { ... })`. Panggil fungsi ketersediaan, periksa bahwa hasil langsungnya masih Promise dan penghitungnya 1, lalu selesaikan dengan stok 2. Untuk permintaan 2 hasilnya `true`, untuk 3 hasilnya `false`. Gunakan loader baru untuk setiap kasus.
+
+Untuk kegagalan, buat object `const problem = new Error('gagal baca')` lalu tolak Promise dengan object itu. Di sisi pemanggil, cocokkan identitas `error === problem` untuk membedakan alasan asli dari pesan yang kebetulan sama. Pada variasi mandiri, kembalikan jumlah tambahan yang dibutuhkan dan tetap buktikan hanya satu panggilan loader. Catat cara tes menunggu hasil akhir.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/05-promise-dan-await/debug.mjs`. Stok 5 dan permintaan 4 seharusnya cukup, tetapi program mengeluarkan false. Pasang breakpoint pada perbandingan dan lihat tipe nilai kirinya. Jelaskan kapan Promise berubah menjadi nilai hasil bagi fungsi ini. Jika pengujian asinkron selesai terlalu awal, cek apakah tes menunggu Promise.

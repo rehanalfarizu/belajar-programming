@@ -12,6 +12,14 @@ Computational thinking adalah cara menyusun masalah supaya langkah penyelesaiann
 
 Tiga bagian dasar ialah input (apa yang diketahui), proses (langkah yang dilakukan), dan output (hasil). Pseudocode menulis langkah dalam bentuk terstruktur sebelum memilih sintaks. Flowchart menggambar alur. Gunakan oval untuk awal/akhir, persegi panjang untuk proses, dan belah ketupat bila ada keputusan. Untuk contoh ini gambarkan `Mulai → Baca dua harga → Jumlahkan → Tampilkan → Selesai`. Input diambil dari angka yang ditulis langsung. Operator `+` menjumlahkan kedua angka.
 
+## Model mental — Dari kalimat ke keputusan yang bisa dijalankan
+
+Kebutuhan “hitung total” menyebut tujuan. Kontrak menentukan nilai yang diterima dan hasilnya. Algoritma menentukan langkah yang menghasilkan nilai itu. Pseudocode adalah cara menuliskan langkah tanpa bergantung pada sintaks bahasa. Agar langkah dapat diterjemahkan, setiap benda harus punya arti dan setiap keputusan harus bisa dijawab ya atau tidak dari data yang tersedia.
+
+Untuk harga 1.200, 2.800, dan 500, tulis “mulai total 0”, lalu “tambahkan harga setiap item pada total”. Jejak totalnya 0, 1200, 4000, 4500. Kalimat “tambahkan biaya jika perlu” belum menjadi keputusan. Tetapkan kondisi misalnya “jumlah barang lebih dari nol”. Pada data satu barang seharga nol, jumlah barang tetap 1. Pembanding berdasarkan total akan salah jika kebijakan biaya melihat keberadaan barang.
+
+Gunakan persegi panjang untuk tindakan dan belah ketupat untuk keputusan. Ikuti setiap panah hingga keluaran. Jika dua jalur sampai ke langkah yang sama, periksa apakah keduanya membawa nilai yang dibutuhkan. Untuk jumlah tetap tiga, operasi penjumlahan langsung cukup. Gunakan loop ketika panjang daftar termasuk bagian kontrak.
+
 ## Tutorial kecil — Dari logika ke program
 
 Buat `percobaan-saya.js` di `04-logika-dan-problem-solving/01-alur-langkah`. Simpan perubahan dan jalankan `node 04-logika-dan-problem-solving/01-alur-langkah/percobaan-saya.js` dari akar akademi setiap kali memeriksa hasil.
@@ -54,6 +62,8 @@ Buat flowchart dari contoh di jurnal. Susun ulang ke kalimat pseudocode yang men
 Pesanan kantin berisi tiga nilai tetap 1200, 2800, dan 500 rupiah. Di `mandiri-saya.js`, catat pseudocode singkat, lalu buat program yang menampilkan 4500. Uji nilai ketiga nol dan prediksi perubahan. Gambarkan alur baru jika kantin mengenakan biaya hanya pada pesanan berisi barang. Jelaskan data mana yang tidak diperlukan untuk kedua rancangan.
 
 Jalankan `node 04-logika-dan-problem-solving/01-alur-langkah/mandiri-saya.js`. Catat prediksi dan hasil. Buat pemeriksaan [seperti pada Modul 03](../../03-javascript-dasar/14-pemeriksaan-perilaku.md) untuk satu kasus batas.
+
+Cetak total kasus utama dan total ketika nilai item ketiga diubah menjadi nol. Harapannya dua baris, `4500` dan `4000`. Jalankan `node 04-logika-dan-problem-solving/uji-latihan.mjs 04.01` dari akar akademi untuk memeriksa keluaran berkas kerja. Tulis jejak dan bukti input tetap secara terpisah.
 
 ## Debugging
 

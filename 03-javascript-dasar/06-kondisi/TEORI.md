@@ -14,6 +14,18 @@ Tanda `(` dan `)` mengapit kondisi. Kurung kurawal membatasi blok yang dijalanka
 
 Bayangkan loket dengan tiga jenis tiket. Urutan syarat penting bila dua syarat bisa sama-sama benar. Syarat `score >= 90` harus ditempatkan sebelum `score >= 75` jika keduanya memberi label berbeda. Nilai tepat di batas perlu contoh sendiri. Gambarkan flowchart dengan satu belah ketupat per keputusan dan beri label benar/salah pada panah.
 
+## Telusuri batas sebelum menulis kondisi
+
+Satu kelompok syarat dapat saling tumpang tindih. Suhu 31 memenuhi `>= 20` dan `>= 30`, sehingga urutan pemeriksaan menentukan label yang dipilih. Bila label Panas harus berlaku mulai 30, letakkan syarat yang lebih sempit dahulu atau nyatakan batas atas secara eksplisit pada kondisi Nyaman.
+
+| Suhu | Jejak yang perlu dijelaskan |
+| --- | --- |
+| 19 | Dua pengujian awal gagal, sehingga kasus sisa dipakai. |
+| 20 | Gagal pada 30 dan diterima tepat di ambang Nyaman. |
+| 30 | Diterima tepat di ambang Panas dan cabang berikutnya dilewati. |
+
+Satu rantai `if` memberi satu keputusan. Dua `if` yang berdiri sendiri dapat menjalankan dua tindakan pada data yang sama. Pilih bentuk berdasarkan apakah kedua tindakan harus saling eksklusif.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/06-kondisi` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/06-kondisi/percobaan-saya.js`.
@@ -56,6 +68,16 @@ Ubah nilai pada salinanmu ke `90`. Tukar urutan dua syarat dan periksa hasil ber
 Panel cuaca menggunakan suhu bulat fiktif. Di `mandiri-saya.js`, tampilkan satu label. `Panas` mulai 30, `Nyaman` dari 20 sampai 29, dan `Dingin` di bawah 20. Uji 19, 20, 29, 30, dan 31. Catat kasus batas yang akan gagal jika satu pembanding memakai `>` alih-alih `>=`.
 
 Jalankan `node 03-javascript-dasar/06-kondisi/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Gunakan suhu `30` sebagai data acuan untuk tes dan tampilkan hanya `Panas`. Setelah itu, periksa empat suhu lain secara manual. Tunjukkan perubahan hasil jika pembanding tepat batas ditulis sebagai `>`.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.06
+~~~
 
 ## Debugging
 

@@ -2,6 +2,12 @@
 
 **Prasyarat** · [12.02](../02-data-dan-routing/TEORI.md), cascade dan media query Modul 09.
 
+## Model mental — CSS build, pemeriksaan interaksi, dan biaya
+
+Pada gaya biasa, selector mencocokkan kelas dan cascade memutuskan deklarasi. Pada Tailwind, kandidat utility dari sumber dipetakan ke aturan CSS pada build. Class yang sudah lengkap seperti `text-red-700` dapat ditemukan. Jika membuat class dari string parsial, build mungkin tidak memiliki kandidat utuh. Petakan variasi ke string yang sudah lengkap, lalu gunakan DevTools untuk memeriksa rule hasil build sebelum menyimpulkan masalah ada pada komponen.
+
+Tes komponen mengamati perilaku dari API atau DOM simulasi. Playwright membuka browser dan dapat memeriksa navigasi, fokus serta respons HTTP. Kontras, zoom, pembaca layar dan performa perlu pengamatan yang sesuai. Dalam variasi mandiri, catat satu hasil di setiap tingkat. Gunakan peran dan label sebagai kontrak, periksa perubahan tanpa mengandalkan selector internal, dan simpan batas fixture. Setelah build, periksa ukuran aset dan uji sekali dari hasil build. Token pengguna dan data pribadi tetap berada di sistem yang mengelola akses. Style, status tersembunyi, dan penyaringan tampilan bukan pengganti validasi atau izin di server.
+
 ## Tutorial kecil — Bandingkan stylesheet dan utility
 
 Tulis deklarasi CSS biasa untuk grid satu kolom dengan `gap: .75rem`, lalu media query dua kolom. Di salinan Vite tambahkan plugin Tailwind dan impor `@import "tailwindcss";`. Ganti markup kartu dengan `className="grid gap-3 sm:grid-cols-2"` dan bandingkan computed styles pada viewport sempit dan lebar. Browser menjalankan CSS hasil build. Tailwind mendeteksi kandidat class dari berkas sumber, sehingga nama parsial yang dibentuk saat runtime bisa terlewat. Uji satu class fokus. Jelaskan biaya keputusan antara stylesheet sendiri dan utility pada banyak komponen.

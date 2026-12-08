@@ -2,9 +2,13 @@
 
 Bengkel komunitas membutuhkan program kecil yang menampilkan informasi pembukaan di terminal. Anggota baru juga harus dapat menjalankannya dengan membaca catatanmu.
 
+**Prasyarat** · Kamu dapat membuat dan menjalankan [program pertama](02-program-pertama.md), membuat [tautan Markdown](markdown-jurnal.md), dan membuktikan keluaran [Mini Project](04-mini-project.md).
+
 ## Briefing
 
 Buat `kartu-bengkel-saya.js` dan `PETUNJUK-BENGKEL-SAYA.md` dari berkas kosong di `01-orientasi`. Program menerima data melalui teks yang kamu tulis di sumber dan menghasilkan tiga baris pada satu kali eksekusi. Gunakan Node.js dan JavaScript dasar yang telah dipelajari.
+
+Anggota bengkel perlu menemukan nama, waktu buka, dan instruksi tanpa membaca kode. Kebutuhan fungsionalnya ialah menampilkan tiga informasi itu dalam urutan tetap. Kebutuhan kualitasnya ialah petunjuk yang bisa diulang dari akar akademi melalui satu perintah, memakai Node.js yang telah disiapkan. Simpan waktu sebagai teks sesuai format contoh. Ketika instruksi kosong, pertahankan baris ketiga agar susunan keluaran konsisten.
 
 | Posisi | Data contoh | Output untuk data contoh |
 | --- | --- | --- |

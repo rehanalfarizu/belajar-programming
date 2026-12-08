@@ -2,6 +2,12 @@
 
 **Prasyarat** · [PostgreSQL dan Final Project Modul 14](../../14-database-engineering/07-final-project.md), [React](../../12-frontend-engineering/01-reaktivitas/TEORI.md), dan [sesi HTTP](../../13-backend-engineering/03-sesi-dan-izin/TEORI.md).
 
+## Model mental — Ikuti kepemilikan data lintas layer
+
+Browser memegang field yang sedang diisi, status tampilan, dan representasi data yang berasal dari layanan. API memutuskan bentuk request serta otorisasinya. Repository mengeksekusi pembaruan yang sudah dibatasi. Basis data menjaga aturan unik ketika permintaan tiba bersamaan. Gunakan ID permintaan sintetis untuk mengikuti setiap tahap. Pada respons 201, periksa ID baru dan state yang dibaca kembali. Pada 409, periksa satu baris yang benar-benar tersimpan. Jika mendapatkan 400, lakukan pembacaan ulang untuk memastikan list tetap.
+
+Buat satu matriks dari kebutuhan sampai tes. Perhatikan apakah UI menampilkan data lama saat permintaan baru gagal. Tetapkan aturan dan buktikan pada browser. Rancang kondisi ketika server sudah berhasil menyimpan, tetapi browser kehilangan respons. Tentukan cara membaca sumber kebenaran dan menghindari efek ganda. [Studi SDLC](../../16-software-engineering/01-kebutuhan/SDLC.md) melacak kriteria ini sampai operasi.
+
 ## Tutorial kecil — Wujudkan data sampai ke layar
 
 Tulis kebutuhan “pemilik membuat satu pemesanan untuk setiap slot”. Gambar urutan pengguna → form → HTTP → handler → repository → database → HTTP → UI. Tentukan kontrak JSON POST dengan `title` dan `slot` bernilai `pagi` atau `siang`. Identitas berasal dari sesi. Query disiapkan dengan placeholder `$1`, `$2`, `$3` dan array nilai terpisah. Database menegakkan pasangan `(owner, slot)` yang unik.

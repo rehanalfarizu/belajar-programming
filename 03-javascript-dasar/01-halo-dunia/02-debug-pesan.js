@@ -1,2 +1,2 @@
 console.log("Baris pertama.");
-console.log("Baris kedua.);
+console.log("Baris kedua.");

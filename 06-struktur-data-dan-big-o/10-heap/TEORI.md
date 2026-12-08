@@ -35,6 +35,12 @@ Mulai dari heap minimum `[3,5,4]`. Sisipkan 2 terakhir. Induk memiliki indeks `M
 
 Untuk mengambil akar, pindahkan elemen akhir ke posisi akar. Turunkan dengan anak yang nilainya paling kecil jika ada pelanggaran. Uji satu elemen dan dua prioritas sama. Buktikan aturan melalui pasangan induk dan anak. Array heap dapat berbeda dari array terurut dan tetap dapat memilih akar minimum.
 
+## Eksperimen — Bedakan prioritas dari urutan total
+
+Buat dua array yang sah sebagai min-heap, misalnya `[1, 4, 2, 7]` dan `[1, 2, 4, 7]`. Periksa masing-masing hubungan induk-anak. Keduanya menemukan minimum 1. Array pertama tidak terurut global. Buat variasi yang membaca akar, memindah node terakhir ke akar, dan menukar dengan anak terkecil selama aturan gagal. Prediksi hasil setelah mengeluarkan akar dari heap satu elemen dan dari heap dengan dua anak bernilai sama.
+
+Untuk pekerjaan yang hanya memerlukan satu minimum, bandingkan pemindaian sekali dengan membangun heap. Untuk antrean yang menerima dan mengeluarkan prioritas berulang, catat jumlah pertukaran ketika jumlah data bertambah dan jelaskan batas tinggi pohon.
+
 ## Latihan mandiri
 
 Lengkapi `removeMinimum(heap)`. Input berupa array min-heap sah berisi hingga 100 bilangan bulat aman. Kembalikan minimum dan ubah array yang sama menjadi min-heap tanpa satu kemunculan minimum. Array kosong mengembalikan `undefined`. Simpan akar lama. Gunakan nilai terakhir untuk mengisi akar bila masih ada elemen. Turunkan nilai pengganti dengan membandingkan kedua anak yang tersedia dan menukarnya dengan anak terkecil jika perlu. Pertahankan duplikat dan hindari pengurutan seluruh array.

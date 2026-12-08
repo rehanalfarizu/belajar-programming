@@ -14,6 +14,12 @@ Dalam deklarasi `function calculateTotal(unitPrice, quantity)`, koma memisahkan 
 
 Bayangkan timbangan yang menerima barang lalu mengembalikan hasil ukur. Menampilkan angka pada layar dan memberikan angka kepada perhitungan berikutnya adalah dua kegiatan. Pemanggil dapat memakai hasil `return` untuk operasi lain. `console.log` hanya dipakai di luar fungsi ketika hasil perlu terlihat. Starter memakai `export` supaya berkas tes bisa memanggil fungsi. Pertahankan deklarasinya. Menjalankan starter sendiri memeriksa bahwa berkas dapat dibaca dan wajar jika terminal tidak mencetak apa pun.
 
+## Telusuri perpindahan nilai ke dan dari fungsi
+
+Saat pemanggil memberi lebar 3 dan tinggi 5, parameter pertama terikat pada 3 dan parameter kedua pada 5 untuk panggilan itu. Perkalian menghasilkan 15. `return` mengakhiri pekerjaan tersebut, lalu pemanggil bisa menyimpan nilainya, menghitung lagi, atau mencetaknya. Dengan jenis fungsi ini, panggilan berikutnya memiliki pasangan nilai baru.
+
+Pikirkan tes yang memerlukan hasil perhitungan tanpa tampilan. Jika fungsi hanya mencetak, pemanggil tidak memperoleh angka yang dibutuhkan. Jika fungsi mengembalikan angka, pengguna terminal tetap dapat melihat hasil melalui panggilan cetak di luar fungsi. Pemisahan ini berguna ketika perhitungan akan dipakai lagi, dan satu ekspresi langsung cukup jika pekerjaan hanya muncul sekali.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/09-fungsi` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/09-fungsi/percobaan-saya.js`.
@@ -57,6 +63,16 @@ Buat breakpoint pada baris return dan lihat **Call Stack**, yaitu susunan pemang
 Panitia membutuhkan fungsi `calculateArea(width, height)` untuk ukuran panjang dan lebar nonnegatif. Di `mandiri-saya.js`, kembalikan hasil sebagai angka dan tampilkan dari pemanggil. Uji `(3, 5)` dengan hasil 15, `(0, 5)` dengan hasil 0, dan `(2, 2)` dengan hasil 4. Tunjukkan perbedaan antara nilai yang dikembalikan dan tampilan.
 
 Jalankan `node 03-javascript-dasar/09-fungsi/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Panggil fungsi dengan pasangan `(3, 5)`, `(0, 5)`, dan `(2, 2)`. Cetak hasil dari pemanggil pada tiga baris `15`, `0`, dan `4`. Tes memeriksa keluaran. Tunjukkan sendiri di bagian mana `return` menyediakan nilai angka bagi pemanggil.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.09
+~~~
 
 ## Debugging
 

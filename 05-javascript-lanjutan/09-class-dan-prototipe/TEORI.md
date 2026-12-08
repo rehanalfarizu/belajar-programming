@@ -83,6 +83,12 @@ node --test 05-javascript-lanjutan/09-class-dan-prototipe/uji.test.mjs
 
 Starter yang belum dikerjakan menghasilkan kegagalan. Simpan jawaban, baca perbedaan hasil, lalu ulangi tes.
 
+## Praktikum — Pisahkan keadaan instance dari metode
+
+Buat pencatat A dengan stok 1 dan B dengan stok 2. Panggil `A.take(), A.take(), B.take()`. Harapannya `true`, `false`, `true`, dengan sisa A 0 dan B 1. Bandingkan `A.take === B.take` pada metode class biasa. Metode dapat dibagi lewat prototipe, sedangkan keadaan disimpan per instance. Pada salinan, coba `const take = A.take` lalu panggil fungsi. Periksa hubungan `this` dengan bentuk `A.take()`.
+
+Dalam variasi mandiri, buat kuota yang bisa dikembalikan ke nilai awal dan uji dua instance serta batas nol. Bandingkan class dengan closure dari 05.04.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/09-class-dan-prototipe/debug.mjs` dan catat hasil awal. Debug mencetak stok kedua tidak sesuai karena state global dibagi dua instance. Periksa deklarasi dan gunakan state per instance. Uji counter awal nol setelah memperbaiki.

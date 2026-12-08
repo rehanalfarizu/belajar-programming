@@ -14,6 +14,12 @@ Kita akan menghitung nilai tiga paket, masing-masing berisi barang dan kemasan. 
 
 Salah satu cara menggambarkan hasil parsing adalah *abstract syntax tree* atau AST. Buat simpul perkalian sebagai induk. Anak kirinya adalah simpul penjumlahan dengan dua nama di bawahnya, dan anak kanannya adalah `quantity`. Kurung menentukan bentuk pohon itu. Gambarkan apa yang berubah jika kurung dihapus. Pohon ini membantu menjelaskan struktur yang dievaluasi tanpa harus memakai alat parser tersendiri.
 
+## Baca pengelompokan sebelum menghitung
+
+Untuk data 1200, 3, dan 300, aturan biaya per unit menggabungkan 1200 dan 300 dahulu, kemudian mengalikan 1500 dengan 3. Aturan biaya per pesanan mengalikan 1200 dengan 3 dahulu, lalu menambahkan 300 satu kali. Kedua struktur bisa dipahami parser. Yang membedakan hasilnya adalah pengelompokan serta arti bisnis.
+
+Gambar pohon dengan operator terluar di puncak. Pada per unit, puncaknya perkalian. Pada per pesanan, puncaknya penjumlahan. Ketika hasil meleset tanpa error sintaks, bandingkan pohon ekspresi dengan aturan bisnis sebelum mengganti angka.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/12-tata-bahasa` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/12-tata-bahasa/percobaan-saya.js`.
@@ -65,6 +71,16 @@ Baca contoh, lalu pada berkas percobaanmu ubah `quantity` menjadi nol. Coba deng
 Di `mandiri-saya.js`, tulis fungsi `estimateTotal(unitPrice, quantity, packingFee)` untuk biaya kemasan per unit. Semua input bilangan bulat nonnegatif maksimal satu juta. Untuk 1200, 3, dan 300, hasilnya 4500. Kuantitas 0 menghasilkan 0. Buat variasi biaya per pesanan yang sudah dibuat dan uji dengan jumlah positif yang sama. Jelaskan peran kurung dalam mengubah makna.
 
 Jalankan `node 03-javascript-dasar/12-tata-bahasa/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Cetak hasil per unit untuk kuantitas 3 dan 0, lalu hasil variasi per pesanan untuk kuantitas 3. Harapannya `4500`, `0`, dan `3900` pada tiga baris. Buat jejak pengelompokan sebelum menguji.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.12
+~~~
 
 ## Debugging
 

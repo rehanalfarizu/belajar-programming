@@ -1,5 +1,17 @@
 # Audit struktur dan kurikulum
 
+## Audit penyempurnaan 6 Desember 2026
+
+Basis audit adalah `73030f5`, lampiran baru, naskah riwayat S1–S4 pada [spesifikasi utama](MASTER-SPECIFICATION.md), [peta](PETA-KURIKULUM.md), [matriks](CAKUPAN.md), template, dan pelajaran aktif. Inventaris membandingkan manifest sesi, jalur belajar, keberadaan contoh dan pengujian, serta sampel isi pada fondasi, software engineering, kualitas, operasi, dan capstone. Matriks mencatat kesenjangan yang ditemukan. Kedalaman tiap tutorial lama masih perlu diperiksa menurut urutan belajar.
+
+| Temuan | Bukti yang diperiksa | Tindakan |
+| --- | --- | --- |
+| Sesi variabel punya contoh yang bekerja, sementara tes lama mengarah ke `latihan.mjs`. | [Sesi 03.03](../03-javascript-dasar/03-variabel/TEORI.md), manifest, dan kontrak tes sebelumnya. | Pertahankan contoh dan latihan lama. Tambahkan teori, jejak dan PRIMM, serta [praktikum baru](../03-javascript-dasar/03-variabel/PRAKTIKUM.md) yang menguji berkas `.js` pelajar. |
+| Orientasi sudah mengajarkan satu instruksi, lalu membutuhkan model eksekusi dan penerimaan yang lebih jelas. | [Program pertama](../01-orientasi/02-program-pertama.md) dan [proyek penutup](../01-orientasi/05-final-project.md). | Jelaskan proses dari editor sampai terminal, kasus normal, tepi, diagnosis, dan kebutuhan proyek. |
+| Kebutuhan, refactoring, kualitas, dan operasi tersedia di beberapa modul. | Sesi 16.01–16.03, 17.01–17.03, 28.01 dan 28.03. | Hubungkan ke peta SDLC. Catat kebutuhan bab kelayakan, perbandingan proses, pemeliharaan, dan penghentian layanan sebelum status penuh. |
+| Berkas lokal menunjukkan aktivitas pelajar. | Ada perubahan contoh proses, berkas percobaan yang belum dilacak, dan `AGENTS.md` hilang dari salinan kerja. | Pulihkan `AGENTS.md` dari Git untuk memenuhi lampiran. Pertahankan byte berkas pelajar dan perubahan contoh proses. |
+
+
 Audit sebelum migrasi, 2026-12-03. Inventaris mencakup 208 berkas sumber dan dokumen milik proyek, termasuk berkas yang belum dilacak Git. Dua direktori dependensi npm terpisah diperiksa sebagai instalasi lab. Tidak ditemukan direktori pembelajaran kosong atau berkas sumber yang identik secara byte. Pemeriksaan isi mencakup perintah, target, kerja mandiri, prediksi, debugging, tes, tautan, progres, proyek, referensi dan pengaturan workspace.
 
 | Temuan awal | Bukti dan dampak | Penanganan |

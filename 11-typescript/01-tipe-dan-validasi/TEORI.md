@@ -25,6 +25,25 @@ node 11-typescript/01-tipe-dan-validasi/contoh.mts
 
 Jika `tsc` tidak ditemukan, jalankan `npm ci` pada folder lab dan periksa kembali perintah. Paket compiler adalah dependensi pengembangan lab.
 
+## Tutorial kecil — Buat pemeriksaan tipe dari berkas kosong
+
+Buat `label-saya.mts` dalam folder sesi. Tulis tiga baris berikut setelah menjalankan setup.
+
+```ts
+const initial: number = 2;
+const adjustment: number = 3;
+console.log(initial + adjustment);
+```
+
+Pada `initial: number`, titik dua menandai anotasi tipe. `2` adalah nilai JavaScript yang tetap ada saat program dijalankan. Dari akar akademi, uji kedua perintah berikut.
+
+```sh
+npm exec --offline --prefix 11-typescript/01-tipe-dan-validasi -- tsc --ignoreConfig --strict --noEmit --target es2022 --module nodenext 11-typescript/01-tipe-dan-validasi/label-saya.mts
+node 11-typescript/01-tipe-dan-validasi/label-saya.mts
+```
+
+Prediksi hasil bila `adjustment` berisi `"3"` dengan anotasi tetap `number`. Compiler harus menolak assignability string ke number, sedangkan Node yang menghapus tipe bisa mencetak `23`. Pulihkan angka lalu jalankan ulang. Jika menerima masukan nyata berupa teks, nyatakan apakah kontrak membolehkan konversi. Uji string kosong, 0, teks bukan angka, dan angka sah sebelum menggunakannya untuk kalkulasi.
+
 ## Latihan mandiri
 
 Isi [starter](latihan.mts) dengan fungsi `parseQuantity(value: unknown): number | null`. Kembalikan angka asli jika bilangan bulat aman nonnegatif, atau null untuk nilai di luar kontrak. Tunjukkan tipe hasil melalui guard. Gunakan pengecekan yang berjalan saat runtime. Tes memeriksa angka nol, nilai batas, dan string yang tampak numerik.

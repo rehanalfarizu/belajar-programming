@@ -12,6 +12,12 @@
 
 Bayangkan mengisi wadah sedikit demi sedikit. Jarak dari target harus berkurang jika jumlah awal belum cukup. Jika program selalu mengulang dengan keadaan yang sama, kondisi mungkin tidak pernah salah. Hentikan program percobaan dengan **Control+C** di terminal. Debugger membantu memeriksa dua putaran pertama tanpa menunggu program selesai.
 
+## Buktikan kemajuan menuju batas
+
+Pada kasus mengisi wadah, ada dua hal yang dijaga. Dosis harus positif agar volume bertambah, dan kondisi harus berhenti saat target sudah dicapai atau terlampaui. Dari 0 dengan dosis 4 dan target 10, volume bergerak 0, 4, 8, 12. Setelah 12, kondisi `volume < target` menjadi salah. Syarat `volume !== target` akan tetap benar karena deretnya tidak menyentuh 10.
+
+Untuk target 0, kondisi sudah salah sebelum putaran pertama. Periksa keadaan awal dan perubahan pada cabang `continue`. Keduanya membantu memastikan pengulangan berhenti. Batas waktu alat tes membantu mendeteksi program percobaan yang tidak selesai, tetapi akar masalah tetap harus ditemukan lewat jejak.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/08-perulangan-while` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/08-perulangan-while/percobaan-saya.js`.
@@ -66,6 +72,16 @@ do {
 Sebuah wadah kosong perlu terisi setidaknya 10 liter. Tambahkan 4 liter setiap putaran. Buat `mandiri-saya.js` dengan `while`. Cetak jumlah putaran dan volume akhir. Uji target 10, 8, dan 0. Target nonnegatif dan dosis positif. Catat kondisi berhenti yang tetap aman ketika volume pertama kali melampaui target.
 
 Jalankan `node 03-javascript-dasar/08-perulangan-while/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Gunakan target 10 dan dosis 4. Cetak jumlah putaran `3` lalu volume akhir `12` pada baris berbeda. Uji target 8 dan 0 melalui salinan serta jelaskan bagaimana syarat berhenti dievaluasi.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.08
+~~~
 
 ## Debugging
 

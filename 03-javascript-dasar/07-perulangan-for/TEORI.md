@@ -14,6 +14,12 @@ Dua titik koma di dalam tanda kurung `for` memisahkan tiga bagian kepala loop. K
 
 Bayangkan menghitung jarak beberapa perjalanan. Penghitung menunjukkan perjalanan keberapa yang sedang diproses. Akumulator menyimpan jarak total. Pisahkan keduanya supaya jejak bisa diperiksa.
 
+## Jaga jumlah putaran dan nilai yang terkumpul
+
+Untuk perjalanan dengan jarak tetap, setelah dua putaran akumulator harus memuat total dua jarak. Itu adalah invarian sederhana, yaitu pernyataan yang tetap benar pada titik tertentu setiap putaran. Sebelum putaran pertama, total 0 mewakili nol perjalanan. Setelah penambahan, penghitung dan total menggambarkan jumlah perjalanan yang sudah selesai.
+
+Dua cara memberi nomor dapat dipakai. Dari 1 sampai 4, badan berjalan pada 1, 2, 3, 4. Dari 0 sampai kurang dari 4, badan berjalan pada 0, 1, 2, 3. Keduanya empat putaran. Menggabungkan titik awal 0 dengan batas `<= 4` menambah satu putaran. Catat kondisi gagal pertama untuk memeriksa mana yang sesuai.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/07-perulangan-for` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/07-perulangan-for/percobaan-saya.js`.
@@ -57,6 +63,16 @@ Buat breakpoint pada baris penambahan total dengan mengklik margin kiri nomor ba
 Sebuah kurir melakukan 4 perjalanan, masing-masing sejauh 3 km. Buat `mandiri-saya.js` yang memakai loop `for` dan menampilkan satu total. Uji 4, 1, dan 0 perjalanan. Catat nilai penghitung saat syarat gagal. Jelaskan bukti bahwa 0 perjalanan tidak masuk badan loop.
 
 Jalankan `node 03-javascript-dasar/07-perulangan-for/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Empat perjalanan masing-masing 3 km harus mencetak `12` satu kali. Hitung 1 dan 0 perjalanan secara manual. Jelaskan apakah cetak berada di dalam atau setelah loop.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.07
+~~~
 
 ## Debugging
 

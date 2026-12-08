@@ -34,6 +34,18 @@ Refaktor tutorial bertahap berlaku untuk semua bidang. Cakupan dari S1–S4 teta
 
 ---
 
+## Penyempurnaan pedagogis dan engineering
+
+Lampiran pengguna **Unified Pedagogical and Engineering Refinement**, diterapkan 6 Desember 2026, SHA-256 `348aa36f875508b80cafc73ff20695b154ef54080db17a8931546ca87bb2f952`. Persyaratan cakupan S1–S4 tetap berlaku. [Matriks penyempurnaan](CAKUPAN.md#matriks-penyempurnaan-pedagogis-dan-engineering) menautkan setiap bagian lampiran ke lokasi, kriteria, bukti, dan kesenjangan.
+
+1. Tulis teori berbahasa Indonesia dengan konteks, kebutuhan, model mental, tata bahasa, makna, dan aliran eksekusi. Jelaskan istilah dan simbol saat dipakai, lalu berikan contoh, diagnosis, alternatif, trade-off, batas, dan rujukan yang sesuai. Bedakan bahasa pemrograman, markup, stylesheet, query, dan format data. Perdalam bahasa utama serta spesialisasi sesuai urutan. [Sumber metode dan rujukan resmi](research/REFERENSI.md#riset-penyempurnaan-pedagogis).
+2. Susun tutorial bernomor dengan satu tujuan dan contoh yang tumbuh dari berkas kosong. Terapkan PRIMM, mengingat aktif, latihan terarah, pengurangan bantuan, dan penguasaan bertahap lewat masalah serta proyek. Bedakan tes akademi, contoh, acuan, karya pelajar, dan diagnosis sengaja salah. [Template materi](templates/MATERI.md) dan [praktikum](templates/PRAKTIKUM.md).
+3. Ajarkan mekanisme sebelum abstraksi untuk framework, pustaka, runtime, ORM, dan alat yang telah disepakati. Bandingkan kontrak sederhana dengan abstraksi setelah memahami siklus hidup, konfigurasi, aliran data, pengujian, keamanan, performa, dan deployment. [Template framework](templates/FRAMEWORK.md).
+4. Susun SDLC dari kebutuhan dan kelayakan sampai pemeliharaan serta penghentian layanan. Hubungkan prinsip pemrograman, struktur kode, pattern, kualitas, dan keputusan engineering ke masalah nyata. Ukur Big O, pertumbuhan data, dan performa. Latih infrastruktur dan pemulihan secara lokal. Pertahankan bidang security defensif, Rust, AI, karier, dan capstone. [Template proyek](templates/PROYEK.md).
+5. Pisahkan kesiapan teknis, kesiapan pedagogis, dan penguasaan pelajar. Buktikan satu sesi JavaScript dasar sebagai patokan, lalu perbaiki sesi wajib paling awal yang masih kurang. Pertahankan satu pintu masuk dan pekerjaan pelajar. Gunakan [peta](PETA-KURIKULUM.md), [status pembangunan](BUILD-STATUS.md), dan [checkpoint](NEXT-ACTION.md) yang sudah ada.
+
+---
+
 ## S1
 
 # MASTER PROMPT

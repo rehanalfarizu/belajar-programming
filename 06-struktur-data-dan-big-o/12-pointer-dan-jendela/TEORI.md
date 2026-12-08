@@ -37,6 +37,12 @@ Pada `[1,2,4,7]` dengan target 6, jumlah ujung pertama 8. Karena array terurut, 
 
 Untuk jendela dua elemen, mulai dari `1+2`. Tambahkan nilai yang masuk dan kurangi nilai yang keluar. Jejak jumlahnya `3`, `6`, `11`. Pada salinan, hilangkan pengurangan dan tandai titik menyimpang. Coba jendela sepanjang daftar dan daftar yang lebih pendek dari jendela.
 
+## Eksperimen — Cari alasan langkah yang aman
+
+Pada daftar urut `[1, 2, 4, 7]`, target 6. Tulis pasangan pertama serta alasan indeks kanan boleh digeser. Lalu coba dataset tidak urut `[4, 1, 7, 2]` dan cek asumsi yang rusak. Jika harus mengembalikan indeks awal, simpan posisi asli saat mengurutkan salinan. Ukur biaya pengurutan serta pencarian bersama.
+
+Untuk jendela ukuran tetap, uji input dengan seluruh nilai negatif. Maksimum harus berasal dari jendela nyata, sehingga inisialisasi 0 bisa menghasilkan jawaban yang tidak pernah muncul. Bandingkan dengan menjumlah ulang tiap jendela dan catat jumlah operasi saat ukuran jendela bertambah.
+
 ## Latihan mandiri
 
 Lengkapi `maxWindowTotal(values, size)`. Values adalah array padat, hingga 100 integer dengan nilai absolut maksimal satu juta. Size integer dari 0–100. Kembalikan jumlah terbesar dari jendela berukuran size yang bersebelahan. Kembalikan `null` bila size nol atau lebih panjang daripada values. Gunakan jumlah yang diperbarui saat jendela bergeser. Pertahankan input dan dukung semua nilai negatif.

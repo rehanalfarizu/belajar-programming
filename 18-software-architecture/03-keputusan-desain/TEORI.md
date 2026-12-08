@@ -8,6 +8,8 @@ Bandingkan satu deployment berlapis, modular monolith dengan worker, dan microse
 
 Buat ADR dengan konteks, dua opsi, keputusan, konsekuensi, dan tanda yang memicu tinjauan ulang. Latih diagram komponen dengan arah data, batas jaringan, lokasi otorisasi, dan tempat observability. Atur timeout, retry terbatas, dan kebijakan limpahan berdasarkan bukti. Pikirkan migrasi schema yang dapat dilakukan sambil melewati dua versi aplikasi.
 
+Buat keputusan dengan [bukti kebutuhan dan biaya pilihan desain](PILIHAN-DESAIN.md). Kerjakan [studi pattern](PATTERN.md) untuk membandingkan bentuk kode sederhana dan pilihan struktural, perilaku, akses data, serta keandalan.
+
 **Mandiri** · Uji satu skenario worker tertinggal. Tentukan apakah kolom status boleh ditampilkan atau harus menunjukkan keterlambatan. Pilih metrik untuk mengukur dan titik verifikasi. **Selesai jika** desain menunjukkan invariant, cara gagal, biaya operasi, dan keputusan yang dapat dibalik. Jalankan `node --test 18-software-architecture/02-data-dan-kegagalan/uji.test.mjs`.
 
 **Langkah berikutnya** · [Mini Project — Putuskan batas pemesanan](../04-mini-project.md).

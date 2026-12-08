@@ -98,6 +98,12 @@ Simpan perubahan sebelum menguji lagi. Tes pada starter kosong diharapkan gagal.
 
 Jalankan `node 05-javascript-lanjutan/03-penanganan-error/debug.mjs`. Kode menyamarkan error data sebagai error parsing. Temukan lokasi `try` yang mencakup terlalu banyak langkah. Perbaiki pada salinan lalu periksa beda kategori untuk JSON rusak dan stok negatif. Jika stack trace panjang, mulai dari baris latihan terakhir yang kamu kenali.
 
+## Pilih pemilik pesan dan pemulihan
+
+Buat tabel dengan kolom operasi, kategori error, respons bagi pengguna, data diagnostik yang boleh dicatat, dan efek yang sudah terjadi. Pembaca berkas menangani kegagalan akses seperti `ENOENT`. Parser menandai format yang rusak. Aturan domain menolak nilai yang tidak sesuai. Entry point memilih pesan dan status keluar agar pemanggil tahu apakah pekerjaan berhasil. Simpan penyebab internal secukupnya untuk diagnosis.
+
+Pada salinan, jalankan JSON sah dengan stok `-1` melalui blok `try` yang terlalu luas. Catat bagaimana kesalahan nilai berubah menjadi dugaan format rusak. Persempit `try` ke operasi parsing dan ulangi dengan stok nol, negatif, teks JSON rusak, dan payload `null`. Rancang kapan fungsi perlu meneruskan error yang belum dipahaminya. Tunjukkan satu tes yang membedakan kegagalan saat input rusak dari keberhasilan pada nilai nol.
+
 ## Bukti penguasaan
 
 Buktikan perbedaan dokumen rusak, angka nol, nilai salah tipe, dan nilai di luar rentang. Jelaskan di level mana error sebaiknya diterjemahkan untuk pengguna CLI. Catat output, penjelasan, tingkat bantuan, dan tes di [jurnal](../../30-progres-belajar/JURNAL.md).

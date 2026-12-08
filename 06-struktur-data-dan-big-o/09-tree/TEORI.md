@@ -36,6 +36,12 @@ Buat akar 8, anak kiri 4, dan anak kanan 12. Tulis kunjungan `kiri, node, kanan`
 
 Susun nilai yang sama menjadi pohon miring dan hitung perbandingan. Letakkan 15 di kiri akar pada salinan yang melanggar kontrak. Jalankan pencarian 15 dan jelaskan perbedaan “ada secara fisik” dan “dapat ditemukan jika mengandalkan urutan BST”.
 
+## Eksperimen — Tinggi pohon mengubah biaya
+
+Gambar BST berisi kunci 1 sampai 7 dalam dua versi. Versi pertama berakar 4 dengan anak 2 dan 6 serta daun 1, 3, 5, dan 7. Versi kedua memasukkan kunci menaik ke tree yang selalu menaruh nilai lebih besar ke kanan. Hitung panjang jalur ke 7, kedalaman maksimum, dan banyak node yang diperiksa untuk kunci 8. In-order pada kedua versi sama, walau biaya pencarian berbeda. Pada tree dengan tinggi sebanding jumlah node, pencarian terburuk tumbuh linear.
+
+Pada tugas mandiri, jelaskan apakah operasi baca, insert, atau keluaran terurut membenarkan struktur tambahan. Uji bahwa seluruh kunci tetap dapat dijangkau setelah bentuk diubah.
+
 ## Latihan mandiri
 
 Lengkapi `hasKey(root, target)`. Input adalah BST hingga 100 node dengan nilai integer unik pada `key`, serta `left` dan `right` berupa node atau `null`. Kembalikan boolean. Hentikan saat cocok atau saat jalur habis. Gunakan aturan BST untuk memilih satu cabang pada tiap node. Pertahankan seluruh node.

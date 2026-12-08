@@ -14,6 +14,12 @@ Pada literal `[2000, 3500]`, tanda kurung siku membungkus daftar dan koma memisa
 
 Bayangkan rak bernomor mulai nol. Nomor slot memberi posisi, sementara jumlah slot memberi batas. Nilai `const` pada nama array mencegah nama diarahkan ke array lain. Isi array tetap dapat berubah. Untuk latihan ini, hanya baca input.
 
+## Lacak daftar sebelum dan sesudah dipindai
+
+Loop membaca satu elemen setiap putaran. Dengan daftar `[1500, 0, 2500]`, indeks 0 berisi 1500, indeks 1 berisi 0, lalu indeks 2 berisi 2500. Total berubah 0, 1500, 1500, 4000. Slot bernilai nol tetap merupakan elemen, sehingga putarannya berjalan walaupun total tidak berubah. Setelah posisi 2, syarat `indeks < length` berhenti.
+
+Untuk daftar kosong, jumlah awal 0 sudah merupakan hasil. Membaca slot setelah daftar berakhir biasanya memberi `undefined`. Ketika nilai itu ditambahkan sebagai angka pada contoh ini, hasilnya dapat menjadi `NaN`. Cek batas, lalu bedakan perubahan pada total dari perubahan terhadap isi array. Membaca input saja cukup untuk kebutuhan rekap.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/10-array` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/10-array/percobaan-saya.js`.
@@ -58,6 +64,16 @@ Ubah salinanmu sehingga berisi satu angka. Amati `index` dan `prices.length` di 
 Bendahara menerima daftar rupiah bulat nonnegatif. Buat `sumPrices(prices)` dalam `mandiri-saya.js`. Hasil `[1500, 0, 2500]` adalah 4000. Uji `[]` dan `[1500]`. Cetak daftar sebelum dan sesudah panggilan untuk memastikan data awal tetap. Jelaskan batas indeks dan alasan fungsi mengembalikan 0 saat daftar kosong.
 
 Jalankan `node 03-javascript-dasar/10-array/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Cetak hasil perhitungan untuk tiga daftar sesuai urutan soal. Keluaran tes adalah `4000`, `0`, dan `1500`. Pada salinan percobaan, catat daftar sebelum dan sesudah pemanggilan untuk menunjukkan bahwa isi aslinya tetap sama.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.10
+~~~
 
 ## Debugging
 

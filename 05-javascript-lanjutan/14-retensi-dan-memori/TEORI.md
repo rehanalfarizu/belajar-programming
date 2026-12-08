@@ -63,6 +63,12 @@ Implementasikan `createHistory(limit)`. Limit adalah bilangan bulat dari 0 sampa
 node --test 05-javascript-lanjutan/14-retensi-dan-memori/uji.test.mjs
 ```
 
+## Praktikum — Buktikan batas dari API publik
+
+Isi riwayat kapasitas 3 dengan `A`, `B`, `A`, dan `C`. Prediksi snapshot di setiap tahap. Snapshot terakhir berisi `B`, `A`, dan `C`. Mutasi snapshot itu lalu minta lagi dan periksa bahwa data store bertahan. Uji dua riwayat, kapasitas 0, serta banyak penambahan.
+
+Dalam variasi, pertahankan hanya ID unik terbaru. Putuskan apakah mencatat ID lama memindahkannya ke akhir. Uji perilakunya. Bandingkan jumlah entri dari API dengan heap proses. Heap juga dipengaruhi garbage collection serta data lain, jadi gunakan beberapa siklus beban sejenis untuk menyelidiki kebocoran.
+
 ## Debugging dan evaluasi
 
 Jalankan `node 05-javascript-lanjutan/14-retensi-dan-memori/debug.mjs`. Log menampilkan tiga entri ketika hanya dua entri terakhir dibutuhkan. Telusuri kapan panjang melewati batas. Pada salinan file, perbaiki langkah penyimpanan dan uji batas dua, satu, dan nol.

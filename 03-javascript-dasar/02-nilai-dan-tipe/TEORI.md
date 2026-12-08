@@ -12,6 +12,19 @@ Literal adalah nilai yang ditulis langsung. `"7"` adalah string, `7` adalah numb
 
 Bayangkan formulir. Nama ditulis sebagai teks, jumlah barang sebagai angka, dan status pesanan sebagai ya atau tidak. Output terminal bisa membuat `"7"` dan `7` terlihat sama. Operator `typeof` ditulis sebelum nilai dan menghasilkan nama tipe dalam bentuk string. Dalam `console.log(typeof "7")`, JavaScript mengevaluasi `typeof "7"` dahulu, lalu mencetak hasil `string`. Sebagai perilaku historis, `typeof null` menghasilkan `"object"`, meski `null` adalah nilai primitif. Simpan perbandingan nilai langsung untuk sesi operator.
 
+## Bentuk yang terlihat dan nilai yang dipakai
+
+Tipe menjawab operasi apa yang masuk akal bagi suatu nilai. Kode rak seperti `"0042"` perlu mempertahankan nol di depan. Menyimpannya sebagai number dapat menghilangkan bagian identitas itu. Jumlah barang cocok sebagai number jika akan dihitung. Bila ada status, pilih Boolean untuk keputusan ya atau tidak, lalu tetapkan arti tersendiri bagi data yang belum tersedia.
+
+| Keadaan | Contoh yang sesuai | Alasan |
+| --- | --- | --- |
+| Isian tersedia, tanpa isi | `""` | Nilainya string dengan panjang nol. |
+| Keputusan sudah ditetapkan | `false` | Nilainya Boolean dan menyatakan keputusan salah. |
+| Tidak berlaku menurut kontrak | `null` | Pengirim sengaja menyampaikan ketiadaan. |
+| Nilai belum diberikan | `undefined` | Program belum mendapat nilai dari tempat yang dibaca. |
+
+Bentuk keluaran terminal membantu pengamatan awal. `typeof` memberi informasi tambahan, dan kontrak data menjelaskan arti nilai. Uji `typeof null` sebagai kasus khusus. Jelaskan mengapa satu hasil operator saja belum cukup untuk menafsirkan keputusan bisnis.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/02-nilai-dan-tipe` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/02-nilai-dan-tipe/percobaan-saya.js`.
@@ -59,6 +72,16 @@ Ubah `"7"` menjadi `7` pada pemanggilan `typeof` di salinanmu dan jalankan ulang
 Operator perlu membaca jenis tiga nilai dari formulir fiktif. Gunakan `"42"`, `42`, dan `false`. Cetak `string`, `number`, `boolean` dari pemeriksaan tipe dalam urutan itu, lalu tampilkan `null` dan `undefined` pada dua baris tersendiri. Kerjakan di `mandiri-saya.js`. Uji varian string kosong `""`; jelaskan mengapa tetap bertipe string dan apa yang berubah bila memakai `"false"`.
 
 Jalankan `node 03-javascript-dasar/02-nilai-dan-tipe/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Gunakan data formulir awal. Harapannya `string`, `number`, `boolean`, `null`, dan `undefined`, masing-masing satu baris. Periksa variasi string kosong secara manual dan catat perbedaan antara nilai dan tipe.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.02
+~~~
 
 ## Debugging
 

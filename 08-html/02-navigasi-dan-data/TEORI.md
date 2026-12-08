@@ -2,6 +2,20 @@
 
 **Prasyarat** · [08.01](../01-dokumen/TEORI.md). Gunakan alamat relatif seperti pada Modul 02.
 
+## Cara browser menemukan tujuan dan membentuk hubungan
+
+Tautan `<a href="jadwal.html#sore">Jadwal sore</a>` terdiri dari teks bernama, alamat, dan fragmen. Alamat relatif diarahkan dari lokasi dokumen yang sedang dibuka. `./` menunjukkan folder yang sama dan `../` folder induk. Alamat penuh juga menetapkan skema dan host. Fragmen minta browser menemukan `id` yang bersesuaian setelah dokumen dibuka. Anchor tanpa `href` kehilangan fungsi navigasi bawaan. Tulis teks tautan yang menjelaskan tujuannya agar pembaca dapat memilih dari daftar tautan.
+
+`src` meminta sumber yang akan disertakan, seperti gambar. `href` pada anchor memberi tujuan saat pengguna mengaktifkan tautan. Jika gambar menyampaikan informasi, pilih deskripsi berdasarkan fungsi pada halaman. Denah dapat membutuhkan penjelasan singkat arah dan informasi penting tertulis di dekatnya. `figcaption` memberi konteks kepada semua pembaca. `alt` mengisi peran gambar ketika gambar tidak bisa dilihat. Gambar dekoratif memakai `alt=""`. Jika gambar dipakai sebagai satu-satunya isi tautan, nama yang dibaca harus menjelaskan tujuan tautan.
+
+Tabel mencatat hubungan antar-sel. `caption` memberi nama, `thead` mengelompokkan baris kepala, `tbody` menampung isi, `tr` membentuk baris, `th` menandai kepala, dan `td` menyimpan nilai. `scope="col"` menghubungkan kepala dengan sel data di kolomnya. `scope="row"` menamai baris. Tambahkan kepala sesuai arah pembacaan, misalnya pembaca harus bisa menghubungkan “Ruang A”, “Waktu”, dan “09.00” saat berpindah sel. Gunakan CSS untuk menata panel yang tidak mempunyai hubungan tabular.
+
+| Percobaan pada salinan | Prediksi sebelum mencoba | Pengamatan |
+| --- | --- | --- |
+| Ubah `href="#jadwal"` menjadi `href="#hilang"` | Alamat mendapat fragmen baru tanpa target yang dapat dituju. | Periksa fragmen dan ID dari Elements. |
+| Ubah `src` tetapi pertahankan `alt` | Gambar gagal dimuat dan teks alternatif tetap tersedia. | Periksa nama di panel aksesibilitas. |
+| Ganti `th scope="col"` dengan `td` | Tampilan sel tetap ada, semantik kepala berubah. | Bandingkan struktur tabel di Accessibility Tree. |
+
 ## Tutorial kecil — Pindah ke bagian dan berkas lain
 
 Buat `jadwal-saya.html` di `08-html/02-navigasi-dan-data`. Mulai dari dokumen sah, lalu tambahkan `<h2 id="jadwal">Jadwal hari ini</h2>` dalam `main`. Dalam `nav` sebelum `main`, ketik `<a href="#jadwal">Buka jadwal ruang</a>`. `id` memberi nama unik dalam dokumen dan fragmen `#jadwal` menjadi tujuan. Buka di browser, tekan Tab hingga fokus pada tautan, lalu tekan Enter. Tambahkan tautan `../01-dokumen/contoh.html`. Prediksi ke mana browser berjalan dari posisi berkas sekarang. Uji satu alamat salah dan perbaiki dari lokasi aktual file.
@@ -19,3 +33,5 @@ Tulis `table`, `caption`, `thead` dan `tbody`. Pada satu baris `tr` di kepala, g
 **Langkah berikutnya** · [08.03 — Hubungkan label dan masukan pengguna](../03-formulir/TEORI.md).
 
 **Rujukan** · [R26](../../.internal/research/REFERENSI.md#r26), [R27](../../.internal/research/REFERENSI.md#r27).
+
+[Pohon keputusan alternatif gambar W3C WAI](https://www.w3.org/WAI/tutorials/images/decision-tree/), [tabel data W3C WAI](https://www.w3.org/WAI/tutorials/tables/).

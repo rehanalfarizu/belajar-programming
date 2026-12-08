@@ -14,6 +14,12 @@ Pada baris itu, `console` dan `log` adalah identifier atau nama pengenal. Nama `
 
 Bayangkan dua pesan yang dikirim ke papan pengumuman. Baris kedua dijalankan setelah pertama dalam contoh sinkron ini. Komentar yang dimulai `//` ditujukan untuk pembaca kode. Node melewatinya. Saat tanda kutip rusak, Node gagal membaca sintaks sebelum menjalankan kedua instruksi.
 
+## Bagaimana satu baris menjadi keluaran?
+
+Setelah menerima alamat berkas, Node membaca sumber dan JavaScript membentuk struktur instruksinya. Pada `console.log("Halo, dunia!");`, nilai teks disiapkan dahulu, lalu operasi dipanggil dengan nilai itu. Keluaran terlihat karena pemanggilan memiliki efek pada terminal. Pada instruksi kedua, proses yang sama diulang dengan nilai baru. Perbedaan ini penting ketika kelak sebuah fungsi hanya mengembalikan hasil dan bagian lain yang menampilkannya.
+
+Kesalahan sintaks dan kesalahan saat eksekusi muncul pada tahap berbeda. Kutip tanpa pasangan membuat sumber gagal dibaca. Jika sumber dapat dibaca tetapi sebuah nama yang dipakai tidak terdefinisi, program bisa sudah mencetak instruksi sebelumnya. Coba prediksi urutan gejalanya pada salinan sederhana sebelum membaca nomor baris.
+
 ## Tutorial kecil — Bangun contoh dari berkas kosong
 
 Buat `percobaan-saya.js` di `03-javascript-dasar/01-halo-dunia` dari Explorer. Simpan dengan **⌘S** setiap kali menguji. Dari akar akademi, jalankan `node 03-javascript-dasar/01-halo-dunia/percobaan-saya.js`.
@@ -57,6 +63,16 @@ Di berkas percobaanmu, ganti hanya isi kutip pada satu baris, simpan, lalu jalan
 Sebuah loket perlu menampilkan `Pendaftaran dibuka.` lalu `Ambil nomor.`. Buat `mandiri-saya.js` di folder ini. Cetak dua baris persis, sisipkan satu komentar yang menerangkan satu asumsi. Uji versi dengan baris kedua berisi string kosong. Periksa jumlah dan urutan, lalu pulihkan teks awal. Jelaskan mengapa komentar bisa dipindah tanpa mengubah output.
 
 Jalankan `node 03-javascript-dasar/01-halo-dunia/mandiri-saya.js` dari akar akademi. Simpan prediksi, keluaran, dan alasan satu kasus dalam jurnal.
+
+### Cek keluaran dari berkasmu
+
+Jalankan tes setelah memulihkan data loket. Harapannya dua baris, `Pendaftaran dibuka.` dan `Ambil nomor.`. Tes membaca keluaran, dan keberadaan serta kegunaan komentar diperiksa dengan membaca kodemu.
+
+Dari akar akademi, jalankan pemeriksaan terhadap `mandiri-saya.js` yang kamu buat.
+
+~~~sh
+node 03-javascript-dasar/uji-latihan.mjs 03.01
+~~~
 
 ## Debugging
 

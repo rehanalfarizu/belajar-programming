@@ -8,7 +8,7 @@ Relawan mengatakan “pengunjung boleh memesan selama tersedia”. Tanyakan siap
 
 Buat tabel masukan dan harapan untuk 0, 3 dan 4 saat kapasitas 3. Ketik fungsi dalam file `kutip-saya.mjs` dengan satu guard dahulu. Simpan dan uji nol. Tambahkan guard kapasitas, lalu cabang sukses. Pakai [kontrak pembanding](kontrak.mjs) setelah memenuhi kasus. `node 16-software-engineering/01-kebutuhan/kontrak.mjs` menghasilkan dua penolakan dan satu penerimaan dalam urutan input, dengan 3 diterima dan total 6000.
 
-SDLC menghubungkan pemahaman masalah, desain, implementasi, pengujian, serah terima, operasi, dan pemeliharaan. Dalam iterasi kecil, satu hasil diuji sebelum kebutuhan berikutnya ditambahkan. Kontrak fungsional menjelaskan perilaku. Kebutuhan kualitas berisi batas atau ukuran, misalnya “respons pada fixture lokal dapat diperiksa pada ukuran 100 pemesanan” beserta lingkungan, input dan metode.
+Ikuti [jalur SDLC reservasi ruang](SDLC.md) untuk melacak kriteria ini dari studi kelayakan hingga penghentian layanan. Kerjakan praktikum kamera di akhir jalur untuk membuktikan kamu dapat memindahkan cara kerja ke kasus lain.
 
 **Mandiri** · Ubah kebutuhan menjadi pemesanan dengan biaya kelompok. Tuliskan kasus ambigu tepat pada batas diskon, tetapkan keputusan, dan tunjukkan cara menolaknya melalui tes jika aturan berubah. **Selesai jika** setiap aturan punya bukti penerimaan dan perubahan kontrak dapat ditelusuri melalui kebutuhan dan test. Uji pembanding `node --test 16-software-engineering/01-kebutuhan/uji.test.mjs`.
 

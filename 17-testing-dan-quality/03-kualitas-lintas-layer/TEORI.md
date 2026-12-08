@@ -10,6 +10,8 @@
 
 Jalankan `npm test --prefix 12-frontend-engineering/01-reaktivitas` untuk komponen. Untuk browser gunakan Playwright sesuai Modul 12. Jika browser belum bisa dijalankan, catat batas itu sebagai hasil lingkungan, dan lakukan pemeriksaan yang tersedia. **Mandiri** · Buat matriks lima jenis tes untuk aplikasi Modul 15. Pilih satu kontrak yang cocok untuk tiap jenis tes. Selesai jika kamu dapat menjelaskan cakupan, bukti, biaya pemeliharaan, dan failure modes yang tersisa.
 
+Gunakan [atribut kualitas yang bisa dibuktikan](ATRIBUT-KUALITAS.md) untuk menurunkan kasus dari risiko, batas mutu, dan lingkungan sebelum menyusun matriks mandiri.
+
 **Langkah berikutnya** · [Mini Project — Bukti dari tiga tingkatan](../04-mini-project.md).
 
 **Rujukan** · [R24](../../.internal/research/REFERENSI.md#r24), [R27](../../.internal/research/REFERENSI.md#r27), [Playwright](https://playwright.dev/docs/writing-tests).

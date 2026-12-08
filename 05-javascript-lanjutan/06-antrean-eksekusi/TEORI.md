@@ -77,6 +77,12 @@ node --test 05-javascript-lanjutan/06-antrean-eksekusi/uji.test.mjs
 
 Simpan perubahan sebelum menguji lagi. Tes pada starter kosong diharapkan gagal.
 
+## Praktikum — Amati tiga titik tanpa menebak jeda
+
+Gunakan array dalam salinan untuk merekam log. Ambil snapshot segera setelah memanggil fungsi. Pada titik itu, siapkan pengamatan hanya berisi `sinkron`. Setelah `await` terhadap Promise yang dikembalikan fungsi, harapannya `sinkron`, `microtask`, `timer`. Hubungkan tes ke penyelesaian pekerjaan. Waktu timer nol hanya menyatakan penundaan minimum. Beban mesin dapat menggeser waktu callback.
+
+Kemudian jalankan dua panggilan fungsi yang sama dengan reporter terpisah. Periksa urutan internal masing-masing dan bahwa tiap Promise memenuhi hasilnya sesudah reporter miliknya menerima `timer`. Variasi mandiri adalah merekam perubahan status sebuah pencetak antrean fiktif, lalu menunjukkan satu tes yang gagal jika status selesai diumumkan sebelum callback akhir.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/06-antrean-eksekusi/debug.mjs`. Berkas debug mengeluarkan teks bernama microtask terlalu dini. Cek apakah kode mengirim sebuah fungsi atau nilai hasil pemanggilan. Jalankan ulang hingga `akhir` dicetak sebelum `microtask`. Bila timer tampak lambat, periksa perbedaan urutan dan durasi pengukuran.

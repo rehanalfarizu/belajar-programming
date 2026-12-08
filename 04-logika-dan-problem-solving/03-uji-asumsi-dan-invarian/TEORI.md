@@ -12,6 +12,14 @@ Operator perlu mengetahui berapa jenis barang yang memenuhi ambang stok. Kontrak
 
 Invarian adalah keadaan yang tetap benar pada titik yang sama di setiap iterasi. Setelah memproses k item, penghitung harus sama dengan banyak item yang memenuhi syarat di antara k item pertama. Untuk daftar kosong, penghitung awal nol. Saat sebuah nilai tepat di batas, aturan `>=` memasukkannya. Contoh penyangkal adalah data yang menunjukkan sebuah dugaan keliru. Gunakan satu contoh kecil untuk merancang tes sebelum memperbaiki logika.
 
+## Model mental — Bukti setiap putaran dan satu kasus yang membantah
+
+Asumsi menjelaskan apa yang harus benar sebelum program mulai, seperti semua nilai berbentuk bilangan bulat aman. Invarian loop adalah pernyataan yang tetap benar pada titik yang sama setiap kali putaran, misalnya “penghitung sama dengan jumlah nilai yang memenuhi ambang dari bagian daftar yang sudah dibaca”.
+
+Buktikan dari tiga titik. Awalnya bagian yang sudah dibaca kosong dan penghitung nol. Pada satu putaran, nilai berikutnya menambah penghitung satu jika memenuhi syarat, sehingga pernyataan masih benar untuk bagian yang lebih panjang. Setelah loop berhenti, bagian yang sudah dibaca adalah seluruh daftar. Bukti memerlukan alasan loop berhenti. Pada loop yang maju satu indeks, jarak dari indeks ke panjang daftar berkurang satu setiap putaran.
+
+Contoh penyangkal memperlihatkan satu masukan sah yang membuat klaim gagal. Jika syarat seharusnya minimal 3, daftar berisi satu angka 3 memisahkan pembanding inklusif dari eksklusif. Daftar berisi angka 4 membuat keduanya lulus. Untuk membedakan “hitung catatan” dari “jumlahkan nilai”, satu nilai 5 menghasilkan 1 menurut hitungan dan 5 menurut penjumlahan. Pilih kasus yang membedakan perilaku dengan penyebab sesedikit mungkin.
+
 ## Tutorial kecil — Dari logika ke program
 
 Buat `percobaan-saya.js` di `04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian`. Simpan perubahan dan jalankan `node 04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian/percobaan-saya.js` dari akar akademi setiap kali memeriksa hasil.
@@ -53,6 +61,8 @@ Tulis pseudocode mulai penghitung 0, baca satu nilai, tambahkan 1 hanya saat mem
 Di `mandiri-saya.js`, tulis `countAtLeast(values, minimum)` untuk daftar bilangan bulat aman dan ambang inklusif, dengan duplikat dihitung satu per satu. Uji daftar `[2, 3, 3]` pada batas 3, daftar kosong, dan satu bilangan negatif yang sesuai batas. Pertahankan data awal. Buat satu penyangkal minimum terhadap pembanding yang mengabaikan nilai tepat batas.
 
 Jalankan `node 04-logika-dan-problem-solving/03-uji-asumsi-dan-invarian/mandiri-saya.js`. Catat prediksi dan hasil. Buat pemeriksaan [seperti pada Modul 03](../../03-javascript-dasar/14-pemeriksaan-perilaku.md) untuk satu kasus batas.
+
+Cetak tiga nilai untuk `[2, 3, 3]` dengan batas 3, daftar kosong dengan batas 3, dan `[-2]` dengan batas −2. Harapannya `2`, `0`, dan `1`. Pada salinan, uji juga bahwa pembanding eksklusif salah untuk satu nilai yang sama dengan ambang. Jalankan `node 04-logika-dan-problem-solving/uji-latihan.mjs 04.03` dari akar akademi untuk memeriksa keluaran berkas kerja. Tulis jejak dan bukti input tetap secara terpisah.
 
 ## Debugging
 

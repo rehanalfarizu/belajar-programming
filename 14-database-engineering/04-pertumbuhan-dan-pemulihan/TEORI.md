@@ -8,6 +8,8 @@ Ukur `pg_relation_size` untuk tabel, `pg_indexes_size` untuk indeks, dan `pg_tot
 
 `VACUUM` membuat ruang dari versi baris mati dapat digunakan kembali. Autovacuum menjalankan pemeliharaan secara otomatis sesuai aturan. Periksa statistik dan query tertahan sebelum menyimpulkan indeks atau tabel bengkak. Jangan memaksa `VACUUM FULL` pada layanan tanpa memahami lock dan biaya. Suatu log atau arsip memiliki aturan retensi sendiri. Replikasi mengirim perubahan ke salinan layanan. Backup terpisah dan latihan restore membantu menghadapi penghapusan atau kehilangan data yang juga bisa direplikasi.
 
+Kerjakan [diagnosis pertumbuhan](DIAGNOSIS-PERTUMBUHAN.md) dengan fixture bertahap untuk menghubungkan heap, pertumbuhan indeks, churn pembaruan, retensi, dan kapasitas.
+
 ## Tutorial kecil — Coba partisi dan arsip dari fixture
 
 ```sh

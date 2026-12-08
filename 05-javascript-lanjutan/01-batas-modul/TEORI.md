@@ -16,6 +16,12 @@ Pada `import { isLowStock } from './stok.mjs';`, kurung kurawal memilih ekspor b
 
 Mulai dari satu berkas selama alur masih pendek. Pemisahan ini layak saat aturan akan diuji atau dipakai dari dua alur. Biayanya adalah file tambahan dan kontrak antarmodul. KISS berarti pilih bentuk sederhana yang memenuhi kebutuhan. YAGNI berarti tambah kemampuan saat kebutuhannya ada. DRY membantu menghindari duplikasi aturan bisnis. SOLID adalah sekumpulan prinsip desain yang dipelajari lebih dalam saat perubahan bergantung pada batas modul. Pisahkan karena perubahan nyata atau pengujian yang dibutuhkan, lalu dokumentasikan trade-off yang penting.
 
+## Tutorial kecil — Bedakan evaluasi modul dari pemanggilan fungsi
+
+Pada folder sesi, buat `aturan-modul-saya.mjs` dengan satu log di tingkat teratas dan satu fungsi yang diekspor. Di `pakai-modul-saya.mjs`, impor fungsi itu dengan `import { status } from './aturan-modul-saya.mjs'`, cetak `Pemanggil mulai`, lalu panggil fungsi dua kali. Tulis keluaran yang diprediksi sebelum mencoba. Pada percobaan statis tanpa siklus, dependensi dievaluasi sebelum badan modul pengimpor. Log tingkat teratas muncul sebelum `Pemanggil mulai`. Log dari badan fungsi hanya muncul ketika fungsi dipanggil.
+
+Simpan keduanya dan jalankan `node 05-javascript-lanjutan/01-batas-modul/pakai-modul-saya.mjs`. Hilangkan dua pemanggilan pada salinan dan ulangi. Jika log dependensi tetap muncul, itu efek saat import. Pindahkan efek pembacaan, pencetakan, atau penulisan ke fungsi yang sengaja dipanggil, agar tes dapat mengimpor aturan tanpa mengubah lingkungan. Pada latihan mandiri, buat dua pemanggil yang membutuhkan aturan sama dengan tampilan berbeda.
+
 ## Baca kode dan prediksi
 
 | Langkah | Lokasi | Nilai | Efek |

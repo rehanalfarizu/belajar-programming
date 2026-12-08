@@ -34,6 +34,12 @@ Siapkan interval `A=[0,4)`, `B=[1,2)`, dan `C=[2,3)`. Urutkan berdasarkan akhir,
 
 Tulis argumen pertukaran. Jadwal optimal dengan aktivitas pertama yang selesai lebih lambat dapat memakai aktivitas yang selesai paling awal tanpa mengurangi pilihan berikut. Uji dua aktivitas yang berbatas sama. Bila aktivitas punya bobot berbeda, jelaskan mengapa bukti ini memerlukan kontrak baru.
 
+## Eksperimen — Uji fungsi yang ingin dimaksimalkan
+
+Siapkan slot A pada 1–2 dengan nilai 1, B pada 2–3 dengan nilai 1, dan C pada 1–3 dengan nilai 5. Strategi selesai paling awal memilih A dan B sehingga jumlah slot 2. Jika target berubah menjadi nilai terbanyak, C lebih baik. Tulis bagian asumsi yang berubah dan ujilah kedua fungsi tujuan.
+
+Dalam variasi mandiri, bandingkan pilihan mulai paling awal dengan selesai paling awal memakai satu slot panjang dan dua slot pendek sesudah waktu awal slot panjang. Gunakan kontrak bertemu tepat pada batas dan satu penyangkal minimum untuk keputusan lokal yang salah.
+
 ## Latihan mandiri
 
 Lengkapi `fitMostWithinLimit(tasks, limit)`. Tasks berisi hingga 50 durasi integer positif. Limit adalah integer nonnegatif. Tiap tugas boleh dipilih sekali, seluruhnya bernilai sama, dan urutan bebas. Kembalikan jumlah tugas terbanyak yang total durasinya tidak melebihi limit. Gunakan pilihan durasi terkecil terlebih dahulu pada salinan array dan pertahankan input. Tunjukkan bahwa mengganti satu tugas yang lebih panjang dengan tugas lebih pendek tidak menambah total durasi.

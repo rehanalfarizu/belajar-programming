@@ -4,6 +4,12 @@
 
 Cabang adalah penunjuk yang bergerak saat commit baru dibuat. Dua cabang dapat berangkat dari commit yang sama dan tumbuh berbeda. Jika riwayat utama tidak berubah, merge dapat memajukan penunjuk secara langsung. Jika sejarah bercabang, merge menggabungkan perubahan terhadap nenek moyang bersama.
 
+## Model mental — Bandingkan tiga snapshot
+
+Merge tiga arah memakai basis bersama serta keadaan dua cabang yang berkembang dari sana. Pada contoh, basis dan dua hasil memiliki jam berbeda pada baris yang sama. Jika hanya satu sisi yang mengubah baris itu, Git umumnya menerapkan perubahan itu. Jika kedua sisi memberi tujuan berbeda, alat tidak dapat memilih kebutuhan pengelola.
+
+Fast-forward memindahkan branch saat semua commit yang sudah ada merupakan leluhur dari tujuan. Merge commit menautkan dua induk ketika kedua sisi perlu digabungkan. Sebelum mencoba, uji `git status --short` di lab. Jika muncul konflik, baca ketiga versi sebelum memutuskan. `git diff --name-only --diff-filter=U` menampilkan nama path yang belum selesai. Setelah dipilih dan ditulis ulang, periksa isi akhir serta perubahan yang disiapkan. [Git merge](https://git-scm.com/docs/git-merge).
+
 ## Tutorial kecil — Reproduksi konflik pada satu baris
 
 Pada `main`, buat commit yang menyimpan `Waktu: 09.00` di `catatan.txt`. Ketik `git switch -c fitur` dan commit perubahan jam menjadi `10.00`. Kembali melalui `git switch main`, ubah jam ke `08.00`, dan commit. Prediksi apa yang terjadi ketika menjalankan `git merge fitur`. Ketiga snapshot menjelaskan konflik karena dua cabang mengubah baris dasar yang sama.

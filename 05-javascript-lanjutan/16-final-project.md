@@ -2,6 +2,10 @@
 
 Pengelola ruang baca perlu mencatat kuota dari sumber yang kadang gagal. Operator ingin melihat jumlah kursi yang tersisa dan riwayat hasil berhasil terbaru. Gunakan Node.js, ESM, respons fiktif, dan tes bawaan. Kerjakan dari berkas kosong di `05-javascript-lanjutan/laporan-saya`.
 
+**Prasyarat** · [Modul](01-batas-modul/TEORI.md), [Promise](05-promise-dan-await/TEORI.md), [klasifikasi respons](12-fetch-dan-validasi/TEORI.md), dan [retensi](14-retensi-dan-memori/TEORI.md).
+
+Buat `laporan.mjs` untuk modul inti, `demo.mjs` untuk hasil terminal, `laporan.test.mjs` untuk pemeriksaan karya sendiri, dan `README.md` untuk operator. Berikan nama ekspor dan bentuk hasil di README. Batas kualitas mencakup maksimal dua catatan per instance, pemulihan dari satu gagal tanpa memodifikasi histori, serta proses uji deterministik memakai loader palsu dan tanpa koneksi internet. Perintah dari akar akademi adalah `node 05-javascript-lanjutan/laporan-saya/demo.mjs` dan `node --test 05-javascript-lanjutan/laporan-saya/laporan.test.mjs`.
+
 ## Perilaku yang harus dibuktikan
 
 Fungsi menerima loader asinkron dan label ruang. Loader dipanggil sekali per permintaan. Respons sukses memiliki badan JSON dengan properti `seats` yang berupa bilangan bulat aman nonnegatif. Pisahkan error jaringan, status, format JSON, dan data invalid melalui hasil terstruktur atau tipe kesalahan yang terdokumentasi. Isi mentah respons dan alasan jaringan yang tidak dikenal tetap menjadi detail internal.

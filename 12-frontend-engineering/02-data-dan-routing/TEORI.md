@@ -2,6 +2,18 @@
 
 **Prasyarat** · [12.01](../01-reaktivitas/TEORI.md) dan Fetch Modul 10.
 
+## Model mental — Pilih pemilik data sebelum memilih library
+
+| Keadaan | Pemilik terdekat | Kapan bentuk lain diperlukan |
+| --- | --- | --- |
+| Teks pencarian satu input | State komponen dengan `useState` | Angkat ketika dua bagian bekerja pada nilai yang sama |
+| Pilihan yang dipakai dua rute | Induk bersama atau store Zustand | Store membantu ketika beberapa layar terpisah perlu membaca dan mengubah pilihan |
+| Locale yang dibaca banyak cabang | React Context | Nilai Provider menyediakan konteks. Uji perubahan Provider agar pembaruan yang relevan terlihat |
+| Lokasi yang bisa dibuka ulang | URL melalui React Router | Gunakan segment atau query sesuai arti. Uji link awal, refresh, navigasi balik, dan fallback hosting untuk SPA |
+| Jawaban dari layanan | Cache TanStack Query dengan `queryKey` | Pilih kebijakan freshness, retry dan invalidasi. Untuk satu permintaan terbatas, pelacakan state manual mungkin cukup |
+
+Mulai satu query dengan mesin lokal. Baca `queryFn`, `queryKey` dan statusnya di [aplikasi contoh](../01-reaktivitas/aplikasi.tsx). Jika key awal `['activities']` kemudian mempunyai filter hari, tambahkan hari ke key agar cache mengetahui dua jenis jawaban. Tentukan apakah data lama boleh ditampilkan saat muat ulang. Uji pending, sukses kosong, 503, serta tombol coba lagi bila memakai retry. Catat konfigurasi yang dipakai, karena default library dan konfigurasi lab bisa berbeda. Hindari menyalin isi cache ke global store hanya untuk dibaca oleh tampilan lain. [Zustand](https://zustand.docs.pmnd.rs/getting-started/introduction), [TanStack Query · Important Defaults](https://tanstack.com/query/latest/docs/framework/react/guides/important-defaults).
+
 ## Tutorial kecil — Sambungkan efek yang nyata
 
 Tambahkan `useRef<HTMLInputElement>(null)` ke input salinan. Pada klik Bersihkan, kosongkan query dan panggil `input.current?.focus()`. Ref menjaga nilai antarrender tanpa menjadwalkan render. Coba `useEffect` untuk mengubah judul dokumen, simpan judul lama, lalu pulihkan pada cleanup. Untuk hasil filter yang dapat diturunkan langsung, hitung saat render dahulu. Custom hook menamai logika yang bisa digunakan ulang. Bandingkan profil saat menambah `useMemo` untuk filter serta `useCallback` untuk handler yang melewati komponen `memo`.

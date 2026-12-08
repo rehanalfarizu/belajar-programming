@@ -65,6 +65,12 @@ node --test 05-javascript-lanjutan/11-tanggal-dan-presisi/uji.test.mjs
 
 Starter yang belum dikerjakan menghasilkan kegagalan. Simpan jawaban, baca perbedaan hasil, lalu ulangi tes.
 
+## Praktikum — Nyatakan kebijakan waktu sebelum menghitung
+
+Mulai dari `2024-02-28T23:30:00.000Z` dan tambah satu hari UTC. Harapannya `2024-02-29T23:30:00.000Z`. Uji pergantian tahun dan nol hari. Pada salinan, tampilkan satu timestamp UTC di dua zona. Satu saat dapat mempunyai tanggal tampilan berbeda.
+
+Latihan menghitung durasi tetap. Agenda “jam yang sama besok di kota pengguna” memerlukan kalender dan zona bernama. Perpindahan offset dapat mengubah durasinya. Pada tugas mandiri, tulis dua kontrak tersebut beserta data pembeda. Ulangi tes UTC dengan `TZ=UTC` dan `TZ=Asia/Jakarta` untuk memeriksa ketergantungan pada zona proses.
+
 ## Debugging
 
 Jalankan `node 05-javascript-lanjutan/11-tanggal-dan-presisi/debug.mjs` dan catat hasil awal. Bug menambah 24 alih-alih satuan milidetik satu hari. Buktikan perubahan di tiga digit terakhir dan perbaiki faktor satuan.

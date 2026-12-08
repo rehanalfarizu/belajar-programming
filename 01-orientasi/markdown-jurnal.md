@@ -4,6 +4,10 @@
 
 Markdown adalah markup berbasis teks. Parser merender tanda yang dikenal sebagai heading, paragraf, daftar, tautan, atau blok kode. Perintah yang ditulis di blok kode ditampilkan sebagai teks. Penampil Markdown tidak menjalankan perintah itu. Gunakan markup biasa agar catatan bisa dibaca dari sumber maupun preview. Tabel di GitHub dan sejumlah editor adalah ekstensi yang umum. Pilih daftar untuk hasil yang perlu tetap terbaca pada renderer CommonMark standar.
 
+Catatan praktik perlu menjawab tiga pertanyaan pembaca. Apa yang kamu prediksi, apa yang kamu jalankan, dan apa yang benar-benar terjadi? Heading membantu menemukan topik. Daftar memisahkan bukti. Tautan membantu menemukan berkas yang menghasilkan bukti. Saat kamu membuka preview, parser membaca berkas sebagai struktur dokumen, lalu penampil menyajikan strukturnya. Saat kamu mengetik perintah di terminal, shell yang menjalankannya. Kedua tindakan itu punya tujuan berbeda. [CommonMark 0.31.2](https://spec.commonmark.org/0.31.2/).
+
+## 1. Buat heading dan daftar pendek
+
 | Tanda | Makna |
 | --- | --- |
 | `#` lalu spasi | Heading, ukuran tingkat ditentukan oleh jumlah tanda pagar |
@@ -13,7 +17,15 @@ Markdown adalah markup berbasis teks. Parser merender tanda yang dikenal sebagai
 | Tiga backtick | Awal atau akhir blok kode |
 | Kurung siku diikuti kurung biasa | Label tautan diikuti tujuannya |
 
-Buat `catatan-program-saya.md` di `01-orientasi`. Kamu ingin orang lain bisa menemukan program yang kamu jalankan. Pada baris pertama ketik `# Percobaan pertama`, sisakan satu baris kosong, lalu tulis `- Prediksi: satu baris sapaan`. Simpan dan buka **Open Preview** dari tab VS Code. Prediksi perubahan jika spasi setelah tanda pagar dihapus, lalu coba dan pulihkan. Tambahkan satu bukti, satu perintah pendek yang kamu pakai, dan tautan `[Program saya](program-pertama-saya.js)`. Isi dalam kurung biasa adalah alamat dari folder catatan ini. Tambahkan blok kode yang menampilkan dua baris output contoh. Beri nama bahasa seperti `text` untuk output. Bandingkan sumber dan preview.
+Buat `catatan-program-saya.md` di `01-orientasi`. Jika sudah ada, gunakan berkas percobaan baru. Ketik `# Percobaan pertama`, sisakan satu baris kosong, lalu tulis `- Prediksi saya adalah satu baris sapaan`. Tambahkan satu anggota daftar untuk hasil yang benar-benar terjadi. Simpan dan jalankan **Open Preview** dari tab VS Code. Prediksi perubahan jika spasi setelah tanda pagar dihapus, lalu coba dan pulihkan.
+
+## 2. Tambahkan tautan yang dapat ditemukan pembaca
+
+Tulis `[Contoh sapaan](02-contoh-sapaan.js)` pada catatanmu. Teks dalam kurung siku menjadi label yang terlihat. Bagian dalam kurung biasa adalah tujuan yang dicari mulai dari folder catatan. Buka tautan pada preview dan periksa bahwa tab yang muncul bernama `02-contoh-sapaan.js`. Jika catatan berada di dalam subfolder, telusuri kembali alamat dari lokasi catatan itu.
+
+## 3. Bedakan perintah dan keluaran
+
+Letakkan perintah di baris sendiri di antara pembatas blok kode. Gunakan penanda `sh` pada pembatas pembuka untuk mengenali kode terminal. Tulis hasil pada blok lain dengan penanda `text`. Pada kedua blok, ketik pembatas penutup di baris terpisah. Simpan dan lihat apakah heading setelah blok masih ditampilkan sebagai heading. [Aturan blok kode CommonMark](https://spec.commonmark.org/0.31.2/#fenced-code-blocks).
 
 **Pengujian** · Heading muncul di Outline, kedua anggota daftar tampak terpisah, backtick tidak terlihat pada hasil render, dan tautan membuka berkas yang dimaksud. Periksa juga isi sumber, karena preview dapat menyembunyikan perbedaan indentasi.
 

@@ -38,6 +38,12 @@ Dengan keping `[1,3,4]`, buat sel 0 sampai 6. Tetapkan awal `Infinity` dan `best
 
 Telusuri sel 4 dan 6. Untuk 6, dua keping 3 cukup, sedangkan pilihan terbesar dahulu memberi `4+1+1`. Uji target nol dan target ganjil dengan keping `[2,4]`. Jelaskan perbedaan `Infinity` untuk gagal dan `0` untuk jumlah yang sudah tercapai.
 
+## Eksperimen — Rancang state yang cukup untuk menghitung
+
+Tulis arti satu sel sebelum mengisi, misalnya `best[amount]` adalah jumlah keping minimal untuk membentuk jumlah itu. Dengan keping 3 dan 4, uji 0, 2, 6, dan 7. Mulai dari 0. Nilai 2 tidak dapat dibentuk, 6 dan 7 masing-masing memakai dua keping. Tentukan cara API membawa hasil tak terjangkau.
+
+Jika ada `n` jumlah target dan `k` pilihan keping, menghitung satu sel memeriksa maksimal `k` pilihan. Tabel memerlukan ruang linear terhadap jumlah target. Buat Mini Project versi yang juga mengembalikan daftar keping. Simpan keputusan yang digunakan pada tiap sel, cek jumlah akhirnya, dan jelaskan biaya ruang tambahan serta cara memecahkan pilihan seri.
+
 ## Latihan mandiri
 
 Lengkapi `countPaths(steps)`. Seorang operator bergerak dari posisi 0 ke posisi steps dengan lompatan panjang 1 atau 2. Input integer 0–40. Kembalikan banyak urutan lompatan yang mencapai posisi tersebut tepat. Untuk posisi 0, satu urutan kosong sah. Untuk posisi 3 terdapat tiga urutan, yaitu 1–1–1, 1–2, dan 2–1. Buat tabel dari posisi kecil ke besar. Pisahkan pilihan menurut panjang **lompatan terakhir**.

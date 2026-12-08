@@ -1,0 +1,1 @@
+console.log(" Rak A: 3 kotak");

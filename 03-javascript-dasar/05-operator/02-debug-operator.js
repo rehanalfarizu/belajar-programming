@@ -1,1 +1,1 @@
-console.log(3000 + 500 * 2);
+console.log((3000 + 500) * 2);

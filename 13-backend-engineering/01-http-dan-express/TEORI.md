@@ -41,6 +41,12 @@ node 13-backend-engineering/01-http-dan-express/express.mjs
 
 Ulangi permintaan terminal. Tuliskan bagian yang ditangani Express. Header tambahan bisa berbeda. Kontrak yang diuji meliputi status, JSON dan header yang diperlukan.
 
+## Telusuri satu permintaan di dua implementasi
+
+Mulai dengan server HTTP bawaan. Catat method, target, tipe media, status dan badan respons. Server membaca path dan memilih handler. Di Express, router menyediakan pencocokan method serta pola path, dan middleware memberi tahap pemrosesan bersama. Prinsip permintaan serta respons tetap sama. Jalankan tes baseline pada dua implementasi dan buat tabel perilaku sebelum menambah fitur.
+
+Middleware bisa meneruskan kontrol dengan `next()`, mengakhiri respons, atau menyerahkan kegagalan ke penangan error. Urutan pemasangan menentukan handler mana yang melihat data setelah parsing. Pada salinan, pindahkan parser ke bawah rute yang mengandalkannya dan lihat gejala. Pulihkan urutannya, lalu uji status, `Content-Type`, dan JSON aktual. [Express · Using middleware](https://expressjs.com/en/guide/using-middleware/).
+
 ## Praktik terbimbing dan latihan mandiri
 
 Coba tambahkan rute `GET /waktu` di file percobaan dengan respons fiktif tetap. Prediksi default saat rute itu didaftarkan sebelum atau sesudah middleware 404. Verifikasi dan simpan penjelasan. Pertahankan percobaan di salinanmu.
